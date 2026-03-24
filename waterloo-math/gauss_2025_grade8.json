@@ -1,0 +1,331 @@
+{
+  "year": 2025,
+  "grade": 8,
+  "problems": [
+    {
+      "number": 1,
+      "question": "In the diagram, how many of the 24 circles are shaded?",
+      "choices": {
+        "A": "10",
+        "B": "12",
+        "C": "14",
+        "D": "16",
+        "E": "18"
+      },
+      "answer": "B",
+      "explanation": "In each row, exactly\n\\(3\\)\nof\nthe\n\\(6\\)\nor one-half of the circles\nare shaded. Thus, one-half of the\n\\(24\\)\n, that is,\n\\(12\\)\ncircles are shaded. Alternately, we\ncould just count the\n\\(12\\)\nshaded\ncircles."
+    },
+    {
+      "number": 2,
+      "question": "Seong-hun had 36 dried apricot pieces that he gave to his 4 children. Each child\nreceived the same number of pieces. How many pieces did each child receive?",
+      "choices": {
+        "A": "12",
+        "B": "6",
+        "C": "3",
+        "D": "9",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": "If each of\n\\(4\\)\nchildren shared\n\\(36\\)\npieces equally, then each child\nreceived\n\\(\\dfrac{36}{4}=9\\)\npieces."
+    },
+    {
+      "number": 3,
+      "question": "Recycling is picked up every two weeks. Recycling was last picked up on May 12.\nOn what date is the recycling picked up next?",
+      "choices": {
+        "A": "May 19",
+        "B": "May 20",
+        "C": "May 25",
+        "D": "May 26",
+        "E": "May 27"
+      },
+      "answer": "D",
+      "explanation": "There are\n\\(7\\)\ndays in each\nweek, and so there are\n\\(2\\times7=14\\)\ndays in two weeks.\nThus, the date two weeks from May 12 is May 26 (since\n\\(12+14=26\\)\n)."
+    },
+    {
+      "number": 4,
+      "question": "At 8:45 a.m., Aisha starts a movie that is 2 hours and 45 minutes long. If she watches\nthe movie all the way through without a pause or a break, at what time will it finish?",
+      "choices": {
+        "A": "10:30 a.m.",
+        "B": "11:15 a.m.",
+        "C": "11:30 a.m.",
+        "D": "10:50 a.m.",
+        "E": "10:45 a.m."
+      },
+      "answer": "C",
+      "explanation": "Solution 1\n:\nThe time 2 hours after 8:45 a.m. is 10:45 a.m., and the time 45\nminutes after 10:45 a.m. is 11:30 a.m.\nSolution 2\n:\nTwo hours and 45 minutes is 15 minutes less than 3 hours.\nThe time 3 hours after 8:45 a.m. is 11:45 a.m., and the time 15 minutes\nbefore 11:45 a.m. is 11:30 a.m."
+    },
+    {
+      "number": 5,
+      "question": "If 7x−3 = 60, the value of x is",
+      "choices": {
+        "A": "9",
+        "B": "7",
+        "C": "10",
+        "D": "6",
+        "E": "8"
+      },
+      "answer": "A",
+      "explanation": "If\n\\(7x-3=60\\)\n, then\n\\(7x=60+3\\)\n, so\n\\(7x=63\\)\nand\n\\(x=\\dfrac{63}{7}=9\\)\n."
+    },
+    {
+      "number": 6,
+      "question": "A figure is made by placing a triangle on top of a square,\nas shown. The triangle is coloured either red or yellow.\nThe square is coloured either blue or purple or green.\nHow many different ways can the figure be coloured?",
+      "choices": {
+        "A": "5",
+        "B": "3",
+        "C": "9",
+        "D": "6",
+        "E": "2\ny"
+      },
+      "answer": "D",
+      "explanation": "There are 2 ways to colour the triangle and\n\\(3\\)\nways to colour the square, and so there\nare\n\\(2\\times3=6\\)\nways to colour the\nfigure.\nWe can write the\n\\(6\\)\ncolourings of\nthe figure as ordered pairs in which the first colour listed in the pair\nis the colour of the triangle and the second is the colour of the\nsquare. These are: (red, blue), (red, purple), (red, green), (yellow,\nblue), (yellow, purple), and (yellow, green)."
+    },
+    {
+      "number": 7,
+      "question": "The point (5,7) is plotted on the graph shown. When\n(5, 7)\n(5,7) is reflected in the x-axis, the resulting point is",
+      "choices": {
+        "A": "(5,−7)",
+        "B": "(−5,−7)",
+        "C": "(5,7)\nx",
+        "D": "(7,5)",
+        "E": "(−7,−5)"
+      },
+      "answer": "A",
+      "explanation": "When the point\n\\((5,7)\\)\nis\nreflected in the\n\\(x\\)\n-axis, the\nresulting point is\n\\((5,-7)\\)\n.\nWhen a point is reflected in the\n\\(x\\)\n-axis, its\n\\(x\\)\n-coordinate does not change and its\n\\(y\\)\n-coordinate changes sign (provided\nthat the original point is not on the\n\\(x\\)\n-axis)."
+    },
+    {
+      "number": 8,
+      "question": "Each of Mrs. Myer’s students voted exactly once for\ntheir favourite season. Which of the following statements Favourite Season\nabout the results in the graph shown is false?",
+      "choices": {
+        "A": "Five students voted for Fall. 10",
+        "B": "Winter received more votes than Spring.\n5",
+        "C": "Thirty-five students participated in this survey.",
+        "D": "More than half of the students voted for Summer.\nSpring Summer Fall Winter",
+        "E": "Fall and Spring received the same number of votes. Season\nstnedutS\nfo\nrebmuN\n15\n0"
+      },
+      "answer": "D",
+      "explanation": "Reading from the graph,\n\\(5\\)\nstudents voted for Spring,\n\\(15\\)\nvoted\nfor Summer,\n\\(5\\)\nvoted for Fall, and\n\\(10\\)\nvoted for Winter.\nTherefore, (A) Fall and Spring received the same number of votes, (B)\nWinter received more votes than Spring, (C)\n\\(35\\)\nstudents participated in the survey,\nand (E)\n\\(5\\)\nstudents voted for Fall,\nare all true statements.\nSince\n\\(15\\)\nstudents voted for Summer\nand\n\\(15\\)\nis less than half of\n\\(35\\)\n, then (D) is the statement that is\nfalse."
+    },
+    {
+      "number": 9,
+      "question": "Ruhab wrote the list 5,2,8,7,9 and then erased one of the five digits. The sum of\nthe remaining four digits was a multiple of 4. Which number did she erase?",
+      "choices": {
+        "A": "5",
+        "B": "2",
+        "C": "8",
+        "D": "7",
+        "E": "9\nGrade 8"
+      },
+      "answer": "D",
+      "explanation": "Solution 1\n:\nThe sum of the original five digits is\n\\(5+2+8+7+9=31\\)\n.\nThe largest multiple of\n\\(4\\)\nthat is\nless than\n\\(31\\)\nis\n\\(28\\)\n, and\n\\(28\\)\nis\n\\(3\\)\nless than\n\\(31\\)\n.\nHowever,\n\\(3\\)\nis not among the list of\nfive digits, and thus Ruhab cannot erase a\n\\(3\\)\n.\nThe next largest multiple of\n\\(4\\)\nthat\nis less than\n\\(31\\)\nis\n\\(24\\)\n.\nSince\n\\(31-24=7\\)\n, and\n\\(7\\)\ndoes appear in the original list of\nfive digits, then if Ruhab erases the\n\\(7\\)\n, the sum of the remaining four digits\nis a multiple of\n\\(4\\)\n.\n(We may confirm that\n\\(5+2+8+9=24\\)\n.)\nSolution 2\n:\nWe may erase each of the five digits one at a time and in each case,\ndetermine the sum of the remaining four digits.\nDoing so, we get\n\\[5+2+8+7=22; \\ 5+2+8+9=24;\n\\ 5+2+7+9=23;\\]\n\\[5+8+7+9=29; \\\n2+8+7+9=26\\]\nOf these sums, only\n\\(24\\)\nis a multiple of\n\\(4\\)\nand so Ruhab erased the digit\n\\(7\\)\n."
+    },
+    {
+      "number": 10,
+      "question": "An integer from 3 to 20, inclusive, is randomly selected. What is the probability that\nthe integer selected is a perfect square?",
+      "choices": {
+        "A": "3",
+        "B": "1",
+        "C": "1",
+        "D": "1",
+        "E": "2\n20 9 6 10 9\nPart B: Each correct answer is worth 6.\n28 1"
+      },
+      "answer": "C",
+      "explanation": "The perfect squares are\n\\(1^2=1\\)\n,\n\\(2^2=4\\)\n,\n\\(3^2=9\\)\n, and so on.\nThere are\n\\(18\\)\nintegers between\n\\(3\\)\nand\n\\(20\\)\ninclusive.\nOf these\n\\(18\\)\nintegers, only\n\\(2^2=4\\)\n,\n\\(3^2=9\\)\nand\n\\(4^2=16\\)\nare perfect squares.\n(We note that\n\\(1^2=1\\)\nand\n\\(5^2=25\\)\nare not among the integers\ngiven.)\nThe probability of randomly selecting a perfect square from the integers\ngiven is\n\\(\\dfrac{3}{18}=\\dfrac{1}{6}\\)\n."
+    },
+    {
+      "number": 11,
+      "question": "What number goes in the box so that + = 1?\n32 (cid:3)",
+      "choices": {
+        "A": "24",
+        "B": "−3",
+        "C": "7",
+        "D": "16",
+        "E": "8"
+      },
+      "answer": "E",
+      "explanation": "Since\n\\(\\dfrac{28}{32}+\\dfrac{1}{\\Box}=1\\)\nand\n\\(\\dfrac{28}{32}+\\dfrac{4}{32}=\\dfrac{32}{32}=1\\)\n,\nthen\n\\(\\dfrac{1}{\\square}=\\dfrac{4}{32}\\)\n.\nReducing\n\\(\\dfrac{4}{32}\\)\nto lowest\nterms, we get\n\\(\\dfrac{4}{32}=\\dfrac{1}{8}\\)\n, and so the\nnumber that goes in the box is\n\\(8\\)\n."
+    },
+    {
+      "number": 12,
+      "question": "Leticia can walk 1.5 km in 20 minutes. Walking at this same rate, how far does\nLeticia walk in 4 hours?",
+      "choices": {
+        "A": "18 km",
+        "B": "30 km",
+        "C": "22.5 km",
+        "D": "15 km",
+        "E": "4.5 km"
+      },
+      "answer": "A",
+      "explanation": "There are\n\\(60 \\text{ minutes}\\)\nin one hour.\nSince\n\\(3\\times20\\text{ minutes}=60 \\text{\nminutes}\\)\n, and\n\\(3\\times1.5 \\text{\nkm}= 4.5 \\text{ km}\\)\n, then Leticia can walk\n\\(4.5 \\text{ km}\\)\nin one hour.\nWalking at this same rate, Leticia can walk\n\\(4\\times4.5\\text{ km}=18 \\text{ km}\\)\nin\n\\(4 \\text{ hours}\\)\n."
+    },
+    {
+      "number": 13,
+      "question": "A list of one-digit integers contains exactly one 1, two 2s, three 3s, four 4s, five 5s,\nand six 6s. What is the median of this list?",
+      "choices": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "D",
+      "explanation": "Ordered from smallest to largest, the list is\n\\[1,2,2,3,3,3,4,4,4,4,5,5,5,5,5,6,6,6,6,6,6\\]\nThis list contains\n\\(1+2+3+4+5+6=21\\)\nintegers.\nThe median is the middle number in an ascending (or descending) list of\nnumbers.\nThe 11th integer in the list of\n\\(21\\)\nintegers above has\n\\(10\\)\nintegers\nbefore it and\n\\(10\\)\nintegers following\nit, and thus is the median of the list.\nThe 11th integer and the median of the given list is\n\\(5\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "In the diagram, which of the following pairs of angles\n50° s\nhave measures whose sum is equal to 180◦?\nu t",
+      "choices": {
+        "A": "w and z",
+        "B": "x and y",
+        "C": "u and x\nw x",
+        "D": "t and y",
+        "E": "s and x\ny z"
+      },
+      "answer": "D",
+      "explanation": "Opposite angles are equal in measure and so\n\\(t=50\\degree\\)\nsince it is opposite the\nangle whose measure is given as\n\\(50\\degree\\)\n.\nBy a property of parallel lines, the angles whose measures are\n\\(t\\)\nand\n\\(x\\)\nform a \"C pattern\", and are\nsupplementary.\nThus\n\\(t+x=180\\degree\\)\nor\n\\(x=180\\degree-50\\degree=130\\degree\\)\n.\nSince the angle whose measure is\n\\(y\\)\nis opposite the angle whose measure is\n\\(x\\)\n, then\n\\(y=x=130\\degree\\)\n.\nSince\n\\(t+y=50\\degree+130\\degree=180\\degree\\)\n, then\nfrom the given answers,\n\\(t\\)\nandÂ\n\\(y\\)\nare the pair of angles whose measures\nsum to\n\\(180\\degree\\)\n.\nOf the answers given, we confirm that no other pair of angles have\nmeasures whose sum is\n\\(180\\degree\\)\nby\ndetermining the measures of each of the missing angles, as shown."
+    },
+    {
+      "number": 15,
+      "question": "The ages of three students are consecutive integers. Their mean (average) age is 13.\nA fourth student joins the group and the mean of their four ages is 14. How old is\nthe fourth student?",
+      "choices": {
+        "A": "15",
+        "B": "18",
+        "C": "16",
+        "D": "14",
+        "E": "17"
+      },
+      "answer": "E",
+      "explanation": "Solution 1\n:\nThe mean age of the first three students is\n\\(13\\)\n, and so the sum of their ages is\n\\(13\\times3=39\\)\n.\nThe mean age of the four students is\n\\(14\\)\n, and so the sum of their ages is\n\\(14\\times4=56\\)\n.\nThe age of the fourth student is the difference between these two sums,\nwhich is\n\\(56-39=17\\)\nyears old.\nSolution 2\n:\nIn an ordered list of\n\\(3\\)\nconsecutive integers, the average of the list is always the middle\ninteger. Can you see why?\nTherefore, three students whose ages are consecutive integers and whose\nmean age is\n\\(13\\)\nare\n\\(12\\)\n,\n\\(13\\)\nand\n\\(14\\)\nyears old.\nSuppose the fourth student is\n\\(x\\)\nyears of age.\nSince the mean age of the four students is\n\\(14\\)\n, then\n\\(\\dfrac{12+13+14+x}{4}=14\\)\nor\n\\(39+x=14\\times4\\)\n, and so\n\\(x=56-39=17\\)\n.\nThe fourth student is\n\\(17\\)\nyears\nold."
+    },
+    {
+      "number": 16,
+      "question": "At Doggy Daycare, there is one dog for every bowl of food, two dogs for every bowl\nof water, and three dogs for every bowl of treats. Every dog gets a serving of food,\nwater and treats. If there are a total of 77 bowls, how many dogs are there?",
+      "choices": {
+        "A": "35",
+        "B": "77",
+        "C": "42",
+        "D": "11",
+        "E": "24\nA"
+      },
+      "answer": "C",
+      "explanation": "There is\n\\(1\\)\ndog for every\nbowl of food, and so if there were\n\\(6\\)\ndogs, then there would be\n\\(6\\)\nbowls of food.\nThere are\n\\(2\\)\ndogs for every bowl of\nwater, and so these same\n\\(6\\)\ndogs\nwould need\n\\(\\frac{6}{2}=3\\)\nbowls of\nwater.\nThere are\n\\(3\\)\ndogs for every bowl of\ntreats, and so the\n\\(6\\)\ndogs would\nneed\n\\(\\frac{6}{3}=2\\)\nbowls of\ntreats.\nThus,\n\\(6\\)\ndogs require\n\\(6\\)\nbowls of food,\n\\(3\\)\nbowls of water, and\n\\(2\\)\nbowls of treats, or\n\\(6+3+2=11\\)\nbowls in total.\nThere are\n\\(11\\)\nbowls for every\n\\(6\\)\ndogs, and since there are\n\\(77=11\\times7\\)\nbowls, then there are\n\\(7\\)\ngroups of\n\\(6\\)\ndogs, or\n\\(6\\times7=42\\)\ndogs."
+    },
+    {
+      "number": 17,
+      "question": "Points B and D lie on sides AC and CE, respectively,\nof (cid:52)ACE, as shown. If ∠CAE = ∠CBD = 90◦ and B\nCB = BD = DE, the measure of ∠ABE is",
+      "choices": {
+        "A": "60◦",
+        "B": "67.5◦",
+        "C": "70◦ C",
+        "D": "75◦",
+        "E": "52.5◦ D E"
+      },
+      "answer": "B",
+      "explanation": "In\n\\(\\triangle CBD\\)\n,\n\\(CB=BD\\)\nand so\n\\(\\angle BCD\\)\nand\n\\(\\angle BDC\\)\nhave equal measures. The sum\nof the angles in a triangle is 180\n\\(\\degree\\)\n, and since\n\\(\\angle CBD=90\\degree\\)\n, then\n\\(\\angle BCD=\\angle BDC=45\\degree\\)\n.\n(We confirm that\n\\(90\\degree+45\\degree+45\\degree=180\\degree\\)\n.)\nSince\n\\(\\angle CDE\\)\nis a straight\nangle, then\n\\(\\angle BDE+\\angle\nBDC=180\\degree\\)\nor\n\\(\\angle\nBDE=180\\degree-45\\degree=135\\degree\\)\n.\nIn\n\\(\\triangle BDE\\)\n,\n\\(BD=DE\\)\nand so\n\\(\\angle DBE\\)\nand\n\\(\\angle DEB\\)\nhave equal measures. The sum\nof the angles in a triangle is 180\n\\(\\degree\\)\n, and since\n\\(\\angle BDE=135\\degree\\)\n, then\n\\(\\angle DBE=\\dfrac{180\\degree-135\\degree}{2}=\n22.5\\degree\\)\n.\nFinally, since\n\\(\\angle ABC\\)\nis a\nstraight angle, then\n\\(\\angle ABE+\\angle\nDBE+\\angle DBC=180\\degree\\)\nor\n\\(\\angle\nABE=180\\degree-22.5\\degree-90\\degree=67.5\\degree\\)\n."
+    },
+    {
+      "number": 18,
+      "question": "Two standard six-sided dice are rolled. If the two numbers on the top faces are\nmultiplied, which of the following products is most likely?",
+      "choices": {
+        "A": "4",
+        "B": "6",
+        "C": "9",
+        "D": "15",
+        "E": "8"
+      },
+      "answer": "B",
+      "explanation": "In the grid shown, the first column and first row\nshow the possible numbers that may appear on the top faces of the two\ndice.\nThe inside of the grid shows the product of the corresponding two\nnumbers.\n\\(\\times\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(1\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(2\\)\n\\(2\\)\n\\(4\\)\n\\(6\\)\n\\(8\\)\n\\(10\\)\n\\(12\\)\n\\(3\\)\n\\(3\\)\n\\(6\\)\n\\(9\\)\n\\(12\\)\n\\(15\\)\n\\(18\\)\n\\(4\\)\n\\(4\\)\n\\(8\\)\n\\(12\\)\n\\(16\\)\n\\(20\\)\n\\(24\\)\n\\(5\\)\n\\(5\\)\n\\(10\\)\n\\(15\\)\n\\(20\\)\n\\(25\\)\n\\(30\\)\n\\(6\\)\n\\(6\\)\n\\(12\\)\n\\(18\\)\n\\(24\\)\n\\(30\\)\n\\(36\\)\nOf the results, a product of\n\\(4\\)\nappears\n\\(3\\)\ntimes, a product of\n\\(6\\)\nappears\n\\(4\\)\ntimes, a product of\n\\(9\\)\nappears\n\\(1\\)\ntime, a product of\n\\(15\\)\nappears\n\\(2\\)\ntimes, and a product of\n\\(8\\)\nappears\n\\(2\\)\ntimes. Thus, of the possible products\ngiven,\n\\(6\\)\nis the most likely to\noccur."
+    },
+    {
+      "number": 19,
+      "question": "How many ordered pairs of positive integers (m,n) are there so that m2×n = 2025?",
+      "choices": {
+        "A": "3",
+        "B": "7",
+        "C": "4",
+        "D": "5",
+        "E": "6\nGrade 8"
+      },
+      "answer": "E",
+      "explanation": "We begin by determining the prime factorization of\n\\(2025\\)\n.\n\\[\\begin{align*}\n2025&= 25\\times81\\\\\n&=5\\times5\\times9\\times9\\\\\n&=5\\times5\\times3\\times3\\times3\\times3\\\\\n&=3^4\\times5^2\\end{align*}\\]\nThere are exactly\n\\(15\\)\npositive factors of\n\\(2025\\)\n. These are:\n\\(1\\)\n,\n\\(3\\)\n,\n\\(3^2\\)\n,\n\\(3^3\\)\n,\n\\(3^4\\)\n,\n\\(5\\)\n,\n\\(5^2\\)\n,\n\\(3\\times5\\)\n,\n\\(3^2\\times5\\)\n,\n\\(3^3\\times5\\)\n,\n\\(3^4\\times 5\\)\n,\n\\(3\\times5^2\\)\n,\n\\(3^2\\times5^2\\)\n,\n\\(3^3\\times5^2\\)\n, and\n\\(3^4\\times 5^2\\)\nWe are asked to express\n\\(2025\\)\nas\nthe product of two positive integers\n\\(n\\)\nand\n\\(m^2\\)\n, where\n\\(m^2\\)\nis a perfect square. Of the\n\\(15\\)\npositive factors, the following are\nperfect squares:\n\\(1\\)\n,\n\\(3^2\\)\n,\n\\(3^4\\)\n,\n\\(5^2\\)\n,\n\\(3^2\\times5^2\\)\n, and\n\\(3^4\\times 5^2\\)\nThese are all the possible values of\n\\(m^2\\)\n, and so the values of\n\\(m\\)\nare:\n\\(1\\)\n,\n\\(3\\)\n,\n\\(5\\)\n,\n\\(3^2\\)\n,\n\\(3\\times5\\)\n, and\n\\(3^2\\times5\\)\n.\nThus, the ordered pairs of positive integers\n\\((m,n)\\)\nfor which\n\\(m^2\\times n=2025\\)\nare:\n\\((1,3^4\\times5^2)\\)\n,\n\\((3,3^2\\times5^2)\\)\n,\n\\((5,3^4)\\)\n,\n\\((3^2,5^2)\\)\n,\n\\((3\\times5,3^2)\\)\n,\n\\((3^2\\times5,1)\\)\nTherefore, there are\n\\(6\\)\nsuch\nordered pairs.\nIt is interesting to note that each of the\n\\(6\\)\nvalues of\n\\(n\\)\nis also a perfect square. Can you see\nwhy this occurs?"
+    },
+    {
+      "number": 20,
+      "question": "In the diagram, each of a, b and c is greater than zero.\nWhich of the following expressions is not equal to the\na\nperimeter of this polygon?",
+      "choices": {
+        "A": "4a+4b",
+        "B": "a+b+7c\nb",
+        "C": "8c",
+        "D": "2a+2b+4c",
+        "E": "3a+3b+2c c\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "B",
+      "explanation": "In the first diagram shown, we label the vertices of the polygon\nand the length\n\\(ST=c\\)\n, since\n\\(ST=QR\\)\n.\nNext, we extend\n\\(UT\\)\nby a length\nequal to\n\\(SR\\)\n, and we extend\n\\(QR\\)\nby a length equal to\n\\(ST\\)\n, as shown in the second diagram.\nEach of the angles in the polygon is a right angle, and so these two\nextended line segments are perpendicular to each other and will meet at\na point that we label\n\\(V\\)\n.\nThat is,\n\\(STVR\\)\nis a rectangle with\n\\(TV=SR=b\\)\nand\n\\(RV=ST=c\\)\n.\nEach of the following expressions is equal to the perimeter of the\noriginal polygon\n\\[\\begin{align*}\n&PQ+QR+SR+ST+TU+PU\\\\\n=\\ & PQ+QR+ST+SR+TU+PU\\ (\\text{reordering the lengths})\\\\\n=\\ & PQ+QR+RV+TV+TU+PU\\ (\\text{since }RV=ST \\text{ and } TV=SR)\\\\\n=\\ & PQ+QV+UV+PU\\ (\\text{since }QR+RV=QV \\text{ and }\nTV+TU=UV)\\end{align*}\\]\nwhich is the perimeter of\n\\(PQVU\\)\n.\nEach of the angles in\n\\(PQVU\\)\nis a\nright angle, and\n\\(PQ=PU\\)\n, and thus\n\\(PQVU\\)\nis a square.\nSince\n\\(PQ=UV=UT+TV=a+b\\)\n, and\n\\(PU=QV=QR+RV=c+c=2c\\)\n, then\n\\(a+b=2c\\)\n.\nSummarizing, the perimeter of the original polygon is equal to the\nperimeter of square\n\\(PQVU\\)\n, and each\nside length of square\n\\(PQVU\\)\ncan be\nexpressed as\n\\(a+b\\)\nor as\n\\(2c\\)\nsince\n\\(a+b=2c\\)\n.\nIf each of the\n\\(4\\)\nside lengths is\nexpressed as\n\\(a+b\\)\n, then the\nperimeter of\n\\(PQVU\\)\n(and thus the\nperimeter of the original polygon), is equal to\n\\((a+b)+(a+b)+(a+b)+(a+b)=4a+4b\\)\n.\nIf\n\\(3\\)\nside lengths are expressed as\n\\(a+b\\)\nand\n\\(1\\)\nside length is expressed as\n\\(2c\\)\n, then the perimeter is\n\\((a+b)+(a+b)+(a+b)+(2c)=3a+3b+2c\\)\n.\nIf\n\\(2\\)\nside lengths are expressed as\n\\(a+b\\)\nand\n\\(2\\)\nside lengths are expressed as\n\\(2c\\)\n, then the perimeter is\n\\((a+b)+(a+b)+(2c)+(2c)=2a+2b+4c\\)\n.\nIf\n\\(1\\)\nside length is expressed as\n\\(a+b\\)\nand\n\\(3\\)\nside lengths are expressed as\n\\(2c\\)\n, then the perimeter is\n\\((a+b)+(2c)+(2c)+(2c)=a+b+6c\\)\n.\nFinally, if all\n\\(4\\)\nsides lengths are\nexpressed as\n\\(2c\\)\n, the perimeter is\n\\((2c)+(2c)+(2c)+(2c)=8c\\)\n.\nOf the expressions given,\n\\(a+b+7c\\)\nremains, and since\n\\(a+b+7c=2c+7c=9c\\)\nis not equal to the perimeter, then the correct answer is (B)."
+    },
+    {
+      "number": 21,
+      "question": "In the diagram, each letter from A to H is equal to a\ndifferent integer from 1 to 8. Also, A E\n• H is a perfect square and is 1 more than D B F\n• 5 and 8 are in the same row C G\n• C is a multiple of both G and D D H\n• B is the largest prime number in the set\n• The value of B+G is even\nWhat is the value of F?",
+      "choices": {
+        "A": "2",
+        "B": "6",
+        "C": "1",
+        "D": "7",
+        "E": "8"
+      },
+      "answer": "A",
+      "explanation": "\\(H\\)\nis a perfect square and is\n\\(1\\)\nmore than\n\\(D\\)\n.\nThe perfect squares from\n\\(1\\)\nto\n\\(8\\)\ninclusive are\n\\(1\\)\nand\n\\(4\\)\n. Since\n\\(H\\)\nis one more than\n\\(D\\)\n,\n\\(H\\)\ncannot be equal to\n\\(1\\)\n(since\n\\(D\\neq0\\)\n), and so\n\\(H=4\\)\nand\n\\(D=3\\)\n.\n\\(B\\)\nis the largest prime number in\nthe set, and so\n\\(B=7\\)\n.\n\\(C\\)\nis a multiple of both\n\\(G\\)\nand\n\\(D\\)\n. Since\n\\(D=3\\)\n, then\n\\(C=6\\)\nand\n\\(G\\)\nis equal to either\n\\(1\\)\nor\n\\(2\\)\n(since\n\\(6\\)\nis a multiple of each of these).\nThe value of\n\\(B+G\\)\nis even, and since\n\\(B=7\\)\n, then\n\\(G=1\\)\n.\nThe letters which have not been assigned values are\n\\(A\\)\n,\n\\(E\\)\nand\n\\(F\\)\n, and the integers which have\nnot been assigned are\n\\(2\\)\n,\n\\(5\\)\nand\n\\(8\\)\n.\nSince\n\\(5\\)\nand\n\\(8\\)\nare in the same row and\n\\(A\\)\nand\n\\(E\\)\nare the two remaining unassigned\nletters that are in the same row, then\n\\(A\\)\nand\n\\(E\\)\nare\n\\(5\\)\nand\n\\(8\\)\nin some order, which leaves\n\\(F=2\\)\n."
+    },
+    {
+      "number": 22,
+      "question": "ABCD has vertices A(−3,−2), B(0,r), C(6,10), and D(s,t). AB is parallel to CD,\nBC is parallel to AD, and r < 0. What is the value of r+s+t?",
+      "choices": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "14"
+      },
+      "answer": "B",
+      "explanation": "Solution 1\n:\nThe opposite sides of\n\\(ABCD\\)\nare\nparallel, and so\n\\(ABCD\\)\nis a\nparallelogram. The opposite sides of a parallelogram are equal in\nlength, and so\n\\(AB=CD\\)\nand\n\\(AD=BC\\)\n.\nSince the value of\n\\(r+s+t\\)\nis equal\nto a constant, we may choose any location for\n\\(B(0,r)\\)\nprovided that it satisfies the\ngiven condition\n\\(r<0\\)\n. We choose\n\\(r=-2\\)\n, so that the\n\\(y\\)\n-coordinate of\n\\(B(0,r)\\)\nis equal to the\n\\(y\\)\n-coordinate of\n\\(A(-3,-2)\\)\n, and so\n\\(AB\\)\nis a horizontal line segment as\nshown.\nIn this case, the length of\n\\(AB\\)\nis equal to the positive difference between the\n\\(x\\)\n-coordinates of\n\\(A\\)\nand\n\\(B\\)\n, which is\n\\(0-(-3)=3\\)\n.\n\\(CD\\)\nis parallel to\n\\(AB\\)\n, and so\n\\(CD\\)\nmust also be a horizontal line\nsegment. Thus, points\n\\(C(6,10)\\)\nand\n\\(D(s,t)\\)\nhave equal\n\\(y\\)\n-coordinates, and so\n\\(t=10\\)\n. Further,\n\\(CD\\)\nhas the same length as\n\\(AB\\)\n, and so\n\\(6-s=3\\)\nor\n\\(s=3\\)\n.\nTherefore, the value of\n\\(r+s+t=-2+3+10=11\\)\n.\nSolution 2\n:\nThe opposite sides of\n\\(ABCD\\)\nare\nparallel, and so\n\\(ABCD\\)\nis a\nparallelogram. The opposite sides of a parallelogram are equal in\nlength, and so\n\\(AB=CD\\)\nand\n\\(AD=BC\\)\n.\nSince\n\\(AB\\)\nand\n\\(CD\\)\nare parallel and equal in length, then\nthe vertical distance between\n\\(A\\)\nand\n\\(B\\)\nmust equal the vertical distance\nbetween\n\\(C\\)\nand\n\\(D\\)\n, and the horizontal distance between\n\\(A\\)\nand\n\\(B\\)\nmust equal the horizontal distance\nbetween\n\\(C\\)\nand\n\\(D\\)\n.\nThe vertical distance between two points is equal to the non-negative\ndifference between their\n\\(y\\)\n-coordinates, and so\n\\(-2-r=t-10\\)\n(assuming\n\\(r\\leq-2\\)\nand\n\\(t\\geq10\\)\nas in the diagram).\nSimplifying, we get\n\\(-2+10=t+r\\)\nand\nso\n\\(t+r=8\\)\n.\nThe horizontal distance between two points is equal to the non-negative\ndifference between their\n\\(x\\)\n-coordinates, and so\n\\(0-(-3)=6-s\\)\n(assuming\n\\(s<6\\)\nas in the diagram).\nSimplifying, we get\n\\(0+3=6-s\\)\nor\n\\(s=6-3\\)\nand so\n\\(s=3\\)\n.\nTherefore, the value of\n\\(r+s+t=(r+t)+s=8+3=11\\)\n. From Solution 1, we\nnote that\n\\(r=-2\\)\n,\n\\(s=3\\)\n,\n\\(t=10\\)\nare values satisfying the given\nconditions and for which\n\\(r+s+t=11\\)\n."
+    },
+    {
+      "number": 23,
+      "question": "The number 2013 is multiplied by a positive integer n. The last four digits of the\nresult are 2025. What is the sum of the digits of the smallest possible value of n?",
+      "choices": {
+        "A": "17",
+        "B": "13",
+        "C": "15",
+        "D": "14",
+        "E": "16"
+      },
+      "answer": "E",
+      "explanation": "Solution 1\n:\nLet the last three digits of\n\\(n\\)\nbe\n\\(abc\\)\n. That is,\n\\(n\\)\nhas units digit\n\\(c\\)\n, tens digit\n\\(b\\)\nand hundreds digit\n\\(a\\)\n.\n(By the end of this solution, we will have demonstrated why considering\nonly the last three digits of\n\\(n\\)\nwas\nsufficient.)\nThe units digit of the product\n\\(2013\\times\nn\\)\nis equal to the units digit of\n\\(3\\times c\\)\n.\n\\[\\begin{array}[t]{cccccc}\n&&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!0\\!\\!\\!&\\!\\!\\!1\\!\\!\\!&\\!\\!\\!3\\!\\!\\!\n\\\\ \\times\n&&&\\!\\!\\!a\\!\\!\\!&\\!\\!\\!b\\!\\!\\!&\\!\\!\\!c\\!\\!\\! \\\\\n\\hline\n&\\dots&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!0\\!\\!\\!&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\end{array}\\]\nSince the units digit of the product\n\\(2013\\times n\\)\nis 5, then the units digit\nof\n\\(3\\times c\\)\nis\n\\(5\\)\n, and so\n\\(c=5\\)\n.\n(You should confirm for yourself that this is the only possible value of\n\\(c\\)\n.)\n\\[\\begin{array}[t]{cccccc}\n&&\\!\\!2\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!&\\!1\\!\\!\\!&\\!\\!\\!3\\!\\!\\!\n\\!\\!\\\\ \\times &&&&&\\!\\!\\!\\!5\\!\\!\\! \\!\\!\\!\\\\ \\hline\n&\\!\\!\\!1\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!&\\!0\\!\\!\\!\\!\\!&\\!6\\!\\!\\!&\\!5\\!\\!\\!\n\\end{array}\\]\nContinuing the long multiplication, the tens digit of\n\\(n\\)\nis\n\\(b\\)\n, and so the tens digit of\n\\(2013\\times n\\)\nis equal to the units digit\nof\n\\(6+3b\\)\n, as shown.\nSince the units digit of\n\\(6+3b\\)\nis\n\\(2\\)\n, then the units digit of\n\\(3b\\)\nis\n\\(6\\)\n, and so\n\\(b=2\\)\n.\n(You should confirm for yourself that this is the only possible value of\n\\(b\\)\n.)\n\\[\\begin{array}[t]{cccccc}\n&&\\!\\!\\!2\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!1\\!\\!\\!&\\!\\!\\!3\\!\\!\\!\n\\\\ \\times &&&&\\!\\!\\!b\\!\\!\\!&\\!\\!\\!5\\!\\!\\! \\\\ \\hline\n&\\!\\!\\!1\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!6\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\\\\n&&&\\dots&\\!\\!\\!3b\\!\\!\\!&\n\\\\ \\hline &&&\\dots&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\end{array}\\]\nThe multiplication completed to this point is shown to the\nright.\nWe have determined that the last two digits of the product\n\\(2013\\times n\\)\nare\n\\(25\\)\nexactly when the last two digits of\n\\(n\\)\nare\n\\(25\\)\n.\n\\[\\begin{array}[t]{cccccc}\n&&\\!\\!\\!2\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!1\\!\\!\\!&\\!\\!\\!3\\!\\!\\!\n\\\\ \\times &&&&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\! \\\\ \\hline\n&\\!\\!\\!1\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!6\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\\\\n&\\!\\!\\!4\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!2\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!6\\!\\!\\!&\n\\\\ \\hline &&&\\dots&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\end{array}\\]\nContinuing the long multiplication, the hundreds digit of\n\\(n\\)\nis\n\\(a\\)\n, and so the hundreds digit of\n\\(2013\\times n\\)\nis equal to the units digit\nof\n\\(1+0+2+3a\\)\n(the\n\\(1\\)\nis the \"carry\" from the tens\ncolumn).\nSince the units digit of\n\\(3+3a\\)\nis\n\\(0\\)\n, then the units digit of\n\\(3a\\)\nis\n\\(7\\)\n, and so\n\\(a=9\\)\n.\n(You should confirm that this is the only possible value of\n\\(a\\)\n.)\n\\[\\begin{array}[t]{cccccc}\n&&\\!\\!\\!2\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!&\\!\\!\\!1\\!\\!\\!&\\!\\!\\!3\\!\\!\\!\n\\\\ \\times\n&&&\\!\\!\\!a\\!\\!\\!\\!&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\! \\\\\n\\hline\n&\\!\\!\\!1\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!&\\!\\!\\!6\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\\\\n&\\!\\!\\!4\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!0\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!\\!&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!6\\!\\!\\!&\n\\\\\n&&\\dots&\\!\\!\\!3a\\!\\!\\!&&\n\\\\ \\hline\n&&\\dots&\\!\\!\\!0\\!\\!\\!&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\end{array}\\]\nThe last three digits of\n\\(2013\\times\nn\\)\nare\n\\(025\\)\nexactly when the\nlast three digits of\n\\(n\\)\nare\n\\(925\\)\n(that is,\n\\(a=9\\)\n,\n\\(b=2\\)\n,\n\\(c=5\\)\nare the only possibilities for\n\\(a\\)\n,\n\\(b\\)\n,\n\\(c\\)\n).\nThe multiplication completed to this point is shown below.\n\\[\\begin{array}[t]{cccccccc}\n&&&&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!0\\!\\!\\!&\\!\\!\\!1\\!\\!\\!&\\!\\!\\!3\\!\\!\\!\n\\\\\n\\times\n&&&&&\\!\\!\\!9\\!\\!\\!&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\\\ \\hline\n&&&\\!\\!\\!1\\!\\!\\!&\\!\\!\\!0\\!&\\!\\!\\!0\\!\\!&\\!\\!\\!6\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\\\\n&&&\\!\\!\\!4\\!\\!&\\!\\!\\!0\\!&\\!\\!\\!2\\!\\!&\\!\\!\\!6\\!\\!\\!&\n\\\\\n&\\!\\!\\!1\\!\\!&\\!\\!\\!8\\!\\!\n&\\!\\!\\!1\\!\\!&\\!\\!\\!1\\!&\\!\\!\\!7\\!\\!&&\n\\\\ \\hline\n&\\!\\!\\!\\!1\\!\\!\\!&\\!\\!\\!\\!8\\!\\!\\!&\\!\\!\\!\\!6\\!\\!\\!&\\!\\!\\!\\!\\!2\\!\\!\\!&\\!\\!\\!\\!0\\!\\!\\!&\\!\\!\\!2\\!\\!\\!&\\!\\!\\!5\\!\\!\\!\n\\end{array}\\]\nThis shows that when\n\\(n=925\\)\n, the\nlast four digits of the product\n\\(2013\\times\nn\\)\nare\n\\(2025\\)\n, as\nrequired.\nAdding additional digits to\n\\(n\\)\nwill\nincrease the value of\n\\(n\\)\n, and since\nwe are asked for the smallest possible value of\n\\(n\\)\n, we stop here.\nThus, the smallest possible value of\n\\(n\\)\nfor which\n\\(2013\\times n\\)\nhas last four digits\n\\(2025\\)\n,\nis\n\\(n=925\\)\n, and so the sum of the\ndigits of\n\\(n\\)\nis\n\\(9+2+5=16\\)\n.\nSolution 2\n:\nWe begin by showing that every positive integer having last two\ndigits\n\\(25\\)\nis a multiple of\n\\(25\\)\n.\n(It is worth noting that it is\nnot\ntrue that every multiple of\n\\(25\\)\nhas last two digits\n\\(25\\)\n.)\nAll positive integers whose last two digits are\n\\(25\\)\n, are\n\\(25\\)\nmore than some non-negative multiple\nof\n\\(100\\)\n.\nThat is, all positive integers whose last two digits are\n\\(25\\)\ncan be expressed as\n\\(100k+25\\)\nfor some integer\n\\(k\\geq0\\)\n.\nSince\n\\(100k\\)\nis divisible by\n\\(25\\)\n, and\n\\(25\\)\nis divisible by\n\\(25\\)\n, then\n\\(100k+25\\)\nis divisible by\n\\(25\\)\n.\nThus, every positive integer whose last two digits are\n\\(25\\)\nis a multiple of\n\\(25\\)\n, and so\n\\(2013\\times n\\)\nis a multiple of\n\\(25\\)\n.\nSince\n\\(2013=3\\times11\\times61\\)\ndoes\nnot have a prime factor of\n\\(5\\)\n, then\n\\(2013\\times n\\)\nis a multiple of\n\\(25\\)\nexactly when\n\\(n\\)\nis a multiple of\n\\(25\\)\n.\nThe last two digits of\n\\(2013\\times n\\)\nare equal to the two-digit number formed by the last two digits of the\nproduct of\n\\(13\\)\nand the last two\ndigits of\n\\(n\\)\n.\nWhat are the last two digits of\n\\(n\\)\n?\nSince\n\\(n\\)\nis a multiple of\n\\(25\\)\n, then the last two digits of\n\\(n\\)\ncould be\n\\(25\\)\n,\n\\(50\\)\n,\n\\(75\\)\n, or\n\\(00\\)\n.\n(You should confirm that these are the only possibilities.)\nThus, the last two digits of\n\\(2013 \\times\nn\\)\nare equal to the last two digits of\n\\(13\\times25\\)\nor\n\\(13\\times50\\)\nor\n\\(13\\times75\\)\nor\n\\(13\\times 00\\)\n, which are\n\\(25\\)\n,\n\\(50\\)\n,\n\\(75\\)\n, and\n\\(00\\)\nrespectively.\nSince we require the last two digits of\n\\(2013\\times n\\)\nto be\n\\(25\\)\n, then the last two digits of\n\\(n\\)\nare\n\\(25\\)\n.\nWe have reduced the problem to finding the smallest value of the\npositive integer\n\\(n\\)\nwith last two\ndigits\n\\(25\\)\nso that the last four\ndigits of\n\\(2013\\times n\\)\nare\n\\(2025\\)\n.\nWe substitute\n\\(n=25, 125, 225, 325,425,\n\\dots\\)\n, and so on, in turn, into the product\n\\(2013 \\times n\\)\n.\nEvaluating these products, we determine that\n\\(2013\\times 925 = 1\\,862\\,025\\)\nis the first\ntime that the last four digits of\n\\(2013\\times\nn\\)\nare\n\\(2025\\)\n.\nThus, the smallest possible value of\n\\(n\\)\nfor which\n\\(2013\\times n\\)\nhas last four digits\n\\(2025\\)\nis\n\\(n=925\\)\n, and the sum of the digits of\n\\(n\\)\nis\n\\(9+2+5=16\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "In the diagram, circles are connected if they are joined\nby a line segment. Each circle is filled with one integer\nso that\n• the positive difference between each pair of integers\nin connected circles is d, and\n• the sum of the five integers in the circles is 54.\nFor how many different values of d between 1 and 20\ninclusive can the circles be filled in this way?",
+      "choices": {
+        "A": "4",
+        "B": "12",
+        "C": "8",
+        "D": "20",
+        "E": "16"
+      },
+      "answer": "E",
+      "explanation": "Suppose the integer in the centre circle is\n\\(a\\)\n.\nThen each integer in a circle connected to the centre circle is either\n\\(d\\)\nmore than\n\\(a\\)\n, which is\n\\(a+d\\)\n, or it is\n\\(d\\)\nless than\n\\(a\\)\n, which is\n\\(a-d\\)\n.\nThe integers in the two circles connected to the centre could both be\n\\(a+d\\)\n, as in Figure 1 below, or they\ncould both be\n\\(a-d\\)\n, as in Figure 2,\nor one could be\n\\(a-d\\)\nand one could\nbe\n\\(a+d\\)\n, as in Figure 3.\nWe note that in the last case (Figure 3), swapping locations of the\n\\(a-d\\)\nand the\n\\(a+d\\)\ndoes not change the integers in the\nfinal two empty circles (since they still depend on\n\\(a+d\\)\nand\n\\(a-d\\)\n), and thus does not change the sum of\nthe five integers.\nFigure 1\nFigure 2\nFigure 3\nNext, we explain why it is possible to place integers into the\nremaining two circles (in each of the three cases above) so that the\npositive difference between each pair of integers in connected circles\nis\n\\(d\\)\n.\nFor the case that began in Figure 1, the integers in the two empty\ncircles are either\n\\(d\\)\nmore than\n\\(a+d\\)\n, which is\n\\(a+2d\\)\n, or they are\n\\(d\\)\nless than\n\\(a+d\\)\n, which is\n\\(a\\)\n.\nThese integers could both be\n\\(a+2d\\)\n,\nas in Figure 1a below, or they could both be\n\\(a\\)\n, as in Figure 1b, or one could be\n\\(a+2d\\)\nand one could be\n\\(a\\)\n, as in Figure 1c.\nWe note that in the last case (Figure 1c), swapping locations of the\nfinal two integers,\n\\(a+2d\\)\nand\n\\(a\\)\n, does not change the sum of the five\nintegers.\nFigure 1a\nFigure 1b\nFigure 1c\nFor the case that began in Figure 2, the integers in the two empty\ncircles are either\n\\(d\\)\nmore than\n\\(a-d\\)\n, which is\n\\(a\\)\n, or they are\n\\(d\\)\nless than\n\\(a-d\\)\n, which is\n\\(a-2d\\)\n.\nThese integers could both be\n\\(a\\)\n, as\nin Figure 2a below, or they could both be\n\\(a-2d\\)\n, as in Figure 2b, or one could be\n\\(a\\)\nand one could be\n\\(a-2d\\)\n, as in Figure 2c.\nWe again note that in the last case (Figure 2c), swapping locations of\nthe final two integers,\n\\(a\\)\nand\n\\(a-2d\\)\n, does not change the sum of the five\nintegers.\nFigure 2a\nFigure 2b\nFigure 2c\nFinally, for the case that began in Figure 3, each integer in an\nempty circle must have a positive difference of\n\\(d\\)\nwith both\n\\(a-d\\)\nand\n\\(a+d\\)\n.\nThe integer\n\\(d\\)\nmore than\n\\(a-d\\)\nis\n\\(a\\)\n, and the integer\n\\(d\\)\nless than\n\\(a-d\\)\nis\n\\(a-2d\\)\n.\nThe integer\n\\(d\\)\nmore than\n\\(a+d\\)\nis\n\\(a+2d\\)\n, and the integer\n\\(d\\)\nless than\n\\(a+d\\)\nis\n\\(a\\)\n.\nThus,\n\\(a\\)\nis the only integer that\nhas a positive difference of\n\\(d\\)\nwith\nboth\n\\(a-d\\)\nand\n\\(a+d\\)\n, and so the integers in the two empty\ncircles must each be equal to\n\\(a\\)\n, as\nshown in Figure 3a.\nFigure 3a\nSuppose that the sum of the five integers in the circles is\n\\(S\\)\n.\nFor Case 1a (which corresponds to Figure 1a), adding the five integers\nin the figure, we get\n\\(S=a+(a+d)+(a+2d)+(a+d)+(a+2d)=5a+6d\\)\n.\nIn the table below, we determine the value of\n\\(S\\)\nfor each of the\n\\(7\\)\ncases.\nCase 1a\nCase 1b\nCase 1c\nCase 2a\nCase 2b\nCase 2c\nCase 3a\n\\(S=5a+6d\\)\n\\(S=5a+2d\\)\n\\(S=5a+4d\\)\n\\(S=5a-2d\\)\n\\(S=5a-6d\\)\n\\(S=5a-4d\\)\n\\(S=5a\\)\nWe must determine the number of different integers\n\\(d\\)\n, between\n\\(1\\)\nand\n\\(20\\)\ninclusive, for which at least one of\nthe seven expressions for\n\\(S\\)\nis\nequal to\n\\(54\\)\nand\n\\(a\\)\nis an integer.\nConsider Case 1a, from which we get\n\\(5a+6d=54\\)\n.\nSince both\n\\(a\\)\nand\n\\(d\\)\nare integers, and\n\\(d\\)\nis between\n\\(1\\)\nand\n\\(20\\)\ninclusive, we can systematically\nsubstitute values of\n\\(d\\)\ninto this\nequation, and then solve for\n\\(a\\)\nto\ndetermine if\n\\(a\\)\nis an integer.\nFor example if\n\\(d=1\\)\n, we get\n\\(5a+6\\times1=54\\)\nor\n\\(5a=48\\)\n.\nHowever, there is no integer\n\\(a\\)\nfor\nwhich\n\\(5a=48\\)\nand so\n\\(d=1\\)\nis not a possible value of\n\\(d\\)\nin Case 1a. Substituting\n\\(d=2\\)\nand\n\\(d=3\\)\nsimilarly give non-integer values of\n\\(a\\)\n.\nWhen\n\\(d=4\\)\n, we get\n\\(5a+6\\times4=54\\)\nand so\n\\(5a=30\\)\nor\n\\(a=6\\)\n.\nIn this case, the pair of integers\n\\(d=4\\)\nand\n\\(a=6\\)\nsatisfy the equation\n\\(5a+6d=54\\)\n.\nSubstituting\n\\(d=4\\)\nand\n\\(a=6\\)\ninto Figure 1a, we get the following\ndiagram.\nWe can confirm that the positive difference between each pair of\nintegers in connected circles is\n\\(4\\)\n(an integer between\n\\(1\\)\nand\n\\(20\\)\ninclusive), and the sum of the five\nintegers in the circles is\n\\(54\\)\n, as\nrequired. Thus\n\\(d=4\\)\nis a possible\nvalue satisfying the given conditions.\nWe can systematically continue to substitute\n\\(d=5,6,7,\\dots, 20\\)\ninto\n\\(5a+6d=54\\)\nand solve the equation to\ndetermine which values of\n\\(d\\)\ngive\ninteger values of\n\\(a\\)\n.\nThe next smallest value of\n\\(d\\)\nfor\nwhich\n\\(a\\)\nis an integer is\n\\(d=9\\)\n. In this case, we get\n\\(5a+6\\times9=54\\)\nand so\n\\(5a=0\\)\nor\n\\(a=0\\)\n.\nWe could continue in this systematic way, however since there are\n\\(20\\)\npossible values of\n\\(d\\)\nand\n\\(7\\)\ncases to check, this would take a while\nto complete. Instead, we might recognize that\n\\(d=4\\)\n,\n\\(a=6\\)\nand\n\\(d=9\\)\n,\n\\(a=0\\)\nare both solutions to\n\\(5a+6d=54\\)\n.\nNotice that from the first solution to the second, the value of\n\\(d\\)\nincreases by\n\\(5\\)\n, and the value of\n\\(a\\)\ndecreases by\n\\(6\\)\n.\nCan you see why increasing\n\\(d\\)\nby\n\\(5\\)\nand decreasing\n\\(a\\)\nby\n\\(6\\)\ngives the next possible pair of\nintegers for which\n\\(5a+6d=54\\)\n? (Hint:\nTake a close look at the left side of the equation.)\nIf we increase\n\\(d\\)\nby\n\\(5\\)\nagain, and decrease\n\\(a\\)\nby\n\\(6\\)\n, we get\n\\(d=9+5=14\\)\nand\n\\(a=0-6=-6\\)\n, and since\n\\(5a+6d=5\\times(-6)+6\\times14=-30+84=54\\)\n,\nthen\n\\(d=14\\)\nand\n\\(a=-6\\)\nis a solution to the equation (and\nin fact, this is the next smallest value of\n\\(d\\)\nthat works).\nThe final integer value of\n\\(d\\)\nbetween\n\\(1\\)\nand\n\\(20\\)\ninclusive for which\n\\(5a+6d=54\\)\nis\n\\(d=14+5=19\\)\n, and in this case\n\\(a=-6-6=-12\\)\nor\n\\((d,a)=(19, -12)\\)\nTherefore, Case 1a gives\n\\(d=4,9,14\\)\n,\nand\n\\(19\\)\n, or\n\\(4\\)\nvalues of\n\\(d\\)\nwhich satisfy the given conditions.\nWe continue in this way for each of the first four cases, and\nsummarize all possible integer solutions for those cases in the table\nbelow.\nCase 1a\n\\(5a+6d=54\\)\n\\((d,a)=(4,6),\n(9,0), (14, -6), (19, -12)\\)\n\\(d=4,9,14,19\\)\nCase 1b\n\\(5a+2d=54\\)\n\\((d,a)=(2,10),\n(7,8), (12,6), (17,4)\\)\n\\(d=2,7,12,17\\)\nCase 1c\n\\(5a+4d=54\\)\n\\((d,a)=(1,10),\n(6,6), (11, 2), (16, -2)\\)\n\\(d=1, 6, 11,\n16\\)\nCase 2a\n\\(5a-2d=54\\)\n\\((d,a)=(3,12),\n(8,14), (13, 16), (18,18)\\)\n\\(d=3, 8, 13,\n18\\)\nNotice that after the first four cases shown above, all possible\nvalues of\n\\(d\\)\nfrom\n\\(1\\)\nto\n\\(20\\)\ninclusive satisfy the given conditions\nwith the exception of\n\\(d=5,10,15\\)\n,\nand\n\\(20\\)\n.\nIn Case 3a we get,\n\\(5a=54\\)\nand so\n\\(a\\)\nis not an integer. Next, consider\nCase 2b,\n\\(5a-6d=54\\)\n.\nEach value of\n\\(d\\)\nleft to check\n(\n\\(d=5,10,15, 20\\)\n) is a multiple of\n\\(5\\)\n, and so\n\\(6d\\)\nis a multiple of\n\\(5\\)\nfor each of these possible values of\n\\(d\\)\n.\nSince\n\\(5a\\)\nis also a multiple of\n\\(5\\)\nfor all possible integers\n\\(a\\)\n, then\n\\(5a-6d\\)\nis the difference between two\nmultiples of\n\\(5\\)\n, and thus is a\nmultiple of\n\\(5\\)\n.\nHowever, the right side of the equation\n\\(5a-6d=54\\)\nis not a multiple of\n\\(5\\)\nand so\n\\(d\\)\ncannot be equal to a multiple of\n\\(5\\)\n.\nIn the final case,\n\\(5a-4d=54\\)\n, it is\nsimilarly not possible for\n\\(d\\)\nto be\nequal to a multiple of\n\\(5\\)\n.\nThus\n\\(d\\)\ncan be equal to each of the\nfirst\n\\(20\\)\npositive integers with the\nexception of\n\\(5,10,15\\)\n, and\n\\(20\\)\n, and so there are\n\\(20-4=16\\)\ndifferent possible values of\n\\(d\\)\n.\nIt is worth noting that there are many different ways to find the\ninteger solutions to each of the\n\\(7\\)\nequations (cases) above. For example, the value of each of the terms\n\\(6d\\)\n,\n\\(2d\\)\n,\n\\(4d\\)\n,\n\\(-2d\\)\n,\n\\(-6d\\)\n,\n\\(-4d\\)\n,\n\\(0d\\)\nis even for all integers\n\\(d\\)\n, and the right side of each equation,\n\\(54\\)\n, is also even. This means that\nin each equation, the value of\n\\(5a\\)\nmust be even, and so\n\\(a\\)\nis even.\nFurther, when\n\\(a\\)\nis even, the units\ndigit of\n\\(5a\\)\nis\n\\(0\\)\n. Since the units digit of\n\\(54\\)\nis\n\\(4\\)\n, what do we now know about the units\ndigit of each term containing a\n\\(d\\)\n,\nand in each case, what does that tell us about the possible values of\n\\(d\\)\n?"
+    },
+    {
+      "number": 25,
+      "question": "The list 11, 12, 14, 23, 31, 44, 45, 46, 56, 64, 67, 74 can be arranged so that the\nunits digit of each number matches the tens digit of the number that follows it. For\nexample, 12, 23, 31, 11, 14, 44, 45, 56, 67, 74, 46, 64 is one such arrangement. How\nmany such arrangements of the given list are possible?",
+      "choices": {
+        "A": "18",
+        "B": "24",
+        "C": "36",
+        "D": "30",
+        "E": "12"
+      },
+      "answer": "B",
+      "explanation": "We begin by recognizing that in the given list, each of the\ndigits\n\\(1\\)\nthrough\n\\(7\\)\noccurs at least once as a units digit,\nand at least once as a tens digit.\nFor example, the digit\n\\(1\\)\noccurs\ntwice as a units digit (\n\\(11\\)\nand\n\\(31\\)\n), and three times as a tens\ndigit (\n\\(11\\)\n,\n\\(12\\)\nand\n\\(14\\)\n).\nCounting the number of times each of the digits\n\\(1\\)\nthrough\n\\(7\\)\noccurs as a units digit and as a tens\ndigit, we get:\nDigit\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(7\\)\nNumber of times occurring as a units digit\n\\(2\\)\n\\(1\\)\n\\(1\\)\n\\(4\\)\n\\(1\\)\n\\(2\\)\n\\(1\\)\nNumber of times occurring as a tens digit\n\\(3\\)\n\\(1\\)\n\\(1\\)\n\\(3\\)\n\\(1\\)\n\\(2\\)\n\\(1\\)\nThe units digit of each number in the list matches the tens digit of\nthe number that follows it.\nThis tells us that if we ignore the tens digit of the first number in\nthe list and the units digit of the last number in the list, then the\nnumber of times that each digit occurs as a units digit must be equal to\nthe number of times that it occurs as a tens digit.\nLooking back to the table above, we see that this is true for all digits\nexcept 1 and 4.\nSince the digit 1 occurs twice as a units digit and three times as a\ntens digit, then the tens digit of the first number in the list must be\nequal to 1.\nSimilarly, the digit 4 occurs four times as a units digit and three\ntimes as a tens digit, and so the units digit of the last number in the\nlist must be equal to 4.\nIgnoring the number 14 for a moment, we separate the 11 remaining\nnumbers into two distinct lists, which we call\n\\(A\\)\nand\n\\(B\\)\n.\n\\[A:\n11,12,23,31 \\ \\ \\ \\ \\ \\ B: 44,45,46,56,64,67,74\\]\nEach digit in\n\\(A\\)\nis less than or equal to\n\\(3\\)\n, and each digit in\n\\(B\\)\nis greater than or equal to\n\\(4\\)\n.\nSince\n\\(14\\)\nis the only number given\nthat does not appear in\n\\(A\\)\nor\n\\(B\\)\n, and\n\\(14\\)\nhas a digit that appears in\n\\(A\\)\nand a digit that appears in\n\\(B\\)\n, then\n\\(14\\)\nis the only number that can âconnectâ\nthe numbers in\n\\(A\\)\nto those in\n\\(B\\)\n.\nFurther, this tells us that the numbers in\n\\(A\\)\nmust be arranged and then placed before\nan arrangement of the numbers in\n\\(B\\)\n,\nwith\n\\(14\\)\nappearing between the two\narrangements.\nAlso, the arrangement of the numbers in\n\\(A\\)\nmust begin and end with a\n\\(1\\)\n, and the arrangement of the numbers in\n\\(B\\)\nmust begin and end with a\n\\(4\\)\n(since\n\\(14\\)\noccurs between the two lists).\nNext, we count the number of different ways to arrange the numbers in\n\\(A\\)\n, starting and ending with\n\\(1\\)\n.\nWe begin by recognizing that each of the digits\n\\(2\\)\nand\n\\(3\\)\noccurs exactly once as a units digit\nand once as a tens digit, and so\n\\(12\\)\n,\n\\(23\\)\n,\n\\(31\\)\nmust appear together in this order\n(the two\n\\(2\\)\ns must occur together and\nthe two\n\\(3\\)\ns must occur\ntogether).\nThe list must begin and end with a\n\\(1\\)\n, and so there are\n\\(2\\)\npossible locations for the\n\\(11\\)\nand thus\n\\(2\\)\npossible arrangements of the numbers in\n\\(A\\)\n:\n\\(11,\n12, 23, 31\\)\n, and\n\\(12, 23, 31,\n11\\)\n.\nNext, we count the number of different ways to arrange the numbers in\n\\(B\\)\n, starting and ending with\n\\(4\\)\n.\nWe begin by recognizing that each of the digits\n\\(5\\)\nand\n\\(7\\)\noccurs exactly once as a units digit\nand once as a tens digit, and so\n\\(45\\)\n,\n\\(56\\)\nmust appear together in this order\n(the two\n\\(5\\)\ns must occur together),\nand\n\\(67\\)\n,\n\\(74\\)\nmust appear together in this order\n(the two\n\\(7\\)\ns must occur\ntogether).\nThe arrangement ends with a\n\\(4\\)\n, and\nthus cannot end with\n\\(45\\)\n,\n\\(56\\)\n, and so at least one more number must\nimmediately follow\n\\(45\\)\n,\n\\(56\\)\n.\nThere are two such possibilities:\n\\(45, 56,\n64\\)\n, and\n\\(45, 56, 67, 74\\)\n(recall that\n\\(67, 74\\)\nmust remain\ntogether), which leads to exactly two distinct cases to consider.\nCase 1:\n\\(\\boldsymbol{45, 56, 64}\\)\noccur\ntogether in this order.\nIn this case, the remaining numbers are\n\\(44\\)\n,\n\\(46\\)\n,\n\\(67\\)\n, and\n\\(74\\)\n.\nSince\n\\(44\\)\nhas two equal digits, its\nlocation in the arrangement of the\n\\(B\\)\nlist cannot change the first digit in\nthe list (which must be\n\\(4\\)\n), and\ncannot change the last digit in the list (which must also be\n\\(4\\)\n), and thus we ignore\n\\(44\\)\nfor the moment.\nThe remaining numbers,\n\\(46\\)\n,\n\\(67\\)\n,\n\\(74\\)\nmust occur together in this order. Can\nyou see why?\nSince the blocks\n\\(45, 56, 64\\)\nand\n\\(46, 67, 74\\)\nmust each occur together\nin their respective orders, this gives two possible arrangements of the\n\\(B\\)\nlist (ignoring the\n\\(44\\)\n).\nThese are:\n\\(45, 56, 64, 46, 67, 74\\)\n,\nand\n\\(46, 67, 74, 45, 56, 64\\)\n.\nNext, we determine the number of different ways to place\n\\(44\\)\ninto each of these arrangements.\nIn the\n\\(45, 56, 64, 46, 67, 74\\)\narrangement, the\n\\(44\\)\nmay appear at\nthe start, at the end, or between the\n\\(64\\)\nand\n\\(46\\)\n, which gives\n\\(3\\)\ndifferent arrangements of the\n\\(B\\)\nlist. (These are:\n\\(44, 45, 56, 64, 46, 67, 74\\)\n, and\n\\(45, 56, 64, 46, 67, 74, 44\\)\n, and\n\\(45, 56, 64, 44, 46, 67, 74\\)\n.)\nIn the\n\\(46, 67, 74, 45, 56, 64\\)\narrangement, the\n\\(44\\)\nmay appear at\nthe start, at the end, or between the\n\\(74\\)\nand\n\\(45\\)\n, which gives\n\\(3\\)\nmore arrangements of the\n\\(B\\)\nlist, or\n\\(6\\)\nin total for Case 1.\nCase 2:\n\\(\\boldsymbol{45, 56, 67, 74}\\)\noccur together in this order.\nIn this case, the remaining numbers are\n\\(44\\)\n,\n\\(46\\)\n, and\n\\(64\\)\n.\nWe again begin by ignoring\n\\(44\\)\nfor\nthe moment.\nThe remaining numbers,\n\\(46, 64\\)\nmust\noccur together in this order.\nSince the blocks\n\\(45, 56, 67, 74\\)\nand\n\\(46, 64\\)\nmust each occur together in\ntheir respective orders, this gives two possible arrangements of the\n\\(B\\)\nlist (ignoring the\n\\(44\\)\n).\nThese are:\n\\(45, 56, 67, 74, 46, 64\\)\nand\n\\(46, 64, 45, 56, 67, 74\\)\n.\nIn the\n\\(45, 56, 67, 74, 46, 64\\)\narrangement, the\n\\(44\\)\nmay appear at\nthe start, at the end, or between the\n\\(74\\)\nand\n\\(46\\)\n, which gives\n\\(3\\)\nmore different arrangements of the\n\\(B\\)\nlist.\nIn the\n\\(46, 64, 45, 56, 67, 74\\)\narrangement, the\n\\(44\\)\nmay appear at\nthe start, at the end, or between the\n\\(64\\)\nand\n\\(45\\)\n, which gives\n\\(3\\)\nmore arrangements of the\n\\(B\\)\nlist, or\n\\(6\\)\nin total for Case 2.\nThus, there are a total of\n\\(6+6=12\\)\ndifferent ways to arrange the\n\\(B\\)\nlist.\nThere are\n\\(2\\)\ndifferent ways to\narrange the numbers in list\n\\(A\\)\n,\n\\(12\\)\ndifferent ways to arrange the\nnumbers in list\n\\(B\\)\n, and exactly\n\\(1\\)\nway to place the number\n\\(14\\)\nbetween arrangements of each of the\ntwo lists. Thus, the total number of arrangements of the given list is\n\\(2\\times12\\times1=24\\)\n."
+    }
+  ]
+}

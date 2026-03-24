@@ -1,0 +1,331 @@
+{
+  "year": 2020,
+  "grade": 7,
+  "problems": [
+    {
+      "number": 1,
+      "question": "One pen costs $2. What is the cost of 10 pens?",
+      "choices": {
+        "A": "$4",
+        "B": "$10",
+        "C": "$12",
+        "D": "$2",
+        "E": "$20\ny"
+      },
+      "answer": "E",
+      "explanation": "One pen costs $2. The cost of 10 pens is\n\\(10\\times\\$2=\\$20\\)\n."
+    },
+    {
+      "number": 2,
+      "question": "In the diagram shown, what are the coordinates\n5\nof point P? 4\nP\n3",
+      "choices": {
+        "A": "(4,0)",
+        "B": "(2,2)",
+        "C": "(2,0)\n2\n1",
+        "D": "(4,4)",
+        "E": "(2,4)\nx\n1 2 3 4 5"
+      },
+      "answer": "E",
+      "explanation": "Beginning at the origin\n\\((0,0)\\)\n, point\n\\(P\\)\nis located right 2 units (in the positive\n\\(x\\)\ndirection) and up 4 units (in the positive\n\\(y\\)\ndirection).\nThus the coordinates of point\n\\(P\\)\nare\n\\((2,4)\\)\n."
+    },
+    {
+      "number": 3,
+      "question": "Which of the following integers is closest to 99×9?",
+      "choices": {
+        "A": "10000",
+        "B": "100",
+        "C": "100000",
+        "D": "1000",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": "Since 99 is close to 100 and 9 is close to 10, the value of\n\\(99\\times9\\)\nis approximately equal to\n\\(100\\times10=1000\\)\n.\nOf the given answers, this means that the integer that is closest to\n\\(99\\times9\\)\nis most likely 1000.\nMultiplying, we get that the value of\n\\(99\\times9\\)\nis 891.\nOf the given answers,\n\\(99\\times9\\)\nis indeed closest to 1000."
+    },
+    {
+      "number": 4,
+      "question": "Inthemorning,thetemperaturewas−3◦C.Intheafternoon,thetemperaturewas5◦C.\nBy how many degrees Celsius did the temperature increase?",
+      "choices": {
+        "A": "8",
+        "B": "3",
+        "C": "5",
+        "D": "2",
+        "E": "7"
+      },
+      "answer": "A",
+      "explanation": "The increase in temperature equals the warmer afternoon temperature minus the colder morning temperature.\nThe difference between 5 and\n\\(-3\\)\nis\n\\(5-(-3)=5+3=8\\)\n.\nThe temperature increased by\n\\(8\\degree\\)\nC."
+    },
+    {
+      "number": 5,
+      "question": "Alexis took a total of 243000 steps during the 30 days in the month of April. What\nwas her mean (average) number of steps per day in April?",
+      "choices": {
+        "A": "7900",
+        "B": "8100",
+        "C": "8000",
+        "D": "7100",
+        "E": "8200"
+      },
+      "answer": "B",
+      "explanation": "In April, Alexis averaged\n\\(243\\,000\\div30=8100\\)\nsteps per day."
+    },
+    {
+      "number": 6,
+      "question": "In the pie chart shown, 80 students chose juice. How\nmany students chose milk? juice",
+      "choices": {
+        "A": "120",
+        "B": "160",
+        "C": "240\nmilk",
+        "D": "180",
+        "E": "80"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\nOne complete rotation equals\n\\(360\\degree\\)\n.\nSince\n\\(90\\degree\\)\nis\n\\(\\frac{90\\degree}{360\\degree}=\\frac14\\)\nof one complete rotation, then\n\\(\\frac14\\)\nof all students chose juice.\nTherefore, the remaining\n\\(1-\\frac14=\\frac34\\)\nof all students chose milk.\nSince\n\\(\\frac34\\)\nis\n\\(3\\times\\frac14\\)\n, then\n\\(3\\times80=240\\)\nstudents chose milk.\nSolution 2\nAs in Solution 1,\n\\(\\frac14\\)\nof all students chose juice.\nSince the 80 students who chose juice represent\n\\(\\frac14\\)\nof the total number of students, then the total number of students is\n\\(4\\times80=320\\)\n.\nTherefore,\n\\(320-80=240\\)\nstudents chose milk."
+    },
+    {
+      "number": 7,
+      "question": "In an increasing list of consecutive integers, the 3rd and 4th numbers in the list add\nto 11. What is the 6th number in the list?",
+      "choices": {
+        "A": "10",
+        "B": "11",
+        "C": "9",
+        "D": "8",
+        "E": "12"
+      },
+      "answer": "D",
+      "explanation": "Since the third and fourth numbers in the list are consecutive and add to 11, then the third number in the list is 5 and the fourth is 6.\nThe fifth number in the list is 7, and so the sixth number in the list is 8."
+    },
+    {
+      "number": 8,
+      "question": "Tick marks are equally spaced along a number line with\nthe numbers P, Q, R, S, T, and U labelled as shown. P Q R S T U\nWhich of the following best represents the value of R\n0 1.0\ndivided by the value of U?",
+      "choices": {
+        "A": "0.25",
+        "B": "0.50",
+        "C": "0.75",
+        "D": "1.25",
+        "E": "1.50\n14 cm"
+      },
+      "answer": "B",
+      "explanation": "Solution 1\nBetween 0 and 1.0, the number line is divided by tick marks (at\n\\(P\\)\n,\n\\(Q\\)\n,\n\\(R\\)\n) into 4 equal lengths.\nThus, the distance between adjacent tick marks is\n\\(\\frac{1.0-0}{4}=0.25\\)\n.\nSince\n\\(R\\)\nis the 3\n\\(^{rd}\\)\ntick mark moving right from 0, the value of\n\\(R\\)\nis\n\\(3\\times0.25=0.75\\)\n.\nSince\n\\(U\\)\nis the 6\n\\(^{th}\\)\ntick mark moving right from 0, the value of\n\\(U\\)\nis\n\\(6\\times0.25=1.5\\)\n.\nThe value of\n\\(R\\)\ndivided by the value of\n\\(U\\)\nequals\n\\(\\frac{0.75}{1.5}=0.5\\)\n.\nSolution 2\nThe number\n\\(R\\)\nis located at the 3\n\\(^{rd}\\)\ntick mark to the right of 0.\nThe number\n\\(U\\)\nis located at the 6\n\\(^{th}\\)\ntick mark to the right of 0.\nThe tick marks are equally spaced along the number line, and so the value of\n\\(R\\)\nmust be half the value of\n\\(U\\)\n(since 3 is half of 6).\nThe value of\n\\(R\\)\ndivided by the value of\n\\(U\\)\nequals\n\\(\\frac12\\)\nor 0.5."
+    },
+    {
+      "number": 9,
+      "question": "In the diagram, the perimeter of the triangle is equal to\n12 cm\nthe perimeter of the rectangle. What is the value of x?",
+      "choices": {
+        "A": "8",
+        "B": "10",
+        "C": "11\n8 cm",
+        "D": "14",
+        "E": "15\nx cm"
+      },
+      "answer": "C",
+      "explanation": "The triangle is isosceles, and so the missing side length is also 12 cm.\nThe perimeter of the triangle is\n\\(14+12+12=38\\)\ncm.\nThe perimeter of the rectangle is given by\n\\(x+8+x+8=2x+16\\)\ncm.\nThe perimeter of the triangle is equal to the perimeter of the rectangle, and so\n\\(2x+16=38\\)\n.\nSince\n\\(22+16=38\\)\n, then\n\\(2x=22\\)\nand so\n\\(x=11\\)\n."
+    },
+    {
+      "number": 10,
+      "question": "The positive divisors of 12 (other than itself) are 1,2,3,4, and 6. Their sum,\n1+2+3+4+6, is greater than 12. An abundant number is a number for which the\nsum of its positive divisors (other than itself) is greater than the number itself. This\nmeans that 12 is an abundant number. Which of the following is also an abundant\nnumber?",
+      "choices": {
+        "A": "8",
+        "B": "10",
+        "C": "14",
+        "D": "18",
+        "E": "22\nGrade 7\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "D",
+      "explanation": "In the table below, we list the divisors of each of the given answers (other than the number itself) and determine their sum.\nGiven Answers\nDivisors\nSum of the Divisors\n8\n\\(1,2,4\\)\n\\(1+2+4=7\\)\n10\n\\(1,2,5\\)\n\\(1+2+5=8\\)\n14\n\\(1,2,7\\)\n\\(1+2+7=10\\)\n18\n\\(1,2,3,6,9\\)\n\\(1+2+3+6+9=21\\)\n22\n\\(1,2,11\\)\n\\(1+2+11=14\\)\nThe sum of the divisors of each of\n\\(8,10,14\\)\n, and 22 is less than the number itself.\nEach of these four answers is not an abundant number. (These numbers are called âdeficientâ.)\nThe sum of the divisors of 18 is 21, which is greater than 18.\nThus 18 is an abundant number."
+    },
+    {
+      "number": 11,
+      "question": "Each of 7 boxes contains exactly 10 cookies. If the cookies are shared equally among\n5 people, how many cookies does each person receive?",
+      "choices": {
+        "A": "14",
+        "B": "12",
+        "C": "9",
+        "D": "11",
+        "E": "13"
+      },
+      "answer": "A",
+      "explanation": "Each of 7 boxes contains exactly 10 cookies, and so the total number of cookies is\n\\(7\\times10=70\\)\n.\nIf the cookies are shared equally among 5 people, then each person receives\n\\(70\\div5=14\\)\ncookies."
+    },
+    {
+      "number": 12,
+      "question": "Abdul is 9 years older than Susie, and Binh is 2 years older than Susie. How many\nyears older is Abdul than Binh?",
+      "choices": {
+        "A": "11",
+        "B": "9",
+        "C": "14",
+        "D": "2",
+        "E": "7"
+      },
+      "answer": "E",
+      "explanation": "Abdul is 9 years older than Susie, and Binh is 2 years older than Susie, and so Abdul is\n\\(9-2=7\\)\nyears older than Binh.\nFor example, if Susie is 10 years old, then Abdul is\n\\(9+10=19\\)\n, Binh is\n\\(2+10=12\\)\n, and Abdul is\n\\(19-12=7\\)\nyears older than Binh."
+    },
+    {
+      "number": 13,
+      "question": "Points P(15,55), Q(26,55) and R(26,35) are three\nP (15, 55) Q (26, 55)\nvertices of rectangle PQRS. The area of this rectangle is",
+      "choices": {
+        "A": "360",
+        "B": "800",
+        "C": "220",
+        "D": "580",
+        "E": "330\nS R (26, 35)"
+      },
+      "answer": "C",
+      "explanation": "The\n\\(y\\)\n-coordinates of points\n\\(P(15,55)\\)\nand\n\\(Q(26,55)\\)\nare equal.\nTherefore, the distance between\n\\(P\\)\nand\n\\(Q\\)\nis equal to the positive difference between their\n\\(x\\)\n-coordinates, or\n\\(26-15=11\\)\n.\nSimilarly, the\n\\(x\\)\n-coordinates of points\n\\(R(26,35)\\)\nand\n\\(Q(26,55)\\)\nare equal.\nTherefore, the distance between\n\\(R\\)\nand\n\\(Q\\)\nis equal to the positive difference between their\n\\(y\\)\n-coordinates, or\n\\(55-35=20\\)\n.\nSince\n\\(PQ=11\\)\nand\n\\(RQ=20\\)\n, the area of rectangle\n\\(PQRS\\)\nis\n\\(11\\times20=220\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "A box contains 15 red, 20 blue, and 16 green jelly beans. Jack first chooses a green\njelly bean and eats it. Then he chooses a blue jelly bean and eats it. If each of the\nremaining jelly beans is equally likely to be chosen, what is the probability that Jack\nchooses a red jelly bean next?",
+      "choices": {
+        "A": "15",
+        "B": "34",
+        "C": "15",
+        "D": "2",
+        "E": "1\n31 49 49 7 15"
+      },
+      "answer": "C",
+      "explanation": "Before Jack eats any jelly beans, the box contains\n\\(15+20+16=51\\)\njelly beans.\nAfter Jack eats 2 jelly beans, there are\n\\(51-2=49\\)\njelly beans remaining in the box.\nOne of the jelly beans that Jack ate was green, and the other was blue.\nThus after eating the 2 jelly beans, there are still 15 red jelly beans in the box.\nIf each of the remaining jelly beans is equally likely to be chosen, the probability that Jack chooses a red jelly bean next is\n\\(\\frac{15}{49}\\)\n."
+    },
+    {
+      "number": 15,
+      "question": "Emil and Olivia ran a race. Their race times totalled 1 hour 52 minutes. If Emil’s\ntime was 4 minutes less than Olivia’s time, how many minutes did it take Olivia to\nrun the race?",
+      "choices": {
+        "A": "78",
+        "B": "56",
+        "C": "58",
+        "D": "74",
+        "E": "55\nP Q R"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\nThere are 60 minutes in 1 hour, and so there are\n\\(60+52=112\\)\nminutes in 1 hour 52 minutes.\nIf Emilâs race time was 54 minutes, then Oliviaâs race time was 4 minutes more, or 58 minutes.\nIn this case, their race times total\n\\(54+58=112\\)\nminutes, as required.\nTherefore, it took Olivia 58 minutes to run the race.\nSolution 2\nAs in Solution 1, the total of their race times is 112 minutes.\nIf Emilâs race time was 4 minutes more, then his race time would be equal to Oliviaâs, and the total of their race times would be\n\\(112+4=116\\)\nminutes.\nIf their race times are equal and total 116 minutes, then they each finished the race in\n\\(116\\div2=58\\)\nminutes.\nTherefore, it took Olivia 58 minutes to run the race."
+    },
+    {
+      "number": 16,
+      "question": "In the diagram, which of the following squares should be\nD C\nshadedtomakeBDalineofsymmetryofsquareABCD?",
+      "choices": {
+        "A": "P and S",
+        "B": "Q and S",
+        "C": "P and T S\nT",
+        "D": "Q and T",
+        "E": "P and R\nA B"
+      },
+      "answer": "A",
+      "explanation": "For\n\\(BD\\)\nto be a line of symmetry of\n\\(ABCD\\)\n, the squares labelled\n\\(P\\)\nand\n\\(S\\)\nshould be shaded.\nTo see why this is, consider that the reflection in\n\\(BD\\)\nof vertex\n\\(A\\)\nis vertex\n\\(C\\)\n, and so the reflection in\n\\(BD\\)\nof side\n\\(DA\\)\nis side\n\\(DC\\)\n.\nFurther, the reflection in\n\\(BD\\)\nof the first column of square\n\\(ABCD\\)\nis the first row of square\n\\(ABCD\\)\n.\nThus, the reflection in\n\\(BD\\)\nof the shaded square in row 3, column 1 is the square in row 1, column 3 (the square labelled\n\\(P\\)\n).\nMore generally, the reflection in\n\\(BD\\)\nof the square in row\n\\(r\\)\n, column\n\\(c\\)\nis the square in row\n\\(c\\)\n, column\n\\(r\\)\n.\nThus, the reflection in\n\\(BD\\)\nof the shaded square in row 5, column 2 is the square in row 2, column 5 (the square labelled\n\\(S\\)\n)."
+    },
+    {
+      "number": 17,
+      "question": "Rosie is saving money. She has $120 in her account today and will begin saving by\nmaking $30 deposits into her account. If she makes m such deposits, the expression\nthat best represents the number of dollars in her account is",
+      "choices": {
+        "A": "120+m",
+        "B": "30m",
+        "C": "30+120m",
+        "D": "150m",
+        "E": "120+30m"
+      },
+      "answer": "E",
+      "explanation": "If Rosie deposits $30 each month for\n\\(m\\)\nmonths, she will save\n\\(30m\\)\ndollars.\nRosie has $120 in her account today, and so after\n\\(m\\)\ndeposits Rosieâs total savings (in dollars) is best represented by the expression\n\\(120+30m\\)\n."
+    },
+    {
+      "number": 18,
+      "question": "Two isosceles triangles each have at least one angle that measures 70◦. In the first\ntriangle, the measure in degrees of each of the remaining two angles is even. In the\nsecond triangle, the measure in degrees of each of the remaining two angles is odd.\nIn the first triangle, the sum of the equal angles is S. In the second triangle, the sum\nof the equal angles is T. The value of S +T is",
+      "choices": {
+        "A": "280◦",
+        "B": "250◦",
+        "C": "220◦",
+        "D": "200◦",
+        "E": "300◦"
+      },
+      "answer": "B",
+      "explanation": "Isosceles triangles have two equal angles, and so the possibilities for these two triangles are:\n1) The two equal angles are each equal to\n\\(70\\degree\\)\n, or\n2) The two equal angles are each not equal to\n\\(70\\degree\\)\n.\n(We note that a triangle can not have three angles measuring\n\\(70\\degree\\)\nsince the sum of the three angles would be\n\\(3\\times70\\degree=210\\degree\\)\n, which is greater than\n\\(180\\degree\\)\n.)\nIf the two equal angles are each equal to\n\\(70\\degree\\)\n, then the measure of the third angle is\n\\(180\\degree-2\\times70\\degree=180\\degree-140\\degree=40\\degree\\)\n.\nIf the two equal angles are each not equal to\n\\(70\\degree\\)\n, then the sum of the measures of the two equal angles is\n\\(180\\degree-70\\degree=110\\degree\\)\n, and so the measure of each of the equal angles is half of\n\\(110\\degree\\)\nor\n\\(55\\degree\\)\n.\nWe note that in the first triangle, the measure of each of the two remaining angles (\n\\(70\\degree\\)\nand\n\\(40\\degree\\)\n) is even, and in the second triangle, the measure of each of the two remaining angles (\n\\(55\\degree\\)\nand\n\\(55\\degree\\)\n) is odd.\nIn the first triangle, the sum of the two equal angles is\n\\(S=70\\degree+70\\degree=140\\degree\\)\n.\nIn the second triangle, the sum of the two equal angles is\n\\(T=55\\degree+55\\degree=110\\degree\\)\n.\nThe value of\n\\(S+T\\)\nis\n\\(140\\degree+110\\degree=250\\degree\\)\n."
+    },
+    {
+      "number": 19,
+      "question": "Three different views of the same cube are shown. The\nsymbol on the face opposite is",
+      "choices": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": "Grade 7"
+      },
+      "answer": "C",
+      "explanation": "We begin by recognizing that there are 6 different symbols, and so each face of the cube contains a different symbol.\nFrom left to right, let us number the views of the cube 1, 2 and 3.\nViews 1 and 2 each show a face containing the symbol\n.\nWhat symbol is on the face opposite to the face containing\nâ?\nIn view 1,\nand\nare on faces adjacent to the face containing\n, and so neither of these can be the symbol that is on the face opposite\n.\nIn view 2,\nand\nare on faces adjacent to the face containing\n, and so neither of these can be the symbol that is on the face opposite\n.\nThere is only one symbol remaining, and so\nmust be the symbol that is on the face opposite\n, and vice versa.\nA net of the cube is shown below."
+    },
+    {
+      "number": 20,
+      "question": "On the grid shown, Jane starts at dot A. She tosses a\nfair coin to determine which way to move. If she tosses P\na head, she moves up one dot. If she tosses a tail she\nQ\nmoves right one dot. After four tosses of the coin, Jane\nwill be at one of the dots P,Q,R,S, or T. What is the R\nprobability that Jane will be at dot R? S",
+      "choices": {
+        "A": "1",
+        "B": "3",
+        "C": "9\n2 8 16 T",
+        "D": "7",
+        "E": "5 A\n16 16\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "B",
+      "explanation": "On each of her four tosses of the coin, Jane will either move up one dot or she will move right one dot.\nSince Jane has two possible moves on each of her four tosses of the coin, she has a total of\n\\(2\\times2\\times2\\times2=16\\)\ndifferent paths that she may take to arrive at one of\n\\(P\\)\n,\n\\(Q\\)\n,\n\\(R\\)\n,\n\\(S\\)\n, or\n\\(T\\)\n.\nIf we denote a move up one dot by\n\\(U\\)\n, and a move right one dot by\n\\(R\\)\n, these 16 paths are:\n\\(UUUU\\)\n,\n\\(UUUR\\)\n,\n\\(UURU\\)\n,\n\\(UURR\\)\n,\n\\(URUU\\)\n,\n\\(URUR\\)\n,\n\\(URRU\\)\n,\n\\(URRR\\)\n,\n\\(RUUU\\)\n,\n\\(RUUR\\)\n,\n\\(RURU\\)\n,\n\\(RURR\\)\n,\n\\(RRUU\\)\n,\n\\(RRUR\\)\n,\n\\(RRRU\\)\n,\n\\(RRRR\\)\n.\nThe probability of tossing a head (and thus moving up one dot) is equal to the probability of tossing a tail (and thus moving right one dot).\nThat is, it is equally probable that Jane will take any one of these 16 paths.\nTherefore, the probability that Jane will finish at dot\n\\(R\\)\nis equal to the number of paths that end at dot\n\\(R\\)\ndivided by the total number of paths, 16.\nHow many of the 16 paths end at dot\n\\(R\\)\n?\nBeginning at\n\\(A\\)\n, a path ends at\n\\(R\\)\nif it has two moves up (two\n\\(U\\)\nâs), and two moves right (two\n\\(R\\)\nâs).\nThere are 6 such paths:\n\\(UURR\\)\n,\n\\(URUR\\)\n,\n\\(URRU\\)\n,\n\\(RUUR\\)\n,\n\\(RURU\\)\n,\n\\(RRUU\\)\n.\n(We note that each of the other 10 paths will end at one of the other 4 dots,\n\\(P\\)\n,\n\\(Q\\)\n,\n\\(S\\)\n,\n\\(T\\)\n.)\nAfter four tosses of the coin, the probability that Jane will be at dot\n\\(R\\)\nis\n\\(\\frac{6}{16}=\\frac{3}{8}\\)\n."
+    },
+    {
+      "number": 21,
+      "question": "A four-digit number can be made by repeating a two-digit number. For example,\n1111 is made by repeating 11, and 1919 is made by repeating 19. How many such\nnumbers are there between 2000 and 10000?",
+      "choices": {
+        "A": "80",
+        "B": "81",
+        "C": "79",
+        "D": "72",
+        "E": "70"
+      },
+      "answer": "A",
+      "explanation": "Each four-digit number must be greater than 2000, and so the smallest two-digit number that may be repeated is 20 (to give 2020).\nEach four-digit number must be less than 10â000, and so the largest two-digit number that may be repeated is 99 (to give 9999).\nEach two-digit number between 20 and 99 may be repeated to give a four-digit number between 2000 and 10â000.\nIn total, there are\n\\(99-20+1=80\\)\nnumbers that satisfy the given conditions."
+    },
+    {
+      "number": 22,
+      "question": "Celyna bought 300 grams of candy A for $5.00, and x grams of candy B for $7.00.\nShe calculated that the average price of all of the candy that she purchased was $1.50\nper 100 grams. What is the value of x?",
+      "choices": {
+        "A": "525",
+        "B": "600",
+        "C": "500",
+        "D": "450",
+        "E": "900"
+      },
+      "answer": "C",
+      "explanation": "Celyna spent $5.00 on candy A and $7.00 on candy B, or $12.00 in total.\nThe average price of all the candy that she purchased was $1.50 per 100 grams.\nThis means that if Celyna bought 100 grams of candy, she would have spent $1.50.\nIf she bought 200 grams of candy, she would have spent\n\\(2\\times\\$1.50=\\$3.00\\)\n.\nHow many grams of candy would Celyna need to buy to spend $12.00?\nSince\n\\(8\\times\\$1.50=\\$12.00\\)\n(or\n\\(\\$12.00\\div\\$1.50=8\\)\n), then she would need to buy a total of 800 grams of candy.\nCelyna bought 300 grams of candy A, and so she must have purchased\n\\(800-300=500\\)\ngrams of candy B. The value of\n\\(x\\)\nis 500."
+    },
+    {
+      "number": 23,
+      "question": "The list 11,20,31,51,82 is an example of an increasing list of five positive integers in\nwhich the first and second integers add to the third, the second and third add to the\nfourth, and the third and fourth add to the fifth. How many such lists of five positive\nintegers have 124 as the fifth integer?",
+      "choices": {
+        "A": "10",
+        "B": "7",
+        "C": "9",
+        "D": "6",
+        "E": "8"
+      },
+      "answer": "E",
+      "explanation": "If the first positive integer in the list is\n\\(a\\)\nand the second is\n\\(b\\)\n, then the third integer is\n\\(a+b\\)\n, the fourth is\n\\(b+(a+b)\\)\nor\n\\(a+2b\\)\n, and the fifth is\n\\((a+b)+(a+2b)\\)\nor\n\\(2a+3b\\)\n.\nThus, we are asked to find the number of pairs of positive integers\n\\(a\\)\nand\n\\(b\\)\n, where\n\\(a\\)\nis less thanÂ\n\\(b\\)\n(since the list is increasing), and for which\n\\(2a+3b=124\\)\n.\nWhat is the largest possible value for\n\\(b\\)\n?\nIf\n\\(b=42\\)\n, then\n\\(3b=3\\times42=126\\)\nwhich is too large since\n\\(2a+3b=124\\)\n. (Note that a larger value of\n\\(b\\)\nmakes\n\\(3b\\)\neven larger.)\nIf\n\\(b=41\\)\n, then\n\\(3b=3\\times41=123\\)\n.\nHowever in this case, we get that\n\\(2a=124-123=1\\)\n, which is not possible since\n\\(a\\)\nis a positive integer.\nIf\n\\(b=40\\)\n, then\n\\(3b=3\\times40=120\\)\nand so\n\\(2a=4\\)\nor\n\\(a=2\\)\n.\nThus, the largest possible value for\n\\(b\\)\nis 40.\nWhat is the smallest value for\n\\(b\\)\n?\nIf\n\\(b=26\\)\n, then\n\\(3b=3\\times26=78\\)\nand so\n\\(2a=124-78=46\\)\nor\n\\(a=23\\)\n.\nIf\n\\(b=25\\)\n, then\n\\(3b=3\\times25=75\\)\n.\nHowever in this case, we get that\n\\(2a=124-75=49\\)\n, which is not possible since\n\\(a\\)\nis a positive integer.\nIf\n\\(b=24\\)\n, then\n\\(3b=3\\times24=72\\)\nand so\n\\(2a=124-72=52\\)\nor\n\\(a=26\\)\n.\nHowever, if the first integer in the list is 26, then the second integer can not equal 24 since the list is increasing.\nSmaller values of\n\\(b\\)\nwill give larger values of\n\\(a\\)\n, and so the smallest possible value of\n\\(b\\)\nis 26.\nFrom the values of\n\\(b\\)\nattempted thus far, we notice that when\n\\(b\\)\nis an odd integer,\n\\(3b\\)\nis also odd (since the product of two odd integers is odd), and\n\\(124-3b\\)\nis odd (since the difference between an even integer and an odd integer is odd).\nSo when\n\\(b\\)\nis odd,\n\\(124-3b\\)\nis odd, and so\n\\(2a\\)\nis odd (since\n\\(2a=124-3b\\)\n).\nHowever,\n\\(2a\\)\nis even for every choice of the integer\n\\(a\\)\nand so\n\\(b\\)\ncannot be odd.\nConversely, when\n\\(b\\)\nis even,\n\\(124-3b\\)\nis even (as required), and so all even integer values of\n\\(b\\)\nfrom 26 to 40 inclusive will satisfy the requirements.\nThese values of\n\\(b\\)\nare\n\\(26,28,30,32,34,36,38,40\\)\n, and so there are 8 such lists of five integers that have 124 as the fifth integer.\nHere are the 8 lists:\n\\(2,40, 42, 82, 124\\)\n;\n\\(5,38,43,81,124\\)\n;\n\\(8,36,44,80,124\\)\n;\n\\(11,34,45,79,124\\)\n;\n\\(14,32,46,78,124\\)\n;\n\\(17,30,47,77,124\\)\n;\n\\(20,28,48,76,124\\)\n;\n\\(23,26,49,75,124\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "In the 10 by 10 grid of squares shown, point P can F\nbe at any of the 41 points of intersection of pairs of\ngridlines inside (and not on) (cid:52)FGH. For each possible\nlocationofP,exactlythreetrianglesareformed: (cid:52)FPG,\n(cid:52)GPH, (cid:52)HPF. How many of these 123 triangles have\nan area that is exactly half of the area of (cid:52)FGH?",
+      "choices": {
+        "A": "5",
+        "B": "7",
+        "C": "3",
+        "D": "11",
+        "E": "9\nG H"
+      },
+      "answer": "E",
+      "explanation": "We begin by determining the area of\n\\(\\triangle FGH\\)\n.\nThe base\n\\(GH\\)\nhas length 10, the perpendicular height of the triangle from\n\\(GH\\)\nto\n\\(F\\)\nis also 10, and so the area of\n\\(\\triangle FGH\\)\nis\n\\(\\frac12\\times10\\times10=50\\)\n.\nWe wish to determine which of the 41 points is a possible location for\n\\(P\\)\nso that\n\\(\\triangle FPG\\)\nor\n\\(\\triangle GPH\\)\nor\n\\(\\triangle HPF\\)\nhas area\n\\(\\frac12\\times50=25\\)\n. We begin by considering the possible locations for\n\\(P\\)\nso that\n\\(\\triangle GPH\\)\nhas area 25.\nThe base\n\\(GH\\)\nhas length 10, and so the perpendicular height from\n\\(GH\\)\nto\n\\(P\\)\nmust be 5 (since\n\\(\\frac12\\times10\\times5=25\\)\n).\nSince the distance between two parallel lines remains constant, any point\n\\(P\\)\nlying on a line that is parallel to\n\\(GH\\)\nand that is 5 units from\n\\(GH\\)\nwill give a\n\\(\\triangle GPH\\)\nwhose area is 25.\nThe line labelled\n\\(\\ell\\)\nis parallel to\n\\(GH\\)\nand lies 5 units above\n\\(GH\\)\n, and so any point that lies on\n\\(\\ell\\)\nis a distance of 5 units from base\n\\(GH\\)\n.\nThere are 5 points that lie on\n\\(\\ell\\)\n(that are at the intersection of gridlines) and that are inside\n\\(\\triangle FGH\\)\n. These 5 points and one of the 5 possibilities for\n\\(\\triangle GPH\\)\nare shown.\nNext, we consider the possible locations for\n\\(P\\)\nso that\n\\(\\triangle FPG\\)\nhas area 25.\nConsider the point\n\\(X\\)\non\n\\(GH\\)\nso that\n\\(FX\\)\nis perpendicular to\n\\(GH\\)\n.\nSince\n\\(\\triangle FGH\\)\nis isosceles, then\n\\(FX\\)\ndivides the area of\n\\(\\triangle FGH\\)\nin half and so\n\\(\\triangle FXG\\)\nhas area 25.\nHowever, if\n\\(X\\)\nlies on\n\\(GH\\)\n, then\n\\(X\\)\ndoes not lie\ninside\n\\(\\triangle FGH\\)\n.\nFor this reason,\n\\(X\\)\nis not a possible location for\n\\(P\\)\n, however it does provide some valuable information and insight.\nIf we consider the base of\n\\(\\triangle FXG\\)\nto be\n\\(FG\\)\n, then the perpendicular distance from\n\\(X\\)\nto\n\\(FG\\)\nis equal to the height required from base\n\\(FG\\)\nso that\n\\(\\triangle FXG\\)\nhas area 25.\nAny point\n\\(P\\)\nthat lies on a line that is parallel to\n\\(FG\\)\nand that is the same distance from\n\\(FG\\)\nas\n\\(X\\)\nwill give a\n\\(\\triangle FPG\\)\nwhose area is also 25.\n(This is the same property that we saw previously for\n\\(\\triangle GPH\\)\n, with base\n\\(GH\\)\n.)\nHow do we create a line that passes through\n\\(X\\)\nand that is parallel to\n\\(FG\\)\n?\nBeginning at\n\\(G\\)\n, if we move 5 units right and 10 units up we arrive at\n\\(F\\)\n.\nBegin at\n\\(X\\)\n, move 5 units right and 10 units up, and call this pointÂ\n\\(Y\\)\n.\nCan you explain why the line segment\n\\(XY\\)\nis parallel to\n\\(FG\\)\n?\nAny point that lies on\n\\(XY\\)\nis a distance from base\n\\(FG\\)\nequal to the required height of\n\\(\\triangle FPG\\)\n.\nThere are 2 points that lie on\n\\(XY\\)\n(that are at the intersection of gridlines) and that are inside\n\\(\\triangle FGH\\)\n.\n(We note that we may move right 5 and up 10 by moving in âstepsâ of right 1 and up 2 to arrive at each of these 2 points.)\nThese 2 points and one possibility for\n\\(\\triangle FPG\\)\nare shown.\nFinally, we consider the possible locations for\n\\(P\\)\nso that\n\\(\\triangle HPF\\)\nhas area 25.\nAs a result of symmetry, this case is identical to the previous case.\nThus, there are 2 possible locations for\n\\(P\\)\nso that\n\\(\\triangle HPF\\)\nhas area 25.\nIn total, there are\n\\(5+2+2=9\\)\ntriangles that have an area that is exactly half of the area of\n\\(\\triangle FGH\\)\n."
+    },
+    {
+      "number": 25,
+      "question": "Every 12 minutes, Bus A completes a trip from P to X\nto S to X to P. Every 20 minutes, Bus B completes a\ntrip from Q to X to T to X to Q. Every 28 minutes,\nU\nP\nBus C completes a trip from R to X to U to X to R. At\n1:00 p.m., Buses A, B and C depart from P, Q and R,\nrespectively, each driving at a constant speed, and each Q T\nX\nturning around instantly at the endpoint of its route.\nEach bus runs until 11:00 p.m. At how many times\nbetween 5:00 p.m. and 10:00 p.m. will two or more buses R S\narrive at X at the same time?",
+      "choices": {
+        "A": "18",
+        "B": "19",
+        "C": "20",
+        "D": "21",
+        "E": "22"
+      },
+      "answer": "A",
+      "explanation": "Bus A takes 12 minutes to complete one round trip that begins and ends at\n\\(P\\)\n.\nSince\n\\(PX=XS\\)\n, it takes Bus A\n\\(12\\div4=3\\)\nminutes to travel from\n\\(P\\)\nto\n\\(X\\)\n, 6 minutes to travel from\n\\(X\\)\nto\n\\(S\\)\nto\n\\(X\\)\n(3 minutes from\n\\(X\\)\nto\n\\(S\\)\nand 3 minutes from\n\\(S\\)\nto\n\\(X\\)\n), and 6 minutes to travel from\n\\(X\\)\nto\n\\(P\\)\nto\n\\(X\\)\n.\nThat is, Bus A first arrives at\n\\(X\\)\nat 1:03 and then continues to return to\n\\(X\\)\nevery 6 minutes.\nWe write times that Bus A arrives at\n\\(X\\)\nin the table below.\nBus A\n1:03\n1:09\n1:15\n1:21\n1:27\n1:33\n1:39\n1:45\n1:51\n1:57\n2:03\nNotice that Bus A arrives at\n\\(X\\)\nat 1:03 and exactly one hour later at 2:03.\nThis makes sense since Bus A returns to\n\\(X\\)\nevery 6 minutes and 60 minutes (one hour) is divisible by 6.\nThis tells us that Bus A will continue to arrive at the same number of minutes past each hour, or 2:03, 2:09, 2:15,\n\\(\\dots\\)\n, 3:03, 3:09,\n\\(\\dots\\)\n, 5:03, 5:09,\n\\(\\dots\\)\n, 9:03, 9:09,\n\\(\\dots\\)\n, 9:51, 9:57.\nBus B takes 20 minutes to complete one round trip that begins and ends at\n\\(Q\\)\n.\nSince\n\\(QX=XT\\)\n, it takes Bus B\n\\(\\frac{20}{4}=5\\)\nminutes to travel from\n\\(Q\\)\nto\n\\(X\\)\n, 10 minutes to travel from\n\\(X\\)\nto\n\\(T\\)\nto\n\\(X\\)\n(5 minutes from\n\\(X\\)\nto\n\\(T\\)\nand 5 minutes from\n\\(T\\)\nto\n\\(X\\)\n), and 10 minutes to travel from\n\\(X\\)\nto\n\\(Q\\)\nto\n\\(X\\)\n.\nThat is, Bus B first arrives at\n\\(X\\)\nat 1:05 and then continues to return to\n\\(X\\)\nevery 10 minutes.\nWe write times that Bus B arrives at\n\\(X\\)\nin the table below.\nBus B\n1:05\n1:15\n1:25\n1:35\n1:45\n1:55\n2:05\nNotice that Bus B arrives at\n\\(X\\)\nat 1:05 and exactly one hour later at 2:05.\nThis makes sense since Bus B returns to\n\\(X\\)\nevery 10 minutes and 60 minutes (one hour) is divisible by 10.\nThis tells us that Bus B will continue to arrive at the same number of minutes past each hour, or 2:05, 2:15, 2:25,\n\\(\\dots\\)\n, 3:05, 3:15,\n\\(\\dots\\)\n, 5:05, 5:15,\n\\(\\dots\\)\n, 9:05, 9:15,\n\\(\\dots\\)\n, 9:45, 9:55.\nFrom the two tables above, we see that Bus A and Bus B both arrive at\n\\(X\\)\nat 15 minutes and 45 minutes past each hour.\nThus between 5:00 p.m.Â and 10:00 p.m., these two buses will meet\n\\(2\\times 5=10\\)\ntimes at\n\\(X\\)\n.\nThese times are: 5:15, 5:45, 6:15, 6:45, 7:15, 7:45, 8:15, 8:45, 9:15, and 9:45.\nBus C takes 28 minutes to complete one round trip that begins and ends at\n\\(R\\)\n.\nSince\n\\(RX=XU\\)\n, it takes Bus C\n\\(\\frac{28}{4}=7\\)\nminutes to travel from\n\\(R\\)\nto\n\\(X\\)\n,\n\\(2\\times7=14\\)\nminutes to travel from\n\\(X\\)\nto\n\\(U\\)\nto\n\\(X\\)\n, and 14 minutes to travel from\n\\(X\\)\nto\n\\(R\\)\nto\n\\(X\\)\n.\nThat is, Bus C first arrives at\n\\(X\\)\nat 1:07 and then continues to return to\n\\(X\\)\nevery 14 minutes.\nUnlike Bus A and Bus B, Bus C will not arrive at\n\\(X\\)\nat consistent times past each hour since 60 is not divisible by 14.\nWhat is the first time after 5:00 p.m.Â that Bus C arrives at\n\\(X\\)\n?\nSince 238 is a multiple of 14 (\n\\(14\\times17=238\\)\n), Bus C will arrive at\n\\(X\\)\n238 minutes after first arriving at\n\\(X\\)\nat 1:07 p.m.\nSince 238 minutes is 2 minutes less than 4 hours (\n\\(4\\times60=240\\)\n), Bus C will arrive at\n\\(X\\)\nat 5:05Â p.m. (This is the first time after 5:00 p.m.Â that Bus C arrives at\n\\(X\\)\n.)\nBus B also arrives at\n\\(X\\)\nat 5:05 p.m.\nAre there other times after 5:05 p.m. (and before 10:00 p.m.) that Bus B and Bus C arrive at\n\\(X\\)\nat the same time?\nBus B arrives at\n\\(X\\)\nevery 10 minutes and Bus C arrives at\n\\(X\\)\nevery 14 minutes.\nSince the lowest common multiple of 10 and 14 is 70, then Bus B and Bus C will each arrive at\n\\(X\\)\nevery 70 minutes after 5:05 p.m., or at 6:15 p.m., 7:25 p.m., 8:35 p.m., and at 9:45 p.m.\nNext we determine if there are times when Bus A and Bus C arrive at\n\\(X\\)\nat the same time.\nBus C arrives at\n\\(X\\)\nevery 14 minutes after 5:05 p.m., or 5:19 p.m., 5:33 p.m., and so on.\nBus A also arrives at\n\\(X\\)\nat 5:33 p.m.\nAre there other times after 5:33 p.m. (and before 10:00 p.m.) that Bus A and Bus C arrive at\n\\(X\\)\nat the same time?\nBus A arrives at\n\\(X\\)\nevery 6 minutes and Bus C arrives at\n\\(X\\)\nevery 14 minutes.\nSince the lowest common multiple of 6 and 14 is 42, then Bus A and Bus C will each arrive at\n\\(X\\)\nevery 42 minutes after 5:33 p.m., or at 6:15 p.m., 6:57 p.m., 7:39 p.m., 8:21 p.m., 9:03 p.m., and at 9:45 p.m.\nThe times when each pair of buses meet at\n\\(X\\)\nat the same time between 5:00 p.m.Â and 10:00Â p.m.Â are listed below.\nBus A and Bus B: 15 and 45 minutes past each hour\nBus B and Bus C: 5:05 p.m., 6:15 p.m., 7:25 p.m., 8:35 p.m., 9:45 p.m.\nBus A and Bus C: 5:33 p.m., 6:15 p.m., 6:57 p.m., 7:39 p.m., 8:21 p.m., 9:03 p.m., 9:45 p.m.\nFinally, we determine the number of different times that two or more buses arrive at\n\\(X\\)\nat the same time.\nBus A and Bus B arrive at\n\\(X\\)\nat 10 different times.\nBus B and Bus C arrive at\n\\(X\\)\nat 5 different times; however 2 of these times (6:15 p.m.Â and 9:45Â p.m.) have already been counted, so there are 3 new times.\nBus A and Bus C arrive at\n\\(X\\)\nat 7 different times; however 2 of these times (6:15 p.m.Â andÂ 9:45Â p.m.) have already been counted, so there are 5 new times.\nThe number of times that two or more buses arrive at\n\\(X\\)\nbetween 5:00 p.m.Â and 10:00 p.m. is\n\\(10+3+5=18\\)\n."
+    }
+  ]
+}

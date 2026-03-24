@@ -1,0 +1,331 @@
+{
+  "year": 2021,
+  "grade": 7,
+  "problems": [
+    {
+      "number": 1,
+      "question": "When the five numbers 10000, 1, 10, 100, and 1000 are arranged from largest to\nsmallest, the middle number is",
+      "choices": {
+        "A": "10000",
+        "B": "1",
+        "C": "10",
+        "D": "100",
+        "E": "1000"
+      },
+      "answer": "D",
+      "explanation": "Arranging the five numbers from largest to smallest, we get\n\\(10\\,000, 1000, 100, 10, 1\\)\n.\nThe middle number is 100."
+    },
+    {
+      "number": 2,
+      "question": "What is the perimeter of the square shown?",
+      "choices": {
+        "A": "20cm",
+        "B": "8cm",
+        "C": "5cm",
+        "D": "50cm",
+        "E": "15cm\n5 cm"
+      },
+      "answer": "A",
+      "explanation": "Each side of the square has length 5 cm.\nThe perimeter of the square is\n\\(4\\times5 \\textrm{ cm}=20\\)\ncm."
+    },
+    {
+      "number": 3,
+      "question": "What value goes in the box to make the equation 5+(cid:3) = 10+20 true?",
+      "choices": {
+        "A": "30",
+        "B": "15",
+        "C": "35",
+        "D": "20",
+        "E": "25"
+      },
+      "answer": "E",
+      "explanation": "The right side of the equation is\n\\(10+20=30\\)\n.\nThe equation is true when the left side is also equal to 30.\nSince\n\\(5+25=30\\)\n, the value that goes in the box to make the equation true is 25."
+    },
+    {
+      "number": 4,
+      "question": "Thenumberofhoursspentbyfivestudentsonhomework\nis shown on the graph. Which two students, adding their\nindividualtimestogether, spentthesameamountoftime\non homework as Dan?",
+      "choices": {
+        "A": "Joe and Grace",
+        "B": "Joe and Bob",
+        "C": "Bob and Grace",
+        "D": "Dan and Bob",
+        "E": "Susie and Grace\nsruoH\nfo\nrebmuN\n4\n3\n2\n1\n0\nnaD eoJ boB eisuS ecarG\nTime Spent on Homework\n6\n5\nStudent"
+      },
+      "answer": "C",
+      "explanation": "Reading from the graph, Dan spent 6 hours on homework, Joe spent 3 hours, Bob spent 5 hours, Susie spent 4 hours, and Grace spent 1 hour.\nAdding their times together, Bob and Grace spent the same amount of time on homework as Dan."
+    },
+    {
+      "number": 5,
+      "question": "Which of the following fractions is closest to 0?",
+      "choices": {
+        "A": "1",
+        "B": "1",
+        "C": "1",
+        "D": "1",
+        "E": "1\n2 8 3 6 9"
+      },
+      "answer": "E",
+      "explanation": "Each of the five fractions is positive and so the smallest of these fractions is the fraction that is closest to 0.\nSince each fraction has a numerator equal to 1, the smallest of these fractions is the one with the largest denominator.\nOf those given, the fraction that is closest to 0 is thus\n\\(\\frac19\\)\n."
+    },
+    {
+      "number": 6,
+      "question": "A bag contains a number of candies. The probability of Judith choosing a red candy\nfrom this bag is 5. The total number of candies in the bag could be\n6",
+      "choices": {
+        "A": "3",
+        "B": "10",
+        "C": "17",
+        "D": "6",
+        "E": "7"
+      },
+      "answer": "D",
+      "explanation": "If the bag contained a total of 6 candies and exactly 5 of these candies were red, then the probability of Judith choosing a red candy from the bag would be\n\\(\\frac56\\)\n.\nTherefore, the total number of candies in the bag could be 6.\nCan you explain why each of the other four answers is not possible?"
+    },
+    {
+      "number": 7,
+      "question": "In the graph shown, which of the following statements is y\ntrue about the coordinates of the point P(x,y)?",
+      "choices": {
+        "A": "The values of both x and y are positive.",
+        "B": "The value of x is positive and the value of y is negative. x",
+        "C": "The value of x is negative and the value of y is positive.\nP (x, y)",
+        "D": "The values of both x and y are negative.",
+        "E": "The value of x is 0 and the value of y is negative."
+      },
+      "answer": "B",
+      "explanation": "Each point that lies to the right of the\n\\(y\\)\n-axis has an\n\\(x\\)\n-coordinate that is positive.\nEach point that lies below the\n\\(x\\)\n-axis has a\n\\(y\\)\n-coordinate that is negative.\nSince\n\\(P(x,y)\\)\nlies to the right of the\n\\(y\\)\n-axis and below the\n\\(x\\)\n-axis, then the value of\n\\(x\\)\nis positive and the value of\n\\(y\\)\nis negative."
+    },
+    {
+      "number": 8,
+      "question": "The line graph shows the distance that Andrew walked\nover time. How long did it take Andrew to walk the first\n2 km?",
+      "choices": {
+        "A": "15 minutes",
+        "B": "1 hour, 15 minutes",
+        "C": "1 hour, 45 minutes",
+        "D": "2 hours",
+        "E": "45 minutes\n)mk(\necnatsiD\nAndrew’s Walking Distance\n3\n2\n1\n1 2 3\nTime (hours)\nGrade 7"
+      },
+      "answer": "C",
+      "explanation": "Begin by locating 2 km on the vertical (Distance) axis.\nNext, locate the point on the line graph for which Andrewâs distance walked is 2 km, as shown.\nThe time in hours corresponding to this point is\n\\(\\frac34\\)\nof an hour greater than 1 hour.\nSince\n\\(\\frac14\\)\nof an hour is equal to 15 minutes, then\n\\(\\frac34\\)\nof an hour is 45 minutes, and so it takes Andrew 1 hour, 45 minutes to walk the first 2 km."
+    },
+    {
+      "number": 9,
+      "question": "A list of five numbers repeats to form the pattern\n5,6,7,8,9,5,6,7,8,9,5,6,7,8,9,...\nWhat is the 221st number in the pattern?",
+      "choices": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "A",
+      "explanation": "The five numbers\n\\(5,6,7,8,9\\)\nrepeat to form the pattern shown.\nThus, the 5\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 9, the 10\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 9, the 15\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 9, and so on.\nSince 220 is a multiple of 5, the 220\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is also a 9 and so the 221\n\\(^{\\textrm{st}}\\)\nnumber in the pattern is 5."
+    },
+    {
+      "number": 10,
+      "question": "An ant begins its path at A, travels only right or down, A\nand remains on the line segments shown. The number of\ndifferent paths from A to C that pass through B is\nB",
+      "choices": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6 C\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "C",
+      "explanation": "We begin by labelling additional points, as shown.\nBeginning at\n\\(A\\)\n, the ant may travel right (to\n\\(D\\)\n) or down (to\n\\(F\\)\n).\nAssume the ant begins by travelling right, to\n\\(D\\)\n.\nFrom\n\\(D\\)\n, if the ant continues travelling right (to\n\\(E\\)\n) the path cannot pass through\n\\(B\\)\n(since the ant can travel only right or down).\nThus, from\n\\(D\\)\n, the ant must travel down to\n\\(B\\)\n.\nFrom\n\\(B\\)\n, there are two paths that end at\n\\(C\\)\n, one travelling right to\n\\(G\\)\nand then down to\n\\(C\\)\n, and another travelling down to\n\\(I\\)\nand then right to\n\\(C\\)\n.\nTherefore, there are two paths in which the ant begins by travelling right:\n\\(A-D-B-G-C\\)\nand\n\\(A-D-B-I-C\\)\n.\nAssume the ant begins by travelling down, to\n\\(F\\)\n.\nFrom\n\\(F\\)\n, if the ant continues travelling down (to\n\\(H\\)\n) the path cannot pass through\n\\(B\\)\n(since the ant can travel only right or down). Thus, from\n\\(F\\)\n, the ant must travel right to\n\\(B\\)\n.\nFrom\n\\(B\\)\n, there are two paths that end at\n\\(C\\)\n, as discussed above.\nTherefore, there are two paths in which the ant begins by travelling down:\n\\(A-F-B-G-C\\)\nand\n\\(A-F-B-I-C\\)\n.\nThere are 4 different paths from\n\\(A\\)\nto\n\\(C\\)\nthat pass through\n\\(B\\)\n."
+    },
+    {
+      "number": 11,
+      "question": "Laila writes a list of numbers. Her first number is 4. Each number after the first is 7\nmore than the previous number. Which of the following numbers appears in Laila’s\nlist?",
+      "choices": {
+        "A": "45",
+        "B": "46",
+        "C": "47",
+        "D": "48",
+        "E": "49"
+      },
+      "answer": "B",
+      "explanation": "Solution 1\nWriting the numbers that appear in the list, we get\n\\[4,11,18,25,32,39,46,53,\\dots\\]\nOf the given answers, the number that appears in Lailaâs list is 46.\nSolution 2\nLaila begins her list at 4 and each new number is 7 more than the previous number.\nTherefore, each of the numbers in her list will be 4 more than a multiple of 7.\nSince 42 is a multiple of 7 (\n\\(6\\times7=42\\)\n), then\n\\(42+4=46\\)\nwill appear in Lailaâs list."
+    },
+    {
+      "number": 12,
+      "question": "The letter A has a vertical line of symmetry and the letter B does not. How many of\nthe letters H L O R X D P E have a vertical line of symmetry?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5\nB"
+      },
+      "answer": "C",
+      "explanation": "If a letter is folded along its vertical line of symmetry, both halves of the letter would match exactly.\nThree of the given letters,\nH\n,\nO\nand\nX\n, have a vertical line of symmetry."
+    },
+    {
+      "number": 13,
+      "question": "In the diagram, AB and CD intersect at E. If (cid:52)BCE is\nequilateral and (cid:52)ADE is a right-angled triangle, what is D\nthe value of x?\nxº",
+      "choices": {
+        "A": "90",
+        "B": "60",
+        "C": "25 E\nC",
+        "D": "45",
+        "E": "30 A"
+      },
+      "answer": "E",
+      "explanation": "Since\n\\(\\triangle BCE\\)\nis equilateral, then each of its three interior angles measures\n\\(60\\degree\\)\n.\nVertically opposite angles are equal in measure, and so\n\\(\\angle DEA=\\angle BEC=60\\degree\\)\n.\nIn\n\\(\\triangle ADE\\)\n, the sum of the three interior angles is\n\\(180\\degree\\)\n.\nThus,\n\\(x\\degree+90\\degree+60\\degree=180\\degree\\)\nor\n\\(x+150=180\\)\nand so\n\\(x=30\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "Which of the following is the sum of three consecutive integers?",
+      "choices": {
+        "A": "17",
+        "B": "11",
+        "C": "25",
+        "D": "21",
+        "E": "8"
+      },
+      "answer": "D",
+      "explanation": "Given three consecutive integers, the smallest integer is one less than the middle integer and the largest integer is one more than the middle integer.\nFor example, 10, 11 and 12 are three consecutive integers, and 10 is one less than the middle integer 11, and 12 is one more than 11.\nSo, the sum of the smallest and largest integers is twice the middle integer.\n(In the example,\n\\(10+12=2\\times11\\)\n.)\nThen, the sum of three consecutive integers is equal to 3 times the middle integer and so the sum of three consecutive integers is a multiple of 3.\nOf the answers given, the only number that is a multiple of 3 is 21.\nAlternately, we could use trial and error to solve this problem to find that\n\\(6+7+8=21\\)\n."
+    },
+    {
+      "number": 15,
+      "question": "A positive integer whose digits are the same when read forwards or backwards is\ncalled a palindrome. An example of a palindrome is 13931. What is the sum of the\ndigits of the next palindrome greater than 13931?",
+      "choices": {
+        "A": "14",
+        "B": "11",
+        "C": "19",
+        "D": "10",
+        "E": "8"
+      },
+      "answer": "D",
+      "explanation": "There is no integer greater than 13931 and less than 14000 that is a palindrome. (You should consider why this is true before reading on.)\nLet the next palindrome greater than 13931 be\n\\(N\\)\n.\nWe proceed under the assumption that\n\\(N\\)\nis between 14000 and 15000 and will show that this assumption is correct.\nA 5-digit palindrome is a number of the form\n\\(abcba\\)\n. That is, the ten thousands digit,\n\\(a\\)\n, must equal the ones digit and the thousands digit,\n\\(b\\)\n, must equal the tens digit.\nSince\n\\(N\\)\nis at least 14000, the smallest possible value of\n\\(a\\)\n(the ten thousands digit) is 1.\nSince the smallest possible value of\n\\(a\\)\nis 1 and\n\\(N\\)\nis at least 14000, the smallest possible value of\n\\(b\\)\n(the thousands digit) is 4.\nThus\n\\(N\\)\nis a number of the form\n\\(14c41\\)\n.\nLetting the hundreds digit,\n\\(c\\)\n, be as small as possible we get that\n\\(N\\)\nis 14041 and has digit sum\n\\(1+4+0+4+1=10\\)\n."
+    },
+    {
+      "number": 16,
+      "question": "The number 6 has exactly 4 positive factors and the number 9 has exactly 3 positive\nfactors. Howmanynumbersinthelist14,21,28,35,42haveexactly4positivefactors?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "C",
+      "explanation": "The positive factors of 14 are\n\\(1,2,7\\)\n, and 14.\nThe positive factors of 21 are\n\\(1,3,7\\)\n, and 21.\nThe positive factors of 28 are\n\\(1,2,4,7,14\\)\n, and 28.\nThe positive factors of 35 are\n\\(1,5,7\\)\n, and 35.\nThe positive factors of 42 are\n\\(1,2,3,6,7,14,21\\)\n, and 42.\nThere are 3 numbers in the list (14, 21 and 35) that have exactly 4 positive factors."
+    },
+    {
+      "number": 17,
+      "question": "The original price of a shirt is reduced by 50% to obtain a second price. The store\nadvertises an additional sale, and so this second price is reduced by 40% to obtain a\nthird price. What is the discount of the third price off the original price?",
+      "choices": {
+        "A": "80%",
+        "B": "10%",
+        "C": "70%",
+        "D": "65%",
+        "E": "45%"
+      },
+      "answer": "C",
+      "explanation": "The percentage discount of the third price off the original price does not depend on the original price of the shirt.\nThat is, we may choose an original price for the shirt and calculate the combined percentage discount.\nSince the discounts are given as percentages, letting the original price of the shirt be $100 might make the calculations simpler.\nIf the original price of the shirt is $100 and this price is reduced by 50%, the discounted price is half of $100 or $50.\nA further 40% reduction on $50 is equal to a\n\\(\\frac{40}{100}\\times\\$50=0.40\\times \\$50=\\$20\\)\ndiscount.\nAfter both price reductions, the $100 shirt is priced at\n\\(\\$50-\\$20=\\$30\\)\nand thus the total discount is\n\\(\\$100-\\$30=\\$70\\)\n.\nThe original price of the shirt was $100, the final discounted price is $70 less, and so the discount of the third price off the original price is\n\\(\\frac{\\$70}{\\$100}\\times 100\\%=70\\%\\)\n."
+    },
+    {
+      "number": 18,
+      "question": "In the diagram, (cid:52)ABC is isosceles. M is on BC so that\nBM = MC. If the perimeter of (cid:52)ABC is 64 and the A\nperimeter of (cid:52)ABM is 40, what is the length of AM?",
+      "choices": {
+        "A": "10",
+        "B": "8",
+        "C": "16\nB M C",
+        "D": "12",
+        "E": "24\nGrade 7"
+      },
+      "answer": "B",
+      "explanation": "The perimeter of\n\\(\\triangle ABC\\)\nis equal to\n\\(AB+BC+CA\\)\nor\n\\(AB+BM+MC+CA\\)\n.\nSince\n\\(AB=CA\\)\nand\n\\(BM=MC\\)\n, then half of the perimeter of\n\\(\\triangle ABC\\)\nis equal to\n\\(AB+BM\\)\n.\nThe perimeter of\n\\(\\triangle ABC\\)\nis 64 and so\n\\(AB+BM=\\frac12\\times64=32\\)\n.\nThe perimeter of\n\\(\\triangle ABM\\)\nis 40, and so\n\\(AM+AB+BM=40\\)\n.\nSince\n\\(AB+BM=32\\)\n, then\n\\(AM=40-32=8\\)\n."
+    },
+    {
+      "number": 19,
+      "question": "Two different digits from 1 to 9 are chosen. One digit is\nplaced in each box to complete the two 2-digit numbers\n5\nshown. The result of subtracting the bottom number\n5\nfrom the top number is calculated. How many of the\npossible results are positive?",
+      "choices": {
+        "A": "36",
+        "B": "32",
+        "C": "30",
+        "D": "34",
+        "E": "38"
+      },
+      "answer": "A",
+      "explanation": "We begin by calling the missing digits\n\\(A\\)\nand\n\\(B\\)\n, as shown.\nEach of the digits\n\\(A\\)\nand\n\\(B\\)\nis chosen from the digits 1 to 9 and\n\\(A\\neq B\\)\n.\nThe top 2-digit number\n\\(5A\\)\nis at most 59.\nThus,\n\\(B\\)\ncannot equal 6, 7, 8, or 9 since the result of subtracting the bottom number from the top would be negative.\nIf\n\\(B=5\\)\n, then the bottom number is 55 and for the result to be positive,\n\\(A\\)\ncould equal 6, 7, 8, or 9 (with the results being 1, 2, 3, and 4 respectively).\nThus, there are 4 possible positive results in this case.\nIf\n\\(B=4\\)\n, then the bottom number is 45 and for the result to be positive,\n\\(A\\)\ncould equal each of the digits from 1 to 9 with the exception of 4 (since\n\\(A\\neq B\\)\n).\nIn this case, the results of subtracting the bottom number from the top are 6, 7, 8, 10, 11, 12, 13, and 14 respectively. Thus, there are 8 possible positive results when\n\\(B=4\\)\n.\nIf\n\\(B=3\\)\n, then the bottom number is 35 and for the result to be positive,\n\\(A\\)\ncould equal 1, 2, 4, 5, 6, 7, 8, or 9 (with the results being 16, 17, 19, 20, 21, 22, 23, and 24 respectively).\nThus, there are 8 possible positive results when\n\\(B=3\\)\n.\nSimilarly, when\n\\(B=2\\)\nthere are 8 possible positive results and when\n\\(B=1\\)\nthere are 8 possible positive results (and each of these results is different from awny of the other results).\nIn total, the number of possible results that are positive is\n\\(4+(8\\times4)=36\\)\n."
+    },
+    {
+      "number": 20,
+      "question": "Two standard dice are rolled. What is the probability that the sum of the numbers\non the top faces is a prime number?",
+      "choices": {
+        "A": "5",
+        "B": "7",
+        "C": "1",
+        "D": "5",
+        "E": "1\n12 12 2 6 3\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "A",
+      "explanation": "The table below shows the possible sums when two standard dice are rolled.\nEach sum in bold is equal to a prime number.\nNumber on the First Die\n1\n2\n3\n4\n5\n6\nNumber on the Second Die\n1\n2\n3\n4\n5\n6\n7\n2\n3\n4\n5\n6\n7\n8\n3\n4\n5\n6\n7\n8\n9\n4\n5\n6\n7\n8\n9\n10\n5\n6\n7\n8\n9\n10\n11\n6\n7\n8\n9\n10\n11\n12\nLooking at the table above, the total number of possible outcomes is\n\\(6\\times6=36\\)\n.\nThe total number of outcomes for which the sum is a prime number is 15.\nThe probability that the sum of the numbers on the top faces is a prime number is\n\\(\\frac{15}{36}=\\frac{5}{12}\\)\n."
+    },
+    {
+      "number": 21,
+      "question": "A large number is written with a one followed by many zeros (1000...000). When 1\nis subtracted from this number, the sum of the digits in the result is 252. How many\nzeros are in the original number?",
+      "choices": {
+        "A": "27",
+        "B": "28",
+        "C": "29",
+        "D": "42",
+        "E": "252"
+      },
+      "answer": "B",
+      "explanation": "We begin by considering cases in which 1 is subtracted from numbers that start with one and are followed by smaller numbers of zeros.\nIn the examples above, each result consists of 9s only and the number of 9s is equal to the number of zeros in the original number. Can you explain why this pattern continues as we increase the number of zeros?\nSince each of the digits in the result is a 9 and the sum of these digits is 252, then the number of 9s in the result is equal to\n\\(\\frac{252}{9}=28\\)\n.\nThe number of zeros in the original number equals the number of 9s in the result, which is 28."
+    },
+    {
+      "number": 22,
+      "question": "Inthediagramshown,eachfigureafterFigure1isformed 10 cm\nby joining two rectangles to the bottom of the previous Figure 1\n5 cm\nfigure. Each individual rectangle has dimensions 10 cm\nby 5 cm. If Figure n has a perimeter of 710 cm, the value\nFigure 2\nof n is",
+      "choices": {
+        "A": "29",
+        "B": "43",
+        "C": "66",
+        "D": "172",
+        "E": "65 Figure 3"
+      },
+      "answer": "C",
+      "explanation": "The perimeter of Figure 1 consists of 4 rectangle side lengths of 10 cm (each of which is horizontal) and 4 rectangle side lengths of 5 cm (each of which is vertical).\nThus, the perimeter of Figure 1 is\n\\((4\\times 10 \\textrm{ cm}) + (4\\times 5 \\textrm{ cm})=40 \\textrm{ cm}+20\\textrm{ cm}=60\\textrm{ cm}\\)\n.\nThe perimeter of Figure 2 consists of 4 rectangle side lengths of 10 cm (each of which is horizontal) and 6 rectangle side lengths of 5 cm (each of which is vertical).\nThus, the perimeter of Figure 2 is\n\\((4\\times 10 \\textrm{ cm}) + (6\\times 5 \\textrm{ cm})=40 \\textrm{ cm}+30\\textrm{ cm}=70\\textrm{ cm}\\)\n.\nThe perimeter of Figure 3 consists of 4 rectangle side lengths of 10 cm (each of which is horizontal) and 8 rectangle side lengths of 5 cm (each of which is vertical).\nThus, the perimeter of Figure 3 is\n\\((4\\times 10 \\textrm{ cm}) + (8\\times 5 \\textrm{ cm})=40 \\textrm{ cm}+40\\textrm{ cm}=80\\textrm{ cm}\\)\n.\nEach figure after Figure 1 is formed by joining two rectangles to the bottom of the previous figure.\nThe bottom edge of a figure (consisting of two 10 cm side lengths) is replaced by two 10 cm lengths when the two new rectangles are adjoined.\nThat is, the addition of two rectangles does not change the number of 10 cm side lengths contributing to the perimeter of the new figure and so the number of 10 cm lengths remains constant at 4 for each figure.\nThe addition of two new rectangles does not replace any of the previous 5 cm (vertical) side lengths.\nThus, the addition of the two rectangles does add two 5 cm vertical segments to the previous perimeter, increasing the perimeter of the previous figure by\n\\(2\\times 5 \\textrm{ cm}=10 \\textrm{ cm}\\)\n.\nThat is, the perimeter of Figure 1 is 60 cm, and the perimeter of each new figure is 10 cm greater than the previous figure.\nWe need to add 10 cm 65 times to get a total of 710 cm (that is,\n\\(60\\textrm{ cm}+10\\textrm{ cm}\\times65=710\\textrm{ cm}\\)\n).\nThus, Figure 66 has a perimeter of 710 cm, and so\n\\(n=66\\)\n."
+    },
+    {
+      "number": 23,
+      "question": "To encode a message, James first replaces each letter within the message with its\ncorresponding number, where A = 1, B = 2, ···, Y = 25, and Z = 26. Next, James\nmultiplies each number by 3 and then subtracts 5, and continues this process a total\nof n times. For example, when n = 2 the letter D is encoded to the number 16.\nIf James encoded a four letter message to the four numbers 367 205 853 1339, what\nis the value of n that he used?",
+      "choices": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "C",
+      "explanation": "To encode a letter, James multiplies its corresponding number by 3 and then subtracts 5, continuing this process a total of\n\\(n\\)\ntimes.\nTo decode a number, the inverse operations must be performed in the opposite order.\nThe inverse operation of multiplication is division. The inverse operation of subtraction is addition.\nThus to decode a number, add 5 and then divide by 3, and continue this process a total of\n\\(n\\)\ntimes.\nFor example, when\n\\(n=1\\)\nthe number 4 (corresponding to the letter\n\\(D\\)\n) is encoded to\n\\(4\\times3-5=7\\)\n. The number 7 is decoded by adding 5 and then dividing by 3. We may check that this works by noting that\n\\((7+5)\\div3=4\\)\n(which corresponds to the letter\n\\(D\\)\n), as required.\nEach letter of Jamesâ original message corresponds to a number from 1 to 26, inclusive.\nTo determine the value of\n\\(n\\)\n, we may begin with the four given encoded numbers (\n\\(367, 205, 853, 1339\\)\n) and continue to apply the decoding process until the resulting numbers are each equal to a number from 1 to 26, inclusive (since each letter of the original message corresponds to a number from 1 to 26, inclusive).\nWe show this work in the table below.\nEncoded number\n367\n205\n853\n1339\n\\(n=1\\)\n\\((367+5)\\div3=124\\)\n\\((205+5)\\div3=70\\)\n\\((853+5)\\div3=286\\)\n\\((1339+5)\\div3=448\\)\n\\(n=2\\)\n\\((124+5)\\div3=43\\)\n\\((70+5)\\div3=25\\)\n\\((286+5)\\div3=97\\)\n\\((448+5)\\div3=151\\)\n\\(n=3\\)\n16\n10\n34\n52\n\\(n=4\\)\n7\n5\n13\n19\n\\(n=5\\)\n4\n\\(\\frac{10}{3}\\)\n6\n8\nFrom the table, the first value of\n\\(n\\)\nfor which each of the four numbers is from 1 to 26 inclusive, is\n\\(n=4\\)\n.\nFurther, we note that if\n\\(n=5\\)\nthe original number corresponding to 205 is\n\\(\\frac{10}{3}\\)\n, which is not possible.\nTherefore, the value of\n\\(n\\)\nused by James was 4.\n(Although the question did not ask for the original message, the letters corresponding to\n\\(7, 5, 13, 19\\)\nare\n\\(G\\)\n,\n\\(E\\)\n,\n\\(M\\)\n,\n\\(S\\)\n.)"
+    },
+    {
+      "number": 24,
+      "question": "How many different pairs of positive whole numbers have a greatest common factor\nof 4 and a lowest common multiple of 4620?",
+      "choices": {
+        "A": "4",
+        "B": "5",
+        "C": "7",
+        "D": "8",
+        "E": "11"
+      },
+      "answer": "D",
+      "explanation": "We begin by considering the prime factors (called the\nprime factorization\n) of each of the two numbers, 4 and 4620.\n\\[4=2\\times2\\]\n\\[4620=2\\times2\\times3\\times5\\times7\\times 11\\]\nLet a pair of positive whole numbers whose greatest common factor is 4 and whose lowest common multiple is 4620 be\n\\((a,b)\\)\n.\nSince the pair\n\\((a,b)\\)\nhas a greatest common factor of 4, then each of\n\\(a\\)\nand\n\\(b\\)\nis a multiple of 4 and thus\n\\(2\\times2\\)\nis included in the prime factorization of each of\n\\(a\\)\nand\n\\(b\\)\n.\nFurther, each of\n\\(a\\)\nand\n\\(b\\)\ncannot have any other prime factors in common otherwise their greatest common factor would be greater than 4.\nThe lowest common multiple of\n\\(a\\)\nand\n\\(b\\)\nis 4620 and so each of\n\\(a\\)\nand\n\\(b\\)\nis less than or equal to 4620.\nFurther, if for example\n\\(a\\)\nhas prime factors which are not prime factors of 4620 then 4620 is not a multiple of\n\\(a\\)\n.\nThat is, each of\n\\(a\\)\nand\n\\(b\\)\nmust have prime factors which are chosen from\n\\(2,2,3,5,7\\)\n, and 11 only.\nSummarizing,\n\\(a\\)\nis a positive whole number of the form\n\\(2\\times2\\times m\\)\nand\n\\(b\\)\nis a positive whole number of the form\n\\(2\\times2\\times n\\)\n, where:\n\\(m\\)\nand\n\\(n\\)\nare positive whole numbers\nthe prime factors of\n\\(m\\)\nare chosen from\n\\(3,5,7,11\\)\nonly\nthe prime factors of\n\\(n\\)\nare chosen from\n\\(3,5,7,11\\)\nonly\n\\(m\\)\nand\n\\(n\\)\nhave no prime factors in common\nIn the table below, we list the possible values for\n\\(m\\)\nand\n\\(n\\)\nwhich give the possible pairs\n\\(a\\)\nand\n\\(b\\)\n.\nTo ensure that we donât double count the pairs\n\\((a,b)\\)\n, we assume that\n\\(a\\leq b\\)\nand thus\n\\(m\\leq n\\)\n.\n\\(m\\)\n\\(n\\)\n\\(a\\)\n\\(b\\)\n\\((a,b)\\)\n\\(1\\)\n\\(3\\times5\\times7\\times11\\)\n\\(2\\times2\\times1\\)\n\\(2\\times2\\times3\\times5\\times7\\times11\\)\n\\((4,4620)\\)\n\\(3\\)\n\\(5\\times7\\times11\\)\n\\(2\\times2\\times3\\)\n\\(2\\times2\\times5\\times7\\times11\\)\n\\((12,1540)\\)\n\\(5\\)\n\\(3\\times7\\times11\\)\n\\(2\\times2\\times5\\)\n\\(2\\times2\\times3\\times7\\times11\\)\n\\((20,924)\\)\n\\(7\\)\n\\(3\\times5\\times11\\)\n\\(2\\times2\\times7\\)\n\\(2\\times2\\times3\\times5\\times11\\)\n\\((28,660)\\)\n\\(11\\)\n\\(3\\times5\\times7\\)\n\\(2\\times2\\times11\\)\n\\(2\\times2\\times3\\times5\\times7\\)\n\\((44,420)\\)\n\\(3\\times5\\)\n\\(7\\times11\\)\n\\(2\\times2\\times3\\times5\\)\n\\(2\\times2\\times7\\times11\\)\n\\((60,308)\\)\n\\(3\\times7\\)\n\\(5\\times11\\)\n\\(2\\times2\\times3\\times7\\)\n\\(2\\times2\\times5\\times11\\)\n\\((84,220)\\)\n\\(3\\times11\\)\n\\(5\\times7\\)\n\\(2\\times2\\times3\\times11\\)\n\\(2\\times2\\times5\\times7\\)\n\\((132,140)\\)\nThere are 8 different pairs of positive whole numbers having a greatest common factor of 4 and a lowest common multiple of 4620."
+    },
+    {
+      "number": 25,
+      "question": "Jonas has 1728 copies of a 1×1×1 cube with the net\nshown, where c is a positive integer and c < 100. Using\nc\nthese1728cubes,Jonasbuildsalarge12×12×12cubein\nsuch a way that the sum of the numbers on the exterior c c 100 c\nfacesisaslargeaspossible. Forsomevaluesofc, thesum\nc\nofthenumbersontheexteriorfacesisbetween80000and\n85000. The number of such values of c is",
+      "choices": {
+        "A": "39",
+        "B": "38",
+        "C": "37",
+        "D": "36",
+        "E": "35"
+      },
+      "answer": "C",
+      "explanation": "Since\n\\(12\\times12\\times12=1728\\)\n, Jonas uses each of his 1728 copies of a\n\\(1\\times1\\times1\\)\ncube with the net shown to build the large cube.\nThe net contains the numbers 100 and\n\\(c\\)\nonly, and so each of the numbers appearing on the exterior faces of the large cube is 100 or\n\\(c\\)\n.\nJonas builds the large cube in such a way that the sum of the numbers on the exterior faces is as large as possible.\nSince\n\\(c<100\\)\n, Jonas builds the large cube so that the number of 100s appearing on the exterior faces is as large as possible (and the number of\n\\(c\\)\nâs appearing on the exterior faces is as small as possible).\nThe\n\\(1\\times1\\times1\\)\ncubes which contribute to the numbers on the exterior faces of the large cube can be classified as one of three types.\nWe call these three types: corner, edge and inside. In the portion of the large\n\\(12\\times12\\times12\\)\ncube shown in the diagram below, each of these three types is shown.\nA\ncorner cube\nis shown in Figure 1. These are cubes that appear in one of the âcornersâ of the large cube and so there are 8 such corner cubes.\nAn\nedge cube\nis shown in Figure 2. These are cubes that appear along the edges but not in the corners of the large cube.\nA cube has 12 edges and each edge of the large cube contains 10 edge cubes, and so there are\n\\(10\\times12=120\\)\nsuch cubes.\nAn\ninside cube\nis shown in Figure 3. These are the remaining cubes that contribute to the numbers on the exterior faces of the large cube.\nA cube has 6 faces and each face of the large cube contains\n\\(10\\times10\\)\ninside cubes, and so there are\n\\(6\\times10\\times10=600\\)\nsuch cubes.\nLet\n\\(S\\)\nbe the sum of the numbers on the exterior faces of the large cube.\nEach corner cube has 3 faces which contribute to\n\\(S\\)\n. For\n\\(S\\)\nto be as large as possible, 100 will appear on exactly 1 of these 3 faces (there is exactly one 100 in the net of the\n\\(1\\times1\\times1\\)\ncube), and\n\\(c\\)\nwill appear on the remaining 2 faces.\nThus, the 8 corner cubes contribute\n\\(8\\times100 + 8\\times 2\\times c\\)\nor\n\\(800 + 16c\\)\nto\n\\(S\\)\n.\nEach edge cube has 2 faces which contribute to\n\\(S\\)\n.\nFor\n\\(S\\)\nto be as large as possible, 100 will appear on exactly 1 of these 2 faces and\n\\(c\\)\nwill appear on the other face.\nThus, the 120 edge cubes contribute\n\\(120\\times100 + 120\\times c\\)\nor\n\\(12\\,000 + 120c\\)\nto\n\\(S\\)\n.\nFinally, each inside cube has 1 face which contributes to\n\\(S\\)\n.\nFor\n\\(S\\)\nto be as large as possible, 100 will appear on this face.\nThus, the 600 inside cubes contribute\n\\(600\\times100\\)\nor\n\\(60\\,000\\)\nto\n\\(S\\)\n.\nIn total, we get\n\\(S=800+16c+12\\,000+120c+60\\,000\\)\nand so\n\\(S=136c+72\\,800\\)\n.\nSince we want\n\\(S\\)\nto be at least 80â000 and\n\\(80\\,000 - 72\\,800 = 7200\\)\n, then\n\\(136c\\)\nis at least 7200.\nBecause\n\\(136 \\times 52 = 7072\\)\nand\n\\(136 \\times 53 = 7208\\)\n, it must be the case that\n\\(c\\)\nis at least 53.\nSince we want\n\\(S\\)\nto be at most 85â000 and\n\\(85\\,000 - 72\\,800 = 12\\,200\\)\n, then\n\\(136c\\)\nis at most 12â200.\nBecause\n\\(136 \\times 90 = 12\\,240\\)\nand\n\\(136 \\times 89 = 12\\,104\\)\n, it must be the case that\n\\(c\\)\nis at most 89.\nThis means that\n\\(c\\)\nis a positive integer that is at least 53 and at most 89.\nThere are\n\\(89 - 52 = 37\\)\nsuch integers. (Think of listing the integers from 1 to 89 and removing the integers from 1 to 52.)"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "year": 2022,
+  "grade": 7,
+  "problems": [
+    {
+      "number": 1,
+      "question": "Which of the following numbers is closest to 10?",
+      "choices": {
+        "A": "1",
+        "B": "5",
+        "C": "8",
+        "D": "13",
+        "E": "19"
+      },
+      "answer": "C",
+      "explanation": "Arranging the five answers along with 10 from smallest to\nlargest, we get\n\\(1, 5, 8, 10, 13,\n19\\)\n.\nSince 10 is 2 more than 8 and 10 is 3 less than 13, then 8 is the\nclosest number to 10."
+    },
+    {
+      "number": 2,
+      "question": "The graph shows the number of hours that Gabe spent\nridinghisbikefromMondaytoFriday. Thedayonwhich\nGabespentthegreatestnumberofhoursridinghisbikeis",
+      "choices": {
+        "A": "Monday",
+        "B": "Tuesday",
+        "C": "Wednesday",
+        "D": "Thursday",
+        "E": "Friday\nsruoH\nfo\nrebmuN\nTime Spent Riding Bike\n5\n4\n3\n2\n1\n0\nMon Tue Wed Thu Fri\nDay of the Week"
+      },
+      "answer": "B",
+      "explanation": "Reading from the graph, the greatest number of hours that Gabe\nspent riding his bike is 4, and this occurred on Tuesday."
+    },
+    {
+      "number": 3,
+      "question": "If x is less than 5, a possible value of x could be",
+      "choices": {
+        "A": "7",
+        "B": "0",
+        "C": "108",
+        "D": "12",
+        "E": "23"
+      },
+      "answer": "B",
+      "explanation": "Of the given answers, 0 is the only value of\n\\(x\\)\nthat is less than 5."
+    },
+    {
+      "number": 4,
+      "question": "In a sequence of numbers, the first term is 3. Each new term is obtained by adding 5\nto the previous term. The first four terms are 3,8,13,18. What are the next three\nterms in the sequence?",
+      "choices": {
+        "A": "25,30,35",
+        "B": "5,10,15",
+        "C": "23,28,33",
+        "D": "23,33,43",
+        "E": "19,20,21"
+      },
+      "answer": "C",
+      "explanation": "Since\n\\(18+5=23\\)\n, and\n\\(23+5=28\\)\n, and\n\\(28+5=33\\)\n, the next three terms in the\nsequence are\n\\(23,28,33\\)\n."
+    },
+    {
+      "number": 5,
+      "question": "The faces of a cube are labelled with 1, 2, 3, 4, 5,\nand 6 dots. Three of the faces are shown. What is the\ntotal number of dots on the other three faces?",
+      "choices": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "15"
+      },
+      "answer": "D",
+      "explanation": "The faces shown are labelled with\n\\(1,3\\)\nand 5 dots. Therefore, the other\nthree faces are labelled with\n\\(2,4\\)\nand 6 dots. The total number of dots on the other three faces is\n\\(2+4+6=12\\)\n."
+    },
+    {
+      "number": 6,
+      "question": "In the diagram, ∠ABC = 90◦. The value of x is\nA",
+      "choices": {
+        "A": "46",
+        "B": "22",
+        "C": "36",
+        "D": "42",
+        "E": "54\n44°\nx°\nB C\nGrade 7"
+      },
+      "answer": "A",
+      "explanation": "Since\n\\(\\angle ABC\\)\nmeasures\n\\(90\\degree\\)\n, and\n\\(\\angle ABC=44\\degree+x\\degree\\)\n, then\n\\(x=90-44=46\\)\n."
+    },
+    {
+      "number": 7,
+      "question": "The singers in Saura’s choir have heights\n148 cm,141 cm,172.5 cm,168 cm,151.5 cm,183.5 cm, and 178.5 cm\nWhat is the range of their heights?",
+      "choices": {
+        "A": "42.5 cm",
+        "B": "27 cm",
+        "C": "52.5 cm",
+        "D": "37.5 cm",
+        "E": "31.5 cm"
+      },
+      "answer": "A",
+      "explanation": "The largest height of the singers in Sauraâs choir is 183.5\ncm.\nThe smallest height of the singers in Sauraâs choir is 141 cm.\nThus, the range of their heights is\n\\(183.5\n\\text{ cm} - 141 \\text{ cm}=42.5 \\text{ cm}\\)\n."
+    },
+    {
+      "number": 8,
+      "question": "In the diagram, the point (3,−4) is labelled\ny",
+      "choices": {
+        "A": "P",
+        "B": "Q",
+        "C": "R\n5",
+        "D": "S",
+        "E": "T\n4\nR P\n3\n2\n1\nx\n–5 –4 –3 –2 –1 1 2 3 4 5\n–1\n–2\n–3\nS\n–4\nQ T\n–5"
+      },
+      "answer": "E",
+      "explanation": "Beginning at the origin\n\\((0,0)\\)\n, the point\n\\((3,-4)\\)\nis located right 3 units and down\n4 units.\nIn the diagram, the point\n\\((3,-4)\\)\nis\nlabelled\n\\(T\\)\n."
+    },
+    {
+      "number": 9,
+      "question": "While using a skipping rope, Emily jumps 52 times in 60 seconds. Jumping at this\nsame rate, how many times does Emily jump in 75 seconds?",
+      "choices": {
+        "A": "66",
+        "B": "52",
+        "C": "65",
+        "D": "67",
+        "E": "73"
+      },
+      "answer": "C",
+      "explanation": "When Emily jumps for 75 seconds, she jumps for\n\\(60+15\\)\nseconds.\nJumping at the rate of 52 times in 60 seconds, Emily jumps\n\\(52\\div4=13\\)\ntimesin\n\\(60\\div4=15\\)\nseconds.\nSince Emily jumps 52 times in 60 seconds and 13 times in 15 seconds,\nthen Emily jumps\n\\(52+13=65\\)\ntimes in\n\\(60+15=75\\)\nseconds."
+    },
+    {
+      "number": 10,
+      "question": "A dime is worth $0.10 and a quarter is worth $0.25. Terry has a jar that contains\n$1.00 worth of dimes and $1.00 worth of quarters. If he randomly removes one coin\nfrom the jar, what is the probability that it is a dime?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "10",
+        "D": "2",
+        "E": "5\n10 7 11 5 7\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "E",
+      "explanation": "In $1.00 worth of dimes, there are\n\\(\\dfrac{\\$1.00}{\\$0.10}=10\\)\ndimes.\nIn $1.00 worth of quarters, there are\n\\(\\dfrac{\\$1.00}{\\$0.25}=4\\)\nquarters.\nThe jar contains 10 dimes and a total of\n\\(10+4=14\\)\ncoins.\nIf Terry randomly removes one coin from the jar, the probability that it\nis a dime is\n\\(\\dfrac{10}{14}=\\dfrac{5}{7}\\)\n."
+    },
+    {
+      "number": 11,
+      "question": "The sum of the prime factors of 42 is",
+      "choices": {
+        "A": "23",
+        "B": "43",
+        "C": "12",
+        "D": "17",
+        "E": "13\nY\nP"
+      },
+      "answer": "C",
+      "explanation": "Since 42 is an even number, then 2 is a factor of 42.\nSince\n\\(42=2\\times21\\)\nand\n\\(21=3\\times7\\)\n, then\n\\(42=2\\times3\\times7\\)\n.\nEach of\n\\(2,3\\)\nand 7 is a prime number\nand each is a factor of 42.\nThus, the sum of the prime factors of 42 is\n\\(2+3+7=12\\)\n.\n(We note that\n\\(1,6,14,21\\)\n, and 42 are\nalso factors of 42, however they are not prime numbers.)"
+    },
+    {
+      "number": 12,
+      "question": "In the diagram, (cid:52)PQR is isosceles with PQ = PR, and\nQRST is a rectangle. If ∠QPR = 70◦, ∠PQR = x◦, and 70˚\n∠RQT = y◦, the value of x+y is x˚\nQ R",
+      "choices": {
+        "A": "70",
+        "B": "90",
+        "C": "160\ny˚",
+        "D": "145",
+        "E": "60\nT S"
+      },
+      "answer": "D",
+      "explanation": "\\(\\triangle PQR\\)\nis isosceles\nwith\n\\(PQ=PR\\)\n, and so\n\\(\\angle PRQ=\\angle PQR\\)\n.\nThe sum of the angles in\n\\(\\triangle\nPQR\\)\nis\n\\(180\\degree\\)\n.\nSince\n\\(\\angle QPR=70\\degree\\)\n, then\nthe other two angles in this triangle add to\n\\(180\\degree-70\\degree=110\\degree\\)\n.\nSince these two angles are equal, they each measure\n\\(110\\degree \\div 2= 55\\degree\\)\n, and so\n\\(x=55\\)\n.\nSince\n\\(QRST\\)\nis a rectangle, each of\nits interior angles is a right angle, and so\n\\(y=90\\)\n.\nThe value of\n\\(x+y\\)\nis\n\\(55+90=145\\)\n."
+    },
+    {
+      "number": 13,
+      "question": "How many two-digit numbers have at least one digit that is a 4?",
+      "choices": {
+        "A": "17",
+        "B": "11",
+        "C": "18",
+        "D": "10",
+        "E": "19\nGrade 7"
+      },
+      "answer": "C",
+      "explanation": "A two-digit number has at least one digit that is a 4 if its tens\ndigit is a 4 or if its ones digit is a 4.\nThere are 10 two-digit numbers whose tens digit is a 4.\nThese are\n\\(40,41,42,43,44,45,46,47,48\\)\n, and 49.\nThere are 9 two-digit numbers whose ones digit is a 4.\nThese are\n\\(14,24,34,44,54,64,74,84,94\\)\n, including 44\nwhich was counted in our previous list.\nThe number of two-digit numbers that have at least one digit that is a 4\nis\n\\(10+9-1=18\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "Three identical squares form rectangle WXYZ, as\nshown. The perimeter of WXYZ is 56 m. The area W X\nof WXYZ is",
+      "choices": {
+        "A": "66 m2",
+        "B": "147 m2",
+        "C": "168 m2\nZ Y",
+        "D": "196 m2",
+        "E": "348 m2\nP"
+      },
+      "answer": "B",
+      "explanation": "The side lengths of each of the three identical squares are\nequal.\nThe perimeter of\n\\(WXYZ\\)\nis 56 m and\nis comprised of 8 such side lengths.\nThus, the length of each side of the three identical squares is\n\\(56 \\text{ m}\\div 8=7\\)\nm.\nThe area of each of the three identical squares is\n\\(7 \\text{ m}\\times 7 \\text{ m}=49 \\text{\nm}^2\\)\n.\nTherefore, the area of\n\\(WXYZ\\)\nis\n\\(3 \\times 49 \\text{ m}^2=147 \\text{\nm}^2\\)\n."
+    },
+    {
+      "number": 15,
+      "question": "A public holiday is always celebrated on the third Wednesday of a certain month. In\nthat month, the holiday cannot occur on which of the following days?",
+      "choices": {
+        "A": "16th",
+        "B": "22nd",
+        "C": "18th",
+        "D": "19th",
+        "E": "21st"
+      },
+      "answer": "B",
+      "explanation": "The first Wednesday of a month must occur on one of the first 7\ndays of a month, that is, the 1\nst\n, 2\nnd\n,\n3\nrd\n, 4\nth\n, 5\nth\n, 6\nth\n, or 7\nth\nof the month.\nThe second Wednesday of a month occurs 7 days following the first\nWednesday of that month, and the third Wednesday of a month occurs 14\ndays following the first Wednesday of that month.\nAdding 14 days to each of the possible dates for the first Wednesday of\nthe month, we get that the third Wednesday of a month must occur on the\n15\nth\n, 16\nth\n, 17\nth\n, 18\nth\n, 19\nth\n, 20\nth\n, or 21\nst\nof that month.\nOf the given answers, the public holiday cannot occur on the 22\nnd\nof that month."
+    },
+    {
+      "number": 16,
+      "question": "A standard fair coin is tossed three times. What is the probability that the three\noutcomes are all the same?",
+      "choices": {
+        "A": "1",
+        "B": "3",
+        "C": "1",
+        "D": "5",
+        "E": "1\n2 16 4 16 8"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\nWhen a standard fair coin is tossed three times, there are 8 possible\noutcomes.\nIf H represents head and T represents tail, these 8 outcomes are: HHH,\nHHT, HTH, THH, HTT, THT, TTH, and TTT.\nOf these 8 outcomes, there are exactly 2 whose outcomes are all the same\n(HHH and TTT).\nTherefore, the probability that the three outcomes are all the same is\n\\(\\frac28=\\frac14\\)\n.\nSolution 2\nThe three outcomes are all the same exactly when each of the three\ntosses is a head or when each of the three tosses is a tail.\nWhen a coin is tossed, the probability that the coin shows a head is\n\\(\\frac12\\)\nand the probability that\nthe coin shows a tail is also\n\\(\\frac12\\)\n(there are two possible outcomes\nand each is equally probable).\nThus, the probability that each of the three tosses is a head is\n\\(\\frac12\\times\\frac12\\times\\frac12=\\frac18\\)\n.\nSimilarly, the probability that each of the three tosses is a tail is\n\\(\\frac12\\times\\frac12\\times\\frac12=\\frac18\\)\n.\nTherefore, the probability that the three outcomes are all the same\nis\n\\(\\frac18+\\frac18=\\frac28=\\frac14\\)\n."
+    },
+    {
+      "number": 17,
+      "question": "In the sum shown, each letter represents a digit from\nQR\n1 to 9, inclusive. The value of P +Q+R is\nP P P",
+      "choices": {
+        "A": "13",
+        "B": "14",
+        "C": "15\n+ P P P",
+        "D": "16",
+        "E": "17 2 0 2 2"
+      },
+      "answer": "C",
+      "explanation": "If the value of\n\\(P\\)\nis less\nthan 9, then\n\\(QR+PPP+PPP\\)\nis at most\n\\(99+888+888=1875\\)\n.\nSince the given sum is 2022, then the value of\n\\(P\\)\ncannot be less than 9 and thus must\nequal 9.\nWhen\n\\(P=9\\)\n, we get\n\\(QR+999+999=2022\\)\n, and so\n\\(QR=2022-999-999=24\\)\n.\nTherefore\n\\(Q=2\\)\n,\n\\(R=4\\)\n, and so\n\\(P+Q+R=9+2+4=15\\)\n."
+    },
+    {
+      "number": 18,
+      "question": "Box A contains one 100 g block, one 20 g block and three 5 g blocks. Box B contains\none 50 g block and three 10 g blocks. Jasmine moves some of the blocks from Box A\nto Box B and some of the blocks from Box B to Box A. After these moves, Box A\ncontains 65 g less than it originally did and Box B contains 65 g more. What is the\nfewest number of blocks that Jasmine could have moved from Box A to Box B?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "5",
+        "E": "1"
+      },
+      "answer": "A",
+      "explanation": "We begin by recognizing that moving a block from BoxÂ A to BoxÂ B,\nand then moving the same block from BoxÂ B back to BoxÂ A has does not\nchange the total mass in each box.\nSince such a pair of moves increases the number of blocks that Jasmine\nmoves from BoxÂ A to BoxÂ B, then all such pairs of moves will not occur\nin counting the fewest number of blocks that Jasmine could have moved\nfrom Box A to Box B.\n(Similarly, moving a block from BoxÂ B to BoxÂ A, and then moving that\nsame block from BoxÂ A back to BoxÂ B is a pair of moves that will not\noccur.)\nThat is, once a block has been moved from one box to another, that block\nwill not be moved in the opposite direction between the two boxes.\nNext, we consider what total masses of blocks can be moved from BoxÂ B\nto BoxÂ A.\nBoxÂ B contains one 50Â g block and three 10Â g blocks, and so Jasmine can\nmove the following total masses of blocks from BoxÂ B to BoxÂ A: 10Â g,\n20Â g, 30Â g, 50Â g, 60Â g, 70Â g, and 80Â g. (Can you see how to get each of\nthese masses using the blocks in BoxÂ B and why no other masses are\npossible?)\nIf Jasmine moves 10Â g from BoxÂ B to BoxÂ A, then she must move blocks\nwhose total mass is\n\\(65 \\text{ g}+10 \\text{\ng}=75 \\text{ g}\\)\nfrom BoxÂ A to BoxÂ B so that BoxÂ A contains 65Â g\nless than it did originally and BoxÂ B contains 65Â g more than it did\noriginally.\nFor each of the other masses that may be moved from BoxÂ B to BoxÂ A, we\nsummarize the total mass of blocks that Jasmine must move from BoxÂ A to\nBoxÂ B. Note that in each case, the mass moved from BoxÂ A to BoxÂ B must\nbe 65 g greater than the mass moved from BoxÂ B to BoxÂ A.\nMass moved from Box B to Box A\nMass moved from Box A to Box B\n10 g\n75 g\n20 g\n85 g\n30 g\n95 g\n50 g\n115 g\n60 g\n125 g\n70 g\n135 g\n80 g\n145 g\nNext, we determine if it is possible for Jasmine to choose blocks\nfrom BoxÂ A whose total mass is given in the second column in the table\nabove.\nRecall that BoxÂ A originally contains one 100Â g block, one 20Â g block,\nand three 5Â g blocks.\nIs it possible for Jasmine to choose blocks from BoxÂ A whose total mass\nis exactly 75Â g?\nSince the 100Â g block is too heavy, and the remaining blocks have a\ntotal mass that is less than 75Â g, then it is not possible for Jasmine\nto choose blocks from BoxÂ A whose total mass is exactly 75Â g.\nIn the table below, we determine which of the exact total masses Jasmine\nis able to move from BoxÂ A to BoxÂ B.\nFor those masses which are possible, we list the number of blocks that\nJasmine must move from BoxÂ A to BoxÂ B.\nTotal mass moved from Box B to Box\nA\nTotal mass moved from Box A to Box\nB\nIs it possible to move this mass from\nBox A to Box B?\nNumber of blocks moved from Box A to Box\nB\n10 g\n75 g\nNo\n20 g\n85 g\nNo\n30 g\n95 g\nNo\n50 g\n115 g\nYes; one 100 g, three 5 g\n4\n60 g\n125 g\nYes; one 100 g, one 20 g, one 5 g\n3\n70 g\n135 g\nYes; one 100 g, one 20 g, three 5 g\n5\n80 g\n145 g\nNo\nFrom the table above, the fewest number of blocks that Jasmine could\nhave moved from BoxÂ A to BoxÂ B is 3. In this case, Jasmine moves a total\nmass of\n\\(1(100 \\text{ g})+1(20 \\text{ g})+\n1(5 \\text{ g})=125 \\text{ g}\\)\nfrom BoxÂ A to BoxÂ B and she moves\na total mass of\n\\(1(50 \\text{ g})+ 1(10 \\text{\ng})=60 \\text{ g}\\)\nfrom BoxÂ B to BoxÂ A.\nThis confirms that BoxÂ B contains\n\\(125 \\text{\ng} - 60 \\text{ g}=65 \\text{ g}\\)\nmore than it did originally (and\nhence BoxÂ A contains 65Â g less), as required."
+    },
+    {
+      "number": 19,
+      "question": "In a candy dish, the ratio of red to blue candies is 3 : 5. When 3 blue candies are\nremoved, the ratio of red to blue candies becomes 2 : 3. How many more blue candies\nthan red candies were in the dish before any candies were removed?",
+      "choices": {
+        "A": "10",
+        "B": "12",
+        "C": "6",
+        "D": "8",
+        "E": "14"
+      },
+      "answer": "B",
+      "explanation": "The original ratio of red candies to blue candies is\n\\(3:5\\)\n, and so the number of red candies was\na positive integer multiple of 3, and the number of blue candies was the\nsame positive integer multiple of 5.\nFor example, there could have been\n\\(3\\times1=3\\)\nred candies and\n\\(5\\times1=5\\)\nblue candies, or\n\\(3\\times2=6\\)\nred candies and\n\\(5\\times2=10\\)\nblue candies, or\n\\(3\\times3=9\\)\nred candies and\n\\(5\\times3=15\\)\nblue candies, and so\non.\nWe continue these possibilities in the table below, and consider the\nnumber of red and blue candies and the resulting ratio after three blue\ncandies are removed from the dish.\nPossible numbers of red and blue candies\noriginally\n3 red,\n5 blue\n6 red,\n10 blue\n9 red,\n15 blue\n12 red,\n20 blue\n15 red,\n25 blue\n18 red,\n30 blue\nNumbers of red and blue candies after 3\nblue are removed\n3 red,\n2 blue\n6 red,\n7 blue\n9 red,\n12 blue\n12 red,\n17 blue\n15 red,\n22 blue\n18 red,\n27 blue\nNew ratio of the number of red candies\nto blue\n\\(3:2\\)\n\\(6:7\\)\n\\(9:12 =\n3:4\\)\n\\(12:17\\)\n\\(15:22\\)\n\\(18:27 =\n2:3\\)\nIf the dish originally contained 18 red candies and 30 blue (note\nthat\n\\(18:30=3:5\\)\n), then when three\nblue candies are removed, the ratio of the number of red candies to blue\ncandies becomes\n\\(18:27\\)\nwhich is\nequal to\n\\(2:3\\)\n, as required.\nTherefore, there were\n\\(30-18=12\\)\nmore\nblue candies than red candies in the dish before any candies were\nremoved."
+    },
+    {
+      "number": 20,
+      "question": "Four friends, standing in a row for a picture, are in the following order:\nAnyu Brad Chi Diego\nThe friends then move so that Anyu is not in the 1st position, Brad is not in the\n2nd position, Chi is not in the 3rd position, and Diego is not in the 4th position.\nIn how many ways can the friends do this? That is, in how many ways can they\nrearrange themselves so that each person is not in their original position?",
+      "choices": {
+        "A": "6",
+        "B": "9",
+        "C": "12",
+        "D": "18",
+        "E": "24\nGrade 7\nPart C: Each correct answer is worth 8.\nA B"
+      },
+      "answer": "B",
+      "explanation": "Let Anyu, Brad, Chi, and Diego be represented by\n\\(A\\)\n,\n\\(B\\)\n,\n\\(C\\)\n, and\n\\(D\\)\n, respectively, and so their original\norder is\n\\(ABCD\\)\n.\nWhen rearranged,\n\\(A\\)\nis not in the\n1\n\\(^{\\text{st}}\\)\nposition, and so\nthere are exactly 3 cases to consider:\n\\(A\\)\nis in the 2\n\\(^{\\text{nd}}\\)\nposition, or\n\\(A\\)\nis in the 3\n\\(^{\\text{rd}}\\)\nposition, or\n\\(A\\)\nis in the 4\n\\(^{\\text{th}}\\)\nposition.\nFor each of these 3 cases, we count the number of ways to arrange\n\\(B\\)\n,\n\\(C\\)\n, and\n\\(D\\)\n.\nCase 1\n:\n\\(A\\)\nis in\nthe 2\n\\(^{\\text{nd}}\\)\nposition\nSince\n\\(A\\)\nis in the 2\n\\(^{\\text{nd}}\\)\nposition,\n\\(B\\)\ncan be in any of the other 3 positions\n(\n\\(1^{\\text{st}}, 3^{\\text{rd}} \\text{ or }\n4^{\\text{th}}\\)\n).\nIf\n\\(B\\)\nis in the 1\n\\(^{\\text{st}}\\)\nposition, then there is\nexactly one possible rearrangement:\n\\(BADC\\)\n(since\n\\(C\\)\nand\n\\(D\\)\ncannot be in the 3\n\\(^{\\text{rd}}\\)\nand 4\n\\(^{\\text{th}}\\)\npositions\nrespectively).\nIf\n\\(B\\)\nis in the 3\n\\(^{\\text{rd}}\\)\nposition, then there is\nexactly one possible rearrangement:\n\\(DABC\\)\n(since\n\\(D\\)\ncannot be in the 4\n\\(^{\\text{th}}\\)\nposition).\nIf\n\\(B\\)\nis in the 4\n\\(^{\\text{th}}\\)\nposition, then there is\nexactly one possible rearrangement:\n\\(CADB\\)\n(since\n\\(C\\)\ncannot be in the 3\n\\(^{\\text{rd}}\\)\nposition).\nThus there are exactly 3 possible rearrangements when\n\\(A\\)\nis in the 2\n\\(^{\\text{nd}}\\)\nposition.\nCase 2\n:\n\\(A\\)\nis in\nthe 3\n\\(^{\\text{rd}}\\)\nposition\nSince\n\\(A\\)\nis in the 3\n\\(^{\\text{rd}}\\)\nposition,\n\\(C\\)\ncan be in any of the other 3\npositions.\nIn a manner similar to Case 1, it can be shown that there are 3 possible\nrearrangements in this case:\n\\(CDAB\\)\n,\n\\(DCAB\\)\n, and\n\\(BDAC\\)\n.\nCase 3\n:\n\\(A\\)\nis in\nthe 4\n\\(^{\\text{th}}\\)\nposition\nSince\n\\(A\\)\nis in the 4\n\\(^{\\text{th}}\\)\nposition,\n\\(D\\)\ncan be in any of the other 3\npositions.\nSimilarly, there are 3 possible rearrangements in this case:\n\\(DCBA\\)\n,\n\\(CDBA\\)\n, and\n\\(BCDA\\)\n.\nSo that each person is not in their original position, the four\nfriends can rearrange themselves in\n\\(3+3+3=9\\)\ndifferent ways.\n(Such a rearrangement of a list in which no element appears in its\noriginal position is called a\nderangement\n.)"
+    },
+    {
+      "number": 21,
+      "question": "Square ABCD is divided into four identical smaller\nsquares, which are further divided into triangles, as\nshown. What fraction of ABCD is shaded?",
+      "choices": {
+        "A": "1",
+        "B": "15",
+        "C": "7\n4 32 16",
+        "D": "3",
+        "E": "7\n8 8\nD C"
+      },
+      "answer": "C",
+      "explanation": "We begin by constructing the three diagonals inside the smaller\nsquares that were missing from the diagram given in the question, as\nshown.\nThe two diagonals inside each of these 4 smaller squares divide each\nsmaller square into 4 identical triangles having equal area.\nThus, square\n\\(ABCD\\)\nis divided into\n\\(4\\times4=16\\)\nsuch triangles.\nSince 7 of these triangles are shaded, then the fraction of\n\\(ABCD\\)\nthat is shaded is\n\\(\\frac{7}{16}\\)\n."
+    },
+    {
+      "number": 22,
+      "question": "In the list p,q,r,s,t,u,v,w, each letter represents a positive integer. The sum\nof the values of each group of four consecutive letters in the list is 35.\nIf q+v = 14, the largest possible value of p is",
+      "choices": {
+        "A": "15",
+        "B": "19",
+        "C": "20",
+        "D": "23",
+        "E": "26"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\nSince the sum of\n\\(p,q,r,s\\)\nand the\nsum of\n\\(q,r,s,t\\)\nare both equal to\n35, and\n\\(q,r,s\\)\nare added in each\nsum, then\n\\(p = t\\)\n.\nSimilarly, since the sum of\n\\(q,r,s,t\\)\nand the sum of\n\\(r,s,t,u\\)\nare both\nequal to 35, and\n\\(r,s,t\\)\nare added in\neach sum, then\n\\(q=u\\)\n.\nIt can similarly be shown that\n\\(r=v\\)\nand\n\\(s=w\\)\n.\nUsing the above observations, the sequence\n\\(p,q,r,s,t,u,v,w\\)\ncan be written as\n\\(p,q,r,s,p,q,r,s\\)\n.\nSince the sum of\n\\(q\\)\nand\n\\(v\\)\nis 14 and\n\\(r=v\\)\n, then the sum of\n\\(q\\)\nand\n\\(r\\)\nis 14.\nSince the sum of\n\\(p,q,r,s\\)\nis 35 and\nthe sum of\n\\(q\\)\nand\n\\(r\\)\nis 14, then the sum of\n\\(p\\)\nand\n\\(s\\)\nis\n\\(35-14=21\\)\n.\nThe value of\n\\(p\\)\nis as large as\npossible exactly when the value of\n\\(s\\)\nis as small as possible.\nSince\n\\(s\\)\nis a positive integer, its\nsmallest possible value is 1.\nTherefore, the largest possible value of\n\\(p\\)\nis\n\\(21-1=20\\)\n.\n(We note that\n\\(20,4,10,1,20,4,10,1\\)\nis an example of such a list.)\nSolution 2\nThe sum of the values of each group of four consecutive letters is\n35.\nThus,\n\\(p+q+r+s=35\\)\nand\n\\(t+u+v+w=35\\)\n, and so\n\\((p+q+r+s)+(t+u+v+w)=35+35=70\\)\n.\nRearranging the sum of these eight letters, we get\n\\[p+q+r+s+t+u+v+w=(p+w)+(q+v)+(r+s+t+u)=70\\]\nHowever,\n\\(r+s+t+u=35\\)\n(the sum of the\nvalues of four consecutive letters), and\n\\(q+v=14\\)\n.\nSubstituting, we get\n\\((p+w)+14+35=70\\)\n, and so\n\\(p+w=21\\)\n.\nThe value of\n\\(p\\)\nis as large as\npossible exactly when the value of\n\\(w\\)\nis as small as possible.\nSince\n\\(w\\)\nis a positive integer, its\nsmallest possible value is 1.\nSubstituting, we get\n\\(p+1=21\\)\n, and so\nthe largest possible value of\n\\(p\\)\nis\n20.\n(We note that\n\\(20,12,2,1,20,12,2,1\\)\nis an example of such a list.)"
+    },
+    {
+      "number": 23,
+      "question": "Ishari places the letters A, B, C, D, E, F clockwise around a circle, starting with A\nat the top. Jaxon writes a list beginning with A, and then, moving clockwise around\nthe circle, writes down every third letter that he has not yet written. Doing this,\nJaxon’s list is A, D, B, F, C, E. Katharina mixes up the letters L, M, N, O, P, Q,\nR, S and places them in the mixed-up order around a circle, starting with L at the\ntop. Jaxon writes a list beginning with L and then again moving clockwise around\nthe circle, writes down every third letter that he has not yet written. Jaxon’s list is\nL, M, N, O, P, Q, R, S. Starting with L, what was Katharina’s clockwise order?",
+      "choices": {
+        "A": "L,O,R,N,S,Q,M,P",
+        "B": "L,Q,O,M,S,R,N,P",
+        "C": "L,R,O,M,S,Q,N,P",
+        "D": "L,M,N,O,P,Q,R,S",
+        "E": "L,O,R,M,Q,P,N,S"
+      },
+      "answer": "C",
+      "explanation": "Katharina placed the 8 letters in a mixed-up order around the\ncircle.\nWe number the position of\n\\(L\\)\nat the\ntop the circle as 1, the next number moving clockwise from\n\\(L\\)\nposition 2, and so on through to\nposition 8, as shown.\nJaxon begins at position 1, writes down the letter\n\\(L\\)\n, and moves clockwise writing down every\nthird letter that he has not yet written down.\nThus, the first 3 letters that Jaxon writes down are the letters in\npositions 1, 4 and 7.\nContinuing to move clockwise around the circle, the next three positions\nat which letters have not yet been written down are positions 8, 2 and 3\n(the letter in position 1 was already written down), and so Jaxon writes\ndown the letter in position 3.\nThe next three positions at which letters have not yet been written down\nare 5, 6 and 8 (the letters in positions 4 and 7 were already written\ndown), and so Jaxon writes down the letter in position 8.\nAt this point, Jaxon has written the letters in positions 1, 4, 7, 3,\nand 8.\nThe next three positions at which letters have not yet been written down\nare 2, 5 and 6 (the letters in positions 1, 3 and 4 were already written\ndown), and so Jaxon writes down the letter in position 6.\nAt this point, only the letters in positions 2 and 5 have not been\nwritten.\nSince Jaxon left off at position 6, he skips the letter at position 2,\nskips the letter at positionÂ 5, and then writes down the letter at\nposition 2.\nFinally, Jaxon writes the final letter at position 5.\nThus in order, Jaxon writes the letters in positions 1, 4, 7, 3, 8, 6,\n2, and 5.\nSince Jaxonâs list is\n\\(L, M, N, O, P, Q, R,\nS\\)\n, then\n\\(L\\)\nis the letter in\nposition 1 of Katharinaâs ordering,\n\\(M\\)\nis the letter in position 4,\n\\(N\\)\nis the letter in position 7, and so\non.\nTherefore, Katharinaâs clockwise order is\n\\(L,\nR, O, M, S, Q, N, P\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "A palindrome is a positive integer whose digits are the same when read forwards or\nbackwards. For example, 32523 is a palindrome. How many palindromes greater\nthan 10000 and less than 100000 are multiples of 18?",
+      "choices": {
+        "A": "41",
+        "B": "42",
+        "C": "43",
+        "D": "44",
+        "E": "45"
+      },
+      "answer": "D",
+      "explanation": "A palindrome greater than 10â000 and less than 100â000 is a\n5-digit positive integer of the form\n\\(abcba\\)\n, where\n\\(a, b\\)\nand\n\\(c\\)\nare digits and\n\\(a\\neq0\\)\n.\nA positive integer is a multiple of 18 if it is a multiple of both 2 and\n9 (and a positive integer that is a multiple of both 2 and 9 is a\nmultiple of 18).\nA positive integer is a multiple of 2 if it is even, and thus the digit\n\\(a\\)\nis equal to\n\\(2,4,6\\)\nor 8 (recall\n\\(a\\neq0\\)\n).\nA positive integer is a multiple of 9 exactly when the sum of its digits\nis a multiple of 9, and thus\n\\(a+b+c+b+a\\)\nor\n\\(2a+2b+c\\)\nis a multiple of 9.\nNext we consider four possible cases, one case for each of the possible\nvalues of\n\\(a\\)\n.\nCase 1\n:\n\\(a=2\\)\nWhen\n\\(a=2\\)\n, we require that\n\\(2a+2b+c=4+2b+c\\)\nbe a multiple of 9.\nSince\n\\(4+2b+c\\geq4\\)\n, then the\nsmallest possible multiple of 9 that\n\\(4+2b+c\\)\ncan equal is 9.\nSince\n\\(b\\leq 9\\)\nand\n\\(c\\leq9\\)\n, then\n\\(4+2b+c\\)\nis at most\n\\(4+2(9)+9=31\\)\n.\nThus,\n\\(4+2b+c\\)\ncan equal\n\\(9, 18\\)\nor 27, which gives\n\\(2b+c\\)\nequal to\n\\(5, 14\\)\nor 23 respectively.\nNext, we determine the possible values of\n\\(b\\)\nand\n\\(c\\)\nso that\n\\(2b+c\\)\nis equal to\n\\(5, 14\\)\nor 23.\n\\(2b+c=5\\)\n\\(2b+c=14\\)\n\\(2b+c=23\\)\n\\(b=2,\nc=1\\)\n\\(b=7,\nc=0\\)\n\\(b=9,\nc=5\\)\n\\(b=1,\nc=3\\)\n\\(b=6,\nc=2\\)\n\\(b=8,\nc=7\\)\n\\(b=0,\nc=5\\)\n\\(b=5,\nc=4\\)\n\\(b=7,\nc=9\\)\n\\(b=4,\nc=6\\)\n\\(b=3,\nc=8\\)\nThus when\n\\(a=2\\)\n, there are\n\\(3+5+3=11\\)\nsuch palindromes.\nCase 2\n:\n\\(a=4\\)\nWhen\n\\(a=4\\)\n, we require that\n\\(2a+2b+c=8+2b+c\\)\nbe a multiple of 9.\nSince\n\\(8+2b+c\\geq8\\)\n, then the\nsmallest possible multiple of 9 that\n\\(8+2b+c\\)\ncan equal is 9.\nSince\n\\(b\\leq 9\\)\nand\n\\(c\\leq9\\)\n, then\n\\(8+2b+c\\)\nis at most\n\\(8+2(9)+9=35\\)\n.\nThus,\n\\(8+2b+c\\)\ncan equal\n\\(9, 18\\)\nor 27, which gives\n\\(2b+c\\)\nequal to\n\\(1, 10\\)\nor 19 respectively.\nNext, we determine the possible values of\n\\(b\\)\nand\n\\(c\\)\nso that\n\\(2b+c\\)\nis equal to\n\\(1, 10\\)\nor 19.\n\\(2b+c=1\\)\n\\(2b+c=10\\)\n\\(2b+c=19\\)\n\\(b=0,\nc=1\\)\n\\(b=5,\nc=0\\)\n\\(b=9,\nc=1\\)\n\\(b=4,\nc=2\\)\n\\(b=8,\nc=3\\)\n\\(b=3,\nc=4\\)\n\\(b=7,\nc=5\\)\n\\(b=2,\nc=6\\)\n\\(b=6,\nc=7\\)\n\\(b=1,\nc=8\\)\n\\(b=5,\nc=9\\)\nThus when\n\\(a=4\\)\n, there are\n\\(1+5+5=11\\)\nsuch palindromes.\nCase 3\n:\n\\(a=6\\)\nWhen\n\\(a=6\\)\n, we require that\n\\(2a+2b+c=12+2b+c\\)\nbe a multiple of 9.\nSince\n\\(12+2b+c\\geq12\\)\nand\n\\(12+2b+c\\leq12+2(9)+9=39\\)\n, then\n\\(12+2b+c\\)\ncan equal 18, 27 or 36, which\ngives\n\\(2b+c\\)\nequal to 6, 15 or 24,\nrespectively.\n\\(2b+c=6\\)\n\\(2b+c=15\\)\n\\(2b+c=24\\)\n\\(b=3,\nc=0\\)\n\\(b=7,\nc=1\\)\n\\(b=9,\nc=6\\)\n\\(b=2,\nc=2\\)\n\\(b=6,\nc=3\\)\n\\(b=8,\nc=8\\)\n\\(b=1,\nc=4\\)\n\\(b=5,\nc=5\\)\n\\(b=0,\nc=6\\)\n\\(b=4,\nc=7\\)\n\\(b=3,\nc=9\\)\nThus when\n\\(a=6\\)\n, there are\n\\(4+5+2=11\\)\nsuch palindromes.\nCase 4\n:\n\\(a=8\\)\nWhen\n\\(a=8\\)\n, we require that\n\\(2a+2b+c=16+2b+c\\)\nbe a multiple of 9.\nSince\n\\(16+2b+c\\geq16\\)\nand\n\\(16+2b+c\\leq16+2(9)+9=43\\)\n, then\n\\(16+2b+c\\)\ncan equal 18, 27 or 36, which\ngives\n\\(2b+c\\)\nequal to 2, 11 or 20,\nrespectively.\n\\(2b+c=2\\)\n\\(2b+c=11\\)\n\\(2b+c=20\\)\n\\(b=1,\nc=0\\)\n\\(b=5,\nc=1\\)\n\\(b=9,\nc=2\\)\n\\(b=0,\nc=2\\)\n\\(b=4,\nc=3\\)\n\\(b=8,\nc=4\\)\n\\(b=3,\nc=5\\)\n\\(b=7,\nc=6\\)\n\\(b=2,\nc=7\\)\n\\(b=6,\nc=8\\)\n\\(b=1,\nc=9\\)\nThus when\n\\(a=8\\)\n, there are\n\\(2+5+4=11\\)\nsuch palindromes.\nTherefore, the number of palindromes that are greater than 10â000 and\nless than 100â000 and that are multiples of 18 is\n\\(11+11+11+11=44\\)\n."
+    },
+    {
+      "number": 25,
+      "question": "Arjun has a bag that contains 5 balls and Becca has a bag that contains 3 balls.\nArjun’s bag contains 2 red balls, 1 green, 1 yellow, and 1 violet ball. Becca’s bag\ncontains 2 black balls and 1 orange ball. Arjun randomly chooses 1 ball from his bag\nand puts it into Becca’s bag. Becca then randomly chooses 1 ball from her bag and\nputs it into Arjun’s bag. Again, Arjun randomly chooses 1 ball from his bag and puts\nit into Becca’s bag. After these exchanges, there are 4 balls in each bag. What is the\nprobability that each bag contains exactly 3 different colours of balls?",
+      "choices": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "3",
+        "E": "9\n10 25 50 25 25"
+      },
+      "answer": "A",
+      "explanation": "After all exchanges there are 4 balls in each bag,\nand so if a bag contains exactly 3 different colours of balls, then it\nmust contain exactly 2 balls of the same colour and 2 balls each having\na colour that is different than all other balls in the bag.\nAmong the 8 balls in the two bags, there are 2 red balls and 2 black\nballs and each of the remaining balls has a colour that is different\nthan all the other balls.\nThus after all exchanges, one bag must contain the 2 red balls and the\nother bag must contain the 2 black balls.\nSince Beccaâs bag initially contains both black balls, and Becca moves\nonly 1 ball from her bag to Arjunâs bag, it is not possible for Arjunâs\nbag to contain the 2 black balls after all exchanges.\nThis tells us that if each bag contains exactly 3 different colours of\nballs after all exchanges, then Arjunâs bag contains the 2 red balls and\nBeccaâs bag contains the 2 black balls.\nWe let the first letter of each colour represent a ball of that\ncolour.\nThen initially, Arjunâs bag contains\n\\(RRGYV\\)\nand Beccaâs bag contains\n\\(BBO\\)\n.\nFor the first ball chosen to be moved, there are exactly two cases to\nconsider:\nCase 1: The first ball moved from Arjunâs bag to Beccaâs bag is\n\\(R\\)\n, or\nCase 2: The first ball moved from Arjunâs bag to Beccaâs bag is not\n\\(R\\)\n(thus it is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n).\nWe begin with Case 1 and determine the probability that after all\nexchanges, each bag contains exactly 3 different colours of balls.\nCase 1\n: The first ball moved from Arjunâs bag to\nBeccaâs bag is\n\\(R\\)\nSince Arjunâs bag initially contains 5 balls, 2 of which are\n\\(R\\)\n, the probability that\n\\(R\\)\nis chosen as the first ball to move is\n\\(\\frac25\\)\n.\nAfter\n\\(R\\)\nis moved from Arjunâs bag\nto Beccaâs, Arjunâs bag contains\n\\(RGYV\\)\nand Beccaâs bag contains\n\\(BBOR\\)\n.\nSince Arjunâs bag must contain both\n\\(R\\)\nâs after all exchanges, and Becca moves\nonly 1 ball from her bag to Arjunâs, then the next ball chosen to move\nmust be\n\\(R\\)\n.\nBeccaâs bag contains 4 balls, 1 of which is\n\\(R\\)\n, and so in this case the probability\nthat\n\\(R\\)\nis chosen as the second ball\nto move is\n\\(\\frac14\\)\n.\nAfter the first two balls are moved, Arjunâs bag contains\n\\(RRGYV\\)\nand Beccaâs bag contains\n\\(BBO\\)\n.\nFinally, a ball is chosen from Arjunâs bag and moved to Beccaâs.\nSince Arjunâs bag must contain both\n\\(R\\)\nâs after all exchanges, then the ball\nthat is chosen must be\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\nwhich occurs with probability\n\\(\\frac35\\)\n.\nIf the first ball moved from Arjunâs bag to Beccaâs bag is\n\\(R\\)\n, then the probability that each bag\ncontains exactly 3 different colours of balls after all exchanges is\ngiven by the product of the individual probabilities of choosing each of\nthe 3 balls or\n\\(\\frac25\\times\\frac14\\times\\frac35=\\frac{6}{100}=\\frac{3}{50}\\)\n.\nCase 2\n: The first ball moved from Arjunâs bag to\nBeccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\nSince Arjunâs bag initially contains 5 balls, the probability that\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\nis chosen as the first ball to move is\n\\(\\frac35\\)\n.\nAfter one of\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\nis moved from Arjunâs bag to Beccaâs,\nArjunâs bag contains\n\\(RR\\)\nand two of\n\\(G\\)\n,\n\\(Y\\)\nand\n\\(V\\)\n, and Beccaâs bag contains\n\\(BBO\\)\nand one of\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n.\nFor the second ball chosen to be moved, there are exactly two cases to\nconsider and so we split Case 2 into these two separate cases.\nCase 2a: The first ball moved from Arjunâs bag to Beccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n, and the ball moved from\nBeccaâs bag to Arjunâs bag is\n\\(B\\)\n,\nor\nCase 2b: The first ball moved from Arjunâs bag to Beccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n, and the ball moved from\nBeccaâs bag to Arjunâs bag is not\n\\(B\\)\n(that is, it is\n\\(O\\)\nor the first ball\nmoved).\nWe begin with Case 2a and determine the probability that after all\nexchanges, each bag contains exactly 3 different colours of balls.\nCase 2a\n: The first ball moved from Arjunâs bag to\nBeccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n, and the ball moved from Beccaâs bag to\nArjunâs bag is\n\\(B\\)\nWe previously determined that the probability that\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\nis chosen as the first ball to\nmove is\n\\(\\frac35\\)\n.\nAt this point, Beccaâs bag contains 4 balls, 2 of which are\n\\(B\\)\nâs, and so the probability that\n\\(B\\)\nis chosen is\n\\(\\frac24=\\frac12\\)\n.\nAfter\n\\(B\\)\nis moved from Beccaâs bag\nto Arjunâs, Arjunâs bag contains\n\\(RRB\\)\nand two of\n\\(G\\)\n,\n\\(Y\\)\nand\n\\(V\\)\nand Beccaâs bag contains\n\\(BO\\)\nand one of\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n.\nSince Beccaâs bag must contain both\n\\(B\\)\nâs after all exchanges, then the final\nball chosen to move must be\n\\(B\\)\n.\nArjunâs bag contains 5 balls, 1 of which is\n\\(B\\)\n, and so in this case the probability\nthat\n\\(B\\)\nis chosen as the final ball\nto move is\n\\(\\frac15\\)\n.\nIf the first ball moved from Arjunâs bag to Beccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n, and the ball moved from\nBeccaâs bag to Arjunâs bag is\n\\(B\\)\n,\nthen the probability that each bag contains exactly 3 different colours\nof balls after all exchanges is given by the product of the individual\nprobabilities of choosing each of the 3 balls or\n\\(\\frac35\\times\\frac12\\times\\frac15=\\frac{3}{50}\\)\n.\nCase 2b\n: The first ball moved from Arjunâs bag to\nBeccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n, and the ball moved from Beccaâs bag to\nArjunâs bag is\n\\(O\\)\nor the first ball\nmoved (\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n)\nThe probability that\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\nis chosen as the first ball to move is\n\\(\\frac35\\)\n.\nAt this point, Beccaâs bag contains 4 balls, 2 of which are\n\\(B\\)\n, and so the probability that\n\\(B\\)\nis not chosen is\n\\(\\frac24=\\frac12\\)\n.\nAfter this ball (\n\\(O\\)\n,\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n) is moved from Beccaâs bag to\nArjunâs, Arjunâs bag contains\n\\(RR\\)\nand three of\n\\(O\\)\n,\n\\(G\\)\n,\n\\(Y\\)\nand\n\\(V\\)\nand Beccaâs bag contains two\n\\(B\\)\nâs and one of\n\\(O\\)\n,\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n.\nSince Arjunâs bag must contain both\n\\(R\\)\nâs after all exchanges, then the final\nball chosen to move must be one of the 3 balls in Arjunâs bag that is\nnot\n\\(R\\)\n.\nArjunâs bag contains 5 balls, 2 of which are\n\\(R\\)\n, and so in this case the probability\nthat\n\\(R\\)\nis not chosen as the final\nball to move is\n\\(\\frac35\\)\n.\nIf the first ball moved from Arjunâs bag to Beccaâs bag is\n\\(G\\)\n,\n\\(Y\\)\nor\n\\(V\\)\n, and the ball moved from\nBeccaâs bag to Arjunâs bag is not\n\\(B\\)\n, then the probability that each bag\ncontains exactly 3 different colours of balls after all exchanges is\ngiven by the product of the individual probabilities\nof choosing each of the 3 balls or\n\\(\\frac35\\times\\frac12\\times\\frac35=\\frac{9}{50}\\)\n.\nFinally, the probability that each bag contains exactly 3 different\ncolours of balls after all exchanges is\n\\(\\frac{3}{50}+\\frac{3}{50}+\\frac{9}{50}=\\frac{15}{50}=\\frac{3}{10}\\)\n."
+    }
+  ]
+}

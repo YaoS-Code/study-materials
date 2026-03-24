@@ -1,0 +1,331 @@
+{
+  "year": 2025,
+  "grade": 7,
+  "problems": [
+    {
+      "number": 1,
+      "question": "In a group of 12 friends, each friend gives $5 to a charity. How much money does the\ngroup give in total?",
+      "choices": {
+        "A": "$50",
+        "B": "$55",
+        "C": "$60",
+        "D": "$65",
+        "E": "$70"
+      },
+      "answer": "C",
+      "explanation": "If each of\n\\(12\\)\nfriends gives\n\\(\\$5\\)\n, in total they give\n\\(12\\times \\$5=\\$60\\)\nto the charity."
+    },
+    {
+      "number": 2,
+      "question": "In the diagram, what fraction of the area of the regular\nhexagon is shaded?",
+      "choices": {
+        "A": "1",
+        "B": "1",
+        "C": "1\n3 4 7",
+        "D": "1",
+        "E": "1\n2 6"
+      },
+      "answer": "E",
+      "explanation": "The regular hexagon is divided into\n\\(6\\)\ntriangles having equal area. Since\n\\(1\\)\nof these\n\\(6\\)\ntriangles is shaded, then\n\\(\\frac16\\)\nof the area of the hexagon is\nshaded."
+    },
+    {
+      "number": 3,
+      "question": "The graph shows the number of apples that each of\nfive students ate during a week. Which student ate the\ngreatest number of apples?",
+      "choices": {
+        "A": "Dae",
+        "B": "Joe",
+        "C": "Etta",
+        "D": "Susie",
+        "E": "Vinh\nselppA\nfo\nrebmuN\n4\n3\n2\n1\n0\neaD eoJ attE eisuS hniV\nApples Eaten\n6\n5\nStudent"
+      },
+      "answer": "A",
+      "explanation": "Reading from the graph, Dae ate\n\\(6\\)\napples, Joe ate\n\\(3\\)\n, Etta ate\n\\(5\\)\n, Susie ate\n\\(4\\)\n, and Vinh ate\n\\(1\\)\n. Thus, Dae ate the greatest number of\napples.\n(We may have simply noted that the person who ate the greatest number of\napples is the person with the âhighest barâ.)"
+    },
+    {
+      "number": 4,
+      "question": "The equal-arm scale shown is balanced.\nOne has the same mass as",
+      "choices": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": ""
+      },
+      "answer": "B",
+      "explanation": "The equal-arm scale shows that\n\\(2\\)\nsquares have the same mass as\n\\(4\\)\ncircles.\nIf we split the\n\\(2\\)\nsquares and the\n\\(4\\)\ncircles each into two equal\ngroups, then\n\\(1\\)\nsquare has the same\nmass as\n\\(2\\)\ncircles."
+    },
+    {
+      "number": 5,
+      "question": "Which of the following is equal to the area of a square with side length 8?",
+      "choices": {
+        "A": "8×2",
+        "B": "2×(8+8)",
+        "C": "8×8",
+        "D": "4×8",
+        "E": "8×8×8×8"
+      },
+      "answer": "C",
+      "explanation": "A square with side length 8 has area\n\\(8\\times8=64\\)\n. Since\n\\(8\\times2=16\\)\n,\n\\(2\\times(8+8)=2\\times16=32\\)\n,\n\\(4\\times8=32\\)\n, and\n\\(8\\times8\\times8\\times8=4096\\)\n, then\n\\(8\\times8\\)\nis the only expression given\nthat is equal to the area of the square."
+    },
+    {
+      "number": 6,
+      "question": "In the diagram, ∠PQR is a straight angle.\nThe value of x is",
+      "choices": {
+        "A": "60",
+        "B": "40",
+        "C": "50 130° x°\nP Q R",
+        "D": "70",
+        "E": "65"
+      },
+      "answer": "C",
+      "explanation": "Since\n\\(\\angle PQR\\)\nis a\nstraight angle, its measure is\n\\(180\\degree\\)\n. Thus, the angles with\nmeasures\n\\(130\\degree\\)\nand\n\\(x\\degree\\)\nadd to\n\\(180\\degree\\)\n, or\n\\(130+x=180\\)\nand so\n\\(x=180-130=50\\)\n."
+    },
+    {
+      "number": 7,
+      "question": "The list of seven numbers 3, 15, 8, 8, 9, 9, n has exactly one mode, which is 8. What\nis the value of n?",
+      "choices": {
+        "A": "15",
+        "B": "9",
+        "C": "3",
+        "D": "8",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": "In a list of numbers having exactly one mode, the mode is the\nnumber that appears in the list the greatest number of times. Since the\nmode of the given list is\n\\(8\\)\n, and\nthe list has exactly one mode, then\n\\(8\\)\nmust appear more times than each of the\nother numbers in the list.\nIf\n\\(n=8\\)\n, then\n\\(8\\)\nappears in the list three times, which\nis more than any other number in the list, and so the list has exactly\none mode, which is\n\\(8\\)\n, as\nrequired.\nIf the value of\n\\(n\\)\nis\n\\(15\\)\nor\n\\(3\\)\n, then the list has three numbers that\neach appear twice, and thus the list does not have exactly one\nmode.\nIf\n\\(n=9\\)\n, then\n\\(9\\)\nappears more times than any other\nnumber and so the mode is\n\\(9\\)\n.\nIf\n\\(n=10\\)\n, then both\n\\(8\\)\nand\n\\(9\\)\neach appear twice (which is more than\nany other number in the list), and thus the list does not have exactly\none mode."
+    },
+    {
+      "number": 8,
+      "question": "Sam has only one measuring container. The volume of this container is 1 cup.\n2\nA recipe needs 21 cups of flour. How many times does Sam fill his 1 cup container\n2 2\nto accurately measure the flour for this recipe?",
+      "choices": {
+        "A": "3",
+        "B": "21",
+        "C": "10",
+        "D": "41",
+        "E": "5\n2 2\nGrade 7"
+      },
+      "answer": "E",
+      "explanation": "Solution 1\n:\nTo measure\n\\(1\\)\ncup of flour, Sam\nfills his\n\\(\\frac12\\)\ncup container\n\\(2\\)\ntimes (since\n\\(\\frac12\\times2=1\\)\n).\nTo measure\n\\(2\\)\ncups of flour, Sam\nfills his\n\\(\\frac12\\)\ncup container\n\\(2\\times2=4\\)\ntimes.\nTo measure\n\\(2\\frac12\\)\ncups of flour,\nSam fills his\n\\(\\frac12\\)\ncup container\n\\(4+1=5\\)\ntimes.\nSolution 2\n:\nSince\n\\(2\\frac12\\)\ncups is equal to\n\\(\\frac52\\)\ncups, and\n\\(5\\times\\frac12=\\frac52\\)\n, then Sam fills\nhis\n\\(\\frac12\\)\ncup container 5\ntimes."
+    },
+    {
+      "number": 9,
+      "question": "The month of June has 30 days. If in a certain year June 1 is on a Tuesday, on which\nday of the week is June 30?",
+      "choices": {
+        "A": "Monday",
+        "B": "Tuesday",
+        "C": "Wednesday",
+        "D": "Thursday",
+        "E": "Friday"
+      },
+      "answer": "C",
+      "explanation": "There are\n\\(7\\)\ndays in a week.\nIf June\n\\(1\\)\nis a Tuesday, then by\nmoving successively\n\\(7\\)\ndays later in\nthe month, we get June\n\\(8\\)\n,\n\\(15\\)\n,\n\\(22\\)\n, and\n\\(29\\)\nare also Tuesdays. Thus, June\n\\(30\\)\nis a Wednesday."
+    },
+    {
+      "number": 10,
+      "question": "The words “PUG FOR SALE” are written on a store window. How many of these\nten letters look the same when viewed from both sides of the window?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7\nPart B: Each correct answer is worth 6.\ny"
+      },
+      "answer": "A",
+      "explanation": "When viewed from the opposite side of the window, text appears\nreflected horizontally.\nThat is,\nPâUâG âFâOâR âSâAâLâE\nappears\nas . The letters that look the same when viewed from both sides of the\nwindow are\nA, O\nand\nU\nand so there are\n\\(3\\)\nsuch letters."
+    },
+    {
+      "number": 11,
+      "question": "The coordinates of R are (2,6), as shown. After which of\nthese translations will R move to the point (7,0)?\nR (2, 6)",
+      "choices": {
+        "A": "right 9, down 6",
+        "B": "left 5, up 6",
+        "C": "right 6, down 5",
+        "D": "left 6, down 5",
+        "E": "right 5, down 6 x"
+      },
+      "answer": "E",
+      "explanation": "The\n\\(x\\)\n-coordinate of\n\\((2,6)\\)\nis\n\\(5\\)\nless than the\n\\(x\\)\n-coordinate of\n\\((7,0)\\)\n, and so\n\\(R\\)\nmust be translated right\n\\(5\\)\n.\nThe\n\\(y\\)\n-coordinate of\n\\((2,6)\\)\nis\n\\(6\\)\nmore than the\n\\(y\\)\n-coordinate of\n\\((7,0)\\)\n, and so\n\\(R\\)\nmust be translated down\n\\(6\\)\n.\nThus, the translation right\n\\(5\\)\n, down\n\\(6\\)\nwill move\n\\(R(2,6)\\)\nto\n\\((7,0)\\)\n."
+    },
+    {
+      "number": 12,
+      "question": "A train stops at Waterloo Station every 3 minutes. A bus stops at Waterloo Station\nevery 5 minutes. A train and a bus both stop at Waterloo Station at 6:25 a.m. The\nnext time that a train and a bus both stop at Waterloo Station at the same time is",
+      "choices": {
+        "A": "6:28 a.m.",
+        "B": "6:30 a.m.",
+        "C": "6:33 a.m.",
+        "D": "6:40 a.m.",
+        "E": "6:55 a.m."
+      },
+      "answer": "D",
+      "explanation": "A train stops at Waterloo Station at 6:25 a.m. and every\n\\(3\\)\nminutes thereafter, and so a train\nstops only at times which differ from 6:25 a.m. by a multiple of\n\\(3\\)\n. Of the given answers, a train stops at\nthe station at 6:28 a.m. (difference is\n\\(3\\)\nminutes), at 6:40 a.m. (difference is\n\\(15\\)\nminutes), and at 6:55\na.m.Â (difference is\n\\(30\\)\nminutes).\nA bus stops at Waterloo Station at 6:25 a.m. and every\n\\(5\\)\nminutes thereafter, and so a bus stops\nonly at times which differ from 6:25 a.m. by a multiple of\n\\(5\\)\n. Of the given answers, a bus stops at\nthe station at 6:30 a.m. (difference is\n\\(5\\)\nminutes), at 6:40 a.m. (difference is\n\\(15\\)\nminutes), and at 6:55 a.m.\n(difference is\n\\(30\\)\nminutes).\nThus, the next time that both a train and a bus stop at Waterloo Station\nat the same time is 6:40 a.m.\nNote: The lowest common multiple of both\n\\(3\\)\nand\n\\(5\\)\nis\n\\(15\\)\n. This tells us that a train and a bus\nwill stop at the station every\n\\(15\\)\nminutes after 6:25 a.m. This confirms that 6:40 a.m. is the next time\nthat both a train and a bus will stop at the station at the same\ntime."
+    },
+    {
+      "number": 13,
+      "question": "The numbers 2, 0, 2, 5 are repeated to form the pattern 2, 0, 2, 5, 2, 0, 2, 5, ...\nIf a total of 50 numbers are written, how many times will the number 5 appear?",
+      "choices": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13",
+        "E": "25\n28 1"
+      },
+      "answer": "C",
+      "explanation": "The pattern repeats in blocks of the\n\\(4\\)\nnumbers\n\\(2\\)\n,\n\\(0\\)\n,\n\\(2\\)\n,\n\\(5\\)\n. Since\n\\(50=12\\times4+2\\)\n, then the\n\\(50\\)\nnumbers in the pattern contain\n\\(12\\)\ncomplete blocks of\n\\(2\\)\n,\n\\(0\\)\n,\n\\(2\\)\n,\n\\(5\\)\nfollowed by the first\n\\(2\\)\nnumbers in\nthe block,\n\\(2\\)\n,\n\\(0\\)\n.\nThe number\n\\(5\\)\nappears once in each\nof the\n\\(12\\)\nblocks and does not\nappear as the 49th or 50th number. Thus, the number\n\\(5\\)\nappears\n\\(12\\)\ntimes."
+    },
+    {
+      "number": 14,
+      "question": "What number goes in the box so that + = 1?\n32 (cid:3)",
+      "choices": {
+        "A": "24",
+        "B": "−3",
+        "C": "7",
+        "D": "16",
+        "E": "8"
+      },
+      "answer": "E",
+      "explanation": "Since\n\\(\\dfrac{28}{32}+\\dfrac{1}{\\Box}=1\\)\nand\n\\(\\dfrac{28}{32}+\\dfrac{4}{32}=\\dfrac{32}{32}=1\\)\n,\nthen\n\\(\\dfrac{1}{\\square}=\\dfrac{4}{32}\\)\n.\nReducing\n\\(\\dfrac{4}{32}\\)\nto lowest\nterms, we get\n\\(\\dfrac{4}{32}=\\dfrac{1}{8}\\)\n, and so the\nnumber that goes in the box is\n\\(8\\)\n."
+    },
+    {
+      "number": 15,
+      "question": "Twostandardsix-sideddicearerolled. Ifthetwonumbersonthetopfacesareadded,\nwhich of the following sums is least likely?",
+      "choices": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "11"
+      },
+      "answer": "E",
+      "explanation": "In the grid shown, the first column and first row show the\npossible numbers that may appear on the top faces of the two dice. The\ninside of the grid shows the sum of those corresponding two numbers.\n\\(+\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(7\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(7\\)\n\\(8\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(7\\)\n\\(8\\)\n\\(9\\)\n\\(4\\)\n\\(5\\)\n\\(6\\)\n\\(7\\)\n\\(8\\)\n\\(9\\)\n\\(10\\)\n\\(5\\)\n\\(6\\)\n\\(7\\)\n\\(8\\)\n\\(9\\)\n\\(10\\)\n\\(11\\)\n\\(6\\)\n\\(7\\)\n\\(8\\)\n\\(9\\)\n\\(10\\)\n\\(11\\)\n\\(12\\)\nOf the\n\\(36\\)\npossible combinations\nof rolls, a sum of\n\\(7\\)\ncan happen\n\\(6\\)\ndifferent ways, a sum of\n\\(8\\)\ncan happen\n\\(5\\)\ndifferent ways, a sum of\n\\(9\\)\ncan happen\n\\(4\\)\ndifferent ways, a sum of\n\\(10\\)\ncan happen\n\\(3\\)\ndifferent ways, and a sum of\n\\(11\\)\ncan happen\n\\(2\\)\ndifferent ways. Thus, of the given\nsums,\n\\(11\\)\nis the least likely to\noccur."
+    },
+    {
+      "number": 16,
+      "question": "Each of the digits 7, 1, 3, 6, 8, and 2 is placed into one of the squares below to make\nan expression containing three 2-digit numbers.\n+\nWhenthefirsttwo2-digitnumbersareaddedandthethirdissubtracted,thegreatest\npossible result is",
+      "choices": {
+        "A": "139",
+        "B": "145",
+        "C": "147",
+        "D": "149",
+        "E": "138"
+      },
+      "answer": "C",
+      "explanation": "For the greatest possible result, we want the sum of the first\ntwo 2-digit numbers to be as large as possible, and the third 2-digit\nnumber to be as small as possible.\nSince the tens digit contributes more to the value of a number than the\nones digit, we choose the two largest digits,\n\\(7\\)\nand\n\\(8\\)\n, as the tens digits of the first two\n2-digit numbers, and the smallest of the given digits,\n\\(1\\)\n, as the tens digit of the third 2-digit\nnumber.\nOf the remaining digits,\n\\(3\\)\n,\n\\(6\\)\n, and\n\\(2\\)\n, we choose the two largest digits,\n\\(3\\)\nand\n\\(6\\)\n, as the ones digits of the first two\n2-digit numbers, and\n\\(2\\)\nas the ones\ndigit of the third 2-digit number, which becomes\n\\(12\\)\n.\nSince\n\\(73+86=76+83\\)\n, it does not\nmatter how we pair the tens digits with the ones digits for the first\ntwo 2-digit numbers.\nThus, the greatest possible result is\n\\(73+86-12=147\\)\n."
+    },
+    {
+      "number": 17,
+      "question": "Savanah tossed a fair coin some number of times and 50% of those tosses resulted in\ntails. She then tossed the coin one final time and the result was tails. If 60% of all\ntosses resulted in tails, how many tosses did she make in total?",
+      "choices": {
+        "A": "3",
+        "B": "9",
+        "C": "8",
+        "D": "5",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": "Solution 1\n:\nWe begin by recognizing that written as a fraction in lowest terms,\n\\(60\\%\\)\nis equal to\n\\(\\dfrac35\\)\n.\nThus, if Savanah tossed\n\\(3\\)\ntails out\nof\n\\(5\\)\ntosses, then\n\\(60\\%\\)\nof the tosses that she made were\ntails.\nSince the result of her last toss was tails, then following Savanahâs\nsecond last toss she had tossed\n\\(2\\)\ntails out of\n\\(4\\)\ntosses, meaning that\n\\(50\\%\\)\nof the tosses that she made to\nthat point were tails, as required.\nTherefore, Savanah made\n\\(5\\)\ntosses in\ntotal.\nSolution 2\n:\nWe proceed to work backward from the answers given.\nIf Savanah made\n\\(3\\)\ntosses, and 60%\nof those tosses were tails, then she tossed\n\\(3\\times\\dfrac{60}{100}=\\dfrac{180}{100}=1.8\\)\ntails. She must toss a whole number of tails, and so this is not\npossible.\nIf Savanah made\n\\(9\\)\ntosses, then she\ntossed\n\\(9\\times\\dfrac{60}{100}=\\dfrac{540}{100}=5.4\\)\ntails. Again, this is not possible.\nIf Savanah made\n\\(8\\)\ntosses, then her\nsecond last toss was her 7th toss. However, it is not possible for\nSavanah to toss\n\\(50\\%\\)\ntails in\n\\(7\\)\ntosses (since one half of\n\\(7\\)\nis not a whole number). (We could have\ninstead shown that\n\\(60\\%\\)\nof\n\\(8\\)\nis also not an integer as we did in the\nfirst two cases.)\nSimilarly, Savanah could not have made\n\\(10\\)\ntosses since one half of\n\\(9\\)\ntosses is not an integer.\nBy process of elimination, the answer must be\n\\(5\\)\ntosses. We can confirm that if she\ntosses\n\\(2\\)\ntails in her first\n\\(4\\)\ntosses, then\n\\(50\\%\\)\nof her tosses are tails, and if her\nfinal toss is a tail, then she has tossed\n\\(3\\)\ntails out of\n\\(5\\)\ntosses, which is\n\\(60\\%\\)\ntails, as required."
+    },
+    {
+      "number": 18,
+      "question": "Fouroftheanglemeasurements62◦,85◦,99◦,108◦,114◦ arethemeasuresoftheangles\nin the same quadrilateral. Which angle measure is not?",
+      "choices": {
+        "A": "62◦",
+        "B": "85◦",
+        "C": "99◦",
+        "D": "108◦",
+        "E": "114◦\nGrade 7"
+      },
+      "answer": "D",
+      "explanation": "The sum of the four angle measurements in a quadrilateral is\n\\(360\\degree\\)\n.\nThe sum of the five angle measurements given is\n\\(62\\degree+85\\degree+99\\degree+108\\degree+114\\degree=468\\degree\\)\n.\nThe difference,\n\\(468\\degree-360\\degree=108\\degree\\)\n, is the\nmeasure of the angle that is not in the quadrilateral.\n(We may confirm that\n\\(62\\degree+85\\degree+99\\degree+114\\degree=360\\degree\\)\n.)"
+    },
+    {
+      "number": 19,
+      "question": "Ten students each receive a card numbered with a (cid:3) Odd Number\ndifferent integer from 10 to 19. The students are each (cid:3) Even Number\ngiven the checklist shown and they check off each box\n(cid:3) Prime Number\nthat describes their number. How many students check\n(cid:3) Composite Number\noff exactly two boxes?\n(cid:3) Perfect Square",
+      "choices": {
+        "A": "10",
+        "B": "9",
+        "C": "8",
+        "D": "7",
+        "E": "6"
+      },
+      "answer": "B",
+      "explanation": "Each integer is either an odd number or it is an even\nnumber.\nThus, each of the\n\\(10\\)\nstudents will\ncheck off exactly one box from the first pair of boxes.\nSimilarly, every integer greater than\n\\(1\\)\nis either a prime number or it is a\ncomposite number, and so each of the\n\\(10\\)\nstudents will check off exactly one\nbox from the second pair of boxes.\nThus, every student checks off exactly\n\\(2\\)\nof the first\n\\(4\\)\nboxes.\nThis means that every student checks off exactly\n\\(2\\)\nof the\n\\(5\\)\nboxes if their card\nis not\nnumbered with a perfect square, and they check off exactly\n\\(3\\)\nof the\n\\(5\\)\nboxes if their card\nis\nnumbered with a perfect square.\nThe card numbered\n\\(16\\)\nis the only\ncard numbered with a perfect square, and so each of the remaining\n\\(10-1=9\\)\nstudents have a card that is not\nnumbered with a perfect square.\nThus, there are\n\\(9\\)\nstudents that\ncheck off exactly two boxes."
+    },
+    {
+      "number": 20,
+      "question": "In the diagram, ∠PQR = ∠QRS = ∠TPQ = 60◦.\nAlso, PT is parallel to SR and TS is parallel to QR. P\nIf PQ = 10 cm and TS = 6 cm, the perimeter of figure\n60˚\nPQRST is 10 cm\nT 6 cm S",
+      "choices": {
+        "A": "42 cm",
+        "B": "36 cm",
+        "C": "40 cm",
+        "D": "38 cm",
+        "E": "44 cm 60˚ 60˚\nQ R\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "A",
+      "explanation": "We begin by extending\n\\(PT\\)\nto\npoint\n\\(U\\)\non\n\\(QR\\)\n, as shown.\nSince\n\\(PT\\)\nis parallel to\n\\(SR\\)\n, then\n\\(TU\\)\nis parallel to\n\\(SR\\)\n.\nSimilarly, since\n\\(TS\\)\nis parallel to\n\\(QR\\)\n, then\n\\(TS\\)\nis parallel to\n\\(UR\\)\n.\nSince\n\\(TU\\)\nis parallel to\n\\(SR\\)\nand\n\\(TS\\)\nis parallel to\n\\(UR\\)\n, then\n\\(TURS\\)\nis a parallelogram, and so\n\\(TU=SR\\)\nand\n\\(UR=TS=6\\)\ncm.\nIn\n\\(\\triangle PQU\\)\n, the sum of the\nmeasures of the three angles is\n\\(180\\degree\\)\n, and so\n\\(\\angle\nPUQ=180\\degree-60\\degree-60\\degree=60\\degree\\)\n.\nThus,\n\\(\\triangle PQU\\)\nis an\nequilateral triangle, and so\n\\(QU=PU=PQ=10\\)\ncm.\nThe perimeter of\n\\(PQRST\\)\nis\n\\[\\begin{align*}\nPQ+QR+SR+TS+PT&=PQ+QU+UR+SR+TS+PT \\ \\ \\text{(since }QR=QU+UR)\\\\\n&=PQ+QU+UR+TU+TS+PT \\ \\ \\text{(since }SR=TU)\\\\\n&=PQ+QU+UR+PT+TU+TS \\ \\ \\text{(reordering some sides)}\\\\\n&=PQ+QU+UR+PU+TS \\ \\ \\text{(since }PT+TU=PU)\\\\\n&=10\\text{ cm}+10\\text{ cm}+6\\text{ cm}+10\\text{ cm}+6\\text{ cm}\\\\\n&=42\\text{ cm}\\end{align*}\\]"
+    },
+    {
+      "number": 21,
+      "question": "Three circles have radii 1 cm, 5 cm, and x cm. If the mean (average) area of the\nthree circles is 30π cm2, the value of x is",
+      "choices": {
+        "A": "64",
+        "B": "5",
+        "C": "24",
+        "D": "8",
+        "E": "2"
+      },
+      "answer": "D",
+      "explanation": "A circle with radius\n\\(1\\)\ncm\nhas area\n\\(\\pi\\times(1 \\text{ cm})^2=\\pi \\text{ cm}^{2}\\)\n.\nA circle with radius\n\\(5\\)\ncm has area\n\\(\\pi\\times(5 \\text{ cm})^2=25\\pi\\text{ cm}^{2}\\)\n.\nA circle with radius\n\\(x\\)\ncm has area\n\\(\\pi\\times (x \\text{ cm})^2=x^2\\pi\\text{ cm}^{2}\\)\n.\nSince the mean area of the three circles is\n\\(30\\pi\\text{ cm}^{2}\\)\n, then the sum of the areas of the\nthree circles is\n\\(3\\times30\\pi \\text{\ncm}^2=90\\pi\\text{ cm}^{2}\\)\n.\nSince\n\\(\\pi+25\\pi+x^2\\pi=26\\pi+x^2\\pi\\)\n, we get\n\\(26\\pi+x^2\\pi=90\\pi\\)\nor\n\\(x^2\\pi=64\\pi\\)\nor\n\\(x^2=64\\)\n, and so\n\\(x=8\\)\n(since \\(x>0\\))."
+    },
+    {
+      "number": 22,
+      "question": "Each of three doors is painted one colour: either black or white or gold. Each colour\nis equally likely to be chosen for each door. What is the probability that at least one\ncolour is not used?",
+      "choices": {
+        "A": "7",
+        "B": "5",
+        "C": "20",
+        "D": "2",
+        "E": "2\n9 9 27 9 3"
+      },
+      "answer": "A",
+      "explanation": "Solution 1\n:\nThe probability that at least one colour is not used is equal to 1\nminus the probability that all three colours are used.\nEach of the three doors can be painted one of three different colours,\nand so there are\n\\(3\\times3\\times3=27\\)\ndifferent ways to paint the doors with no restrictions.\nIf all\n\\(3\\)\ncolours are used, then the\nfirst door can be painted\n\\(3\\)\ndifferent colours, the second door can be painted\n\\(2\\)\ndifferent colours, and the third door\nmust be painted the\n\\(1\\)\nremaining\ncolour.\nThe probability that all three colours are used is thus\n\\(\\dfrac{3\\times2\\times1}{27}=\\dfrac{6}{27}\\)\n,\nand so the probability that at least one colour is not used is\n\\(1-\\dfrac{6}{27}=\\dfrac{27}{27}-\\dfrac{6}{27}=\\dfrac{21}{27}\\)\n,\nwhich is equal to\n\\(\\dfrac{7}{9}\\)\n.\nSolution 2\n:\nThe probability that at least one colour is not used is equivalent to\nthe probability that at most two different colours are used.\nThus, the probability that at least one colour is not used is equal to\nthe sum of the probability that exactly one colour is used and the\nprobability that exactly two different colours are used.\nWe begin by determining the probability that exactly one colour is\nused.\nEach of the three doors can be painted one of three different colours,\nand so there are\n\\(3\\times3\\times3=27\\)\ndifferent ways to paint the doors with no restrictions.\nIf exactly one colour is used, there are 3 choices for the colour and\neach door must be painted with that colour, and so the probability that\nexactly one colour is used is\n\\(\\dfrac{3}{27}\\)\n.\nIf exactly two colours are used, then two doors are painted the same\ncolour and the remaining door is painted a different colour.\nThere are\n\\(3\\)\nchoices for the first\ncolour and then\n\\(2\\)\nchoices for the\nsecond colour, and thus\n\\(3\\times2=6\\)\nways to choose the two colours. Once the two colours are chosen, the\ndoors can be painted with these colours in\n\\(3\\)\ndifferent ways. For example, if the\ncolour chosen for two of the doors is black (B) and the colour for the\nremaining door is white (W), the doors can be painted BBW, BWB or\nWBB.\nTherefore, the number of ways to paint the doors with exactly two\ndifferent colours is\n\\(6\\times3=18\\)\n,\nand so the probability that exactly two different colours are used is\n\\(\\dfrac{18}{27}\\)\n.\nFinally, the probability that at least one colour is not used is\n\\(\\dfrac{3}{27}+\\dfrac{18}{27}=\\dfrac{21}{27}=\\dfrac{7}{9}\\)\n."
+    },
+    {
+      "number": 23,
+      "question": "Suppose a,b and c are the last three digits of the six-digit integer N = 111abc.\nIf N is divisible by 18, how many possibilities are there for N?",
+      "choices": {
+        "A": "50",
+        "B": "55",
+        "C": "56",
+        "D": "110",
+        "E": "112"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\n:\nWe are being asked to find the number of multiples of\n\\(18\\)\nbetween\n\\(111\\,000\\)\nand\n\\(111\\,999\\)\ninclusive.\nSince\n\\(18\\times 6166=110\\,988\\)\nand\n\\(18\\times6167=111\\,006\\)\n, then the\nsmallest multiple of\n\\(18\\)\ngreater\nthan or equal to\n\\(111\\,000\\)\nis\n\\(111\\,006\\)\n. (We can find the numbers\n\\(6166\\)\nand\n\\(6167\\)\nby dividing\n\\(111\\,000\\)\nby\n\\(18\\)\nand rounding the result both down and\nup to the nearest integer.)\nSince\n\\(18\\times 6222=111\\,996\\)\nand\n\\(18\\times6223=112\\,014\\)\n, then the\nlargest multiple of\n\\(18\\)\nless than or\nequal to\n\\(111\\,999\\)\nis\n\\(111\\,996\\)\n. (We can similarly find the\nnumbers\n\\(6222\\)\nand\n\\(6223\\)\nby dividing\n\\(111\\,999\\)\nby\n\\(18\\)\nand rounding the result both down and\nup to the nearest integer.)\nAll multiples of\n\\(18\\)\nfrom\n\\(18\\times6167\\)\nto\n\\(18\\times6222\\)\ninclusive satisfy the given\nconditions, and so there are\n\\(6222-6167+1=56\\)\ndifferent possibilities\nfor\n\\(N\\)\n.\nSolution 2\n:\nSince\n\\(N=111\\,abc\\)\nis divisible by\n\\(18\\)\n, then\n\\(N\\)\nis divisible by both\n\\(2\\)\nand\n\\(9\\)\nsince\n\\(2\\)\nand\n\\(9\\)\nhave no factors in common and\n\\(2\\times9=18\\)\n.\nSince\n\\(N\\)\nis divisible by\n\\(2\\)\n, then\n\\(N\\)\nis even and so its units digit,\n\\(c\\)\n, must equal\n\\(0\\)\n,\n\\(2\\)\n,\n\\(4\\)\n,\n\\(6\\)\n, or\n\\(8\\)\n.\nAn integer is divisible by\n\\(9\\)\nexactly when the sum of its digits is divisible by\n\\(9\\)\n.\nThus, the sum of the digits of\n\\(N\\)\n,\nwhich is equal to\n\\(1+1+1+a+b+c=a+b+c+3\\)\n, must be a multiple\nof\n\\(9\\)\n.\nThe smallest possible value of\n\\(a+b+c+3\\)\nis\n\\(3\\)\n(when\n\\(a=b=c=0\\)\n) and its largest possible value\nis\n\\(30\\)\n(when\n\\(a=b=c=9\\)\n).\nThe multiples of\n\\(9\\)\nin this range\nare\n\\(9\\)\n,\n\\(18\\)\nand\n\\(27\\)\n, and so\n\\(a+b+c=6\\)\nor\n\\(a+b+c=15\\)\nor\n\\(a+b+c=24\\)\n.\nTo summarize to this point,\n\\(N=111\\,abc\\)\nis divisible by\n\\(18\\)\nexactly when\n\\(c\\)\nis equal to\n\\(0\\)\n,\n\\(2\\)\n,\n\\(4\\)\n,\n\\(6\\)\n, or\n\\(8\\)\n, and\n\\(a+b+c=6\\)\nor\n\\(a+b+c=15\\)\nor\n\\(a+b+c=24\\)\n.\nWe proceed by setting\n\\(c\\)\nequal to\neach of the possible even digits and determining the number of possible\nvalues for\n\\(a\\)\nand\n\\(b\\)\n.\nWhen\n\\(c=0\\)\n, we get\n\\(a+b=6\\)\nor\n\\(a+b=15\\)\nor\n\\(a+b=24\\)\n.\nWhen\n\\(a+b=6\\)\n, the possible values for\nthe digits\n\\(a\\)\nand\n\\(b\\)\n(written as ordered pairs\n\\((a,b)\\)\n) are\n\\((0,6)\\)\n,\n\\((1,5)\\)\n,\n\\((2,4)\\)\n,\n\\((3,3)\\)\n,\n\\((4,2)\\)\n,\n\\((5,1)\\)\n, and\n\\((6,0)\\)\n. (Alternately, when\n\\(a+b=6\\)\n,\n\\(a\\)\ncan equal any integer from\n\\(0\\)\nto\n\\(6\\)\ninclusive and then\n\\(b=6-a\\)\n.)\nThus, there are\n\\(7\\)\nordered pairs of\ndigits\n\\((a,b)\\)\nwhen\n\\(c=0\\)\nand\n\\(a+b=6\\)\n, and so there are\n\\(7\\)\npossible values of\n\\(N\\)\n.\nWhen\n\\(a+b=15\\)\n, the possible pairs of\ndigits\n\\((a,b)\\)\nare\n\\((6,9)\\)\n,\n\\((7,8)\\)\n,\n\\((8,7)\\)\n, and\n\\((9,6)\\)\n, and so there are\n\\(4\\)\npossible values of\n\\(N\\)\n.\nWhen\n\\(a+b=24\\)\n, there are no possible\npairs of digits\n\\((a,b)\\)\nsince\n\\(a+b\\)\nis at most\n\\(9+9=18\\)\n.\nWhen\n\\(c=2\\)\n, we get\n\\(a+b=6-2=4\\)\nor\n\\(a+b=15-2=13\\)\nor\n\\(a+b=24-2=22\\)\n.\nWe continue to count the number of pairs of digits\n\\((a,b)\\)\ngiven each of the possible values\nof\n\\(c\\)\nand summarize those results in\nthe tables below.\n\\(c=0\\)\n\\(a+b=6\\)\n\\(a+b=15\\)\n\\(a+b=24\\)\nNumber of values of\n\\(N\\)\nNumber of pairs\n\\((a,b)\\)\n\\(7\\)\n\\(4\\)\n\\(0\\)\n\\(11\\)\n\\(c=2\\)\n\\(a+b=4\\)\n\\(a+b=13\\)\n\\(a+b=22\\)\nNumber of values of\n\\(N\\)\nNumber of pairs\n\\((a,b)\\)\n\\(5\\)\n\\(6\\)\n\\(0\\)\n\\(11\\)\n\\(c=4\\)\n\\(a+b=2\\)\n\\(a+b=11\\)\n\\(a+b=20\\)\nNumber of values of\n\\(N\\)\nNumber of pairs\n\\((a,b)\\)\n\\(3\\)\n\\(8\\)\n\\(0\\)\n\\(11\\)\n\\(c=6\\)\n\\(a+b=0\\)\n\\(a+b=9\\)\n\\(a+b=18\\)\nNumber of values of\n\\(N\\)\nNumber of pairs\n\\((a,b)\\)\n\\(1\\)\n\\(10\\)\n\\(1\\)\n\\(12\\)\n\\(c=8\\)\n\\(a+b=-2\\)\n\\(a+b=7\\)\n\\(a+b=16\\)\nNumber of values of\n\\(N\\)\nNumber of pairs\n\\((a,b)\\)\n\\(0\\)\n\\(8\\)\n\\(3\\)\n\\(11\\)\nTherefore, the number of possibilities for\n\\(N\\)\nis\n\\(11+11+11+12+11=56\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "In the diagram, each row, each column, and each shape\nshown by the thick lines must contain the letters A, B,\nC, D, and E. If each square contains exactly one letter, D A\nwhat letter must be placed in the shaded square? C",
+      "choices": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D",
+        "E": "E B E"
+      },
+      "answer": "B",
+      "explanation": "We begin by naming shapes shown by the thick lines 1, 2, 3, 4,\nand 5, as shown in the diagram.\nHide/Reveal Description of Shapes 1 - 5\nShape 1: Squares 1 through 4 in column 1 and square 3 in column\n2.\nShape 2: Squares 2 through 5 in row 1 and square 4 in row\n2.\nShape 3: Squares 2 and 3 in row 2, square 3 in row 3, and squares\n3 and 4 in row 4.\nShape 4: Square 2 in row 4 and squares 1 through 4 in row\n5.\nShape 5: Square 3 in column 4 and squares 2 through 5 in column\n5.\nWe also adopt the notation [row number, column number] to refer to\nthe contents of specific squares in the diagram.\nFor example, we are given that\n\\([2,3]\\)\nis\n\\(D\\)\n(this is in shape 3), and\n\\([2,4]\\)\nis\n\\(A\\)\n(this is in shape 2).\nIt is important to note that the solution that follows is one of many\ndifferent ways to arrive at the final answer.\nSince\n\\([3,2]\\)\nis\n\\(C\\)\n, then\n\\([2,1]\\)\ncannot be\n\\(C\\)\n(shape 1 already has\n\\(C\\)\n), and\n\\([2,2]\\)\ncannot be\n\\(C\\)\n(column 2 already has\n\\(C\\)),\nand thus the\n\\(C\\)\nin row 2 must be\n\\([2,5]\\)\n.\nSince row 5 already has an\n\\(E\\)\n, then\nthe\n\\(E\\)\nin shape 5 cannot be in row\n5, and thus\n\\([4,2]\\)\nis\n\\(E\\)\n.\nRow 2 is missing\n\\(B\\)\nand\n\\(E\\)\nand since column 2 has an\n\\(E\\)\n, then\n\\([2,1]\\)\nis\n\\(E\\)\nand\n\\([2,2]\\)\nis\n\\(B\\)\n.\nThe letters determined to this point are included in the diagram\nbelow.\nSince shape 2 already contains\n\\(A\\)\nand row 1 is missing\n\\(A\\)\n, then\n\\([1,1]\\)\nis\n\\(A\\)\n.\nAlso, column 4 already contains\n\\(A\\)\nand so\n\\([5,4]\\)\nis not\n\\(A\\)\nwhich means that\n\\([5,2]\\)\nis\n\\(A\\)\n(since shape 5 is missing\n\\(A\\)\n).\nThe letters determined to this point are included in the diagram\nbelow.\nShape 1 must contain\n\\(D\\)\nsomewhere\nin column 1 and so\n\\([5,1]\\)\nis not\n\\(D\\)\n. Since shape 5 is missing\n\\(D\\)\n, then\n\\([5,4]\\)\nis\n\\(D\\)\n.\nShape 4 is missing\n\\(A\\)\n,\n\\(B\\)\nand\n\\(D\\)\n. Since column 4 already contains\n\\(A\\)\nand\n\\(D\\)\n, then\n\\([3,4]\\)\ncannot be\n\\(A\\)\nor\n\\(D\\)\n, and thus\n\\([3,4]\\)\nis\n\\(B\\)\n.\nFinally, shape 1 is missing\n\\(B\\)\nand\n\\(D\\)\n. Since row 3 contains\n\\(B\\)\n, then\n\\([3,1]\\)\ncannot be\n\\(B\\)\n, and so the letter in the shaded\nsquare,\n\\([4,1]\\)\n, is\n\\(B\\)\nas shown.\nThe completed diagram is included below. Given the initial 5 letters\nand their locations, there is exactly one way to complete this\ndiagram."
+    },
+    {
+      "number": 25,
+      "question": "In an arithmetic grid, adjacent numbers increase by a fixed integer a > 0 moving left\nto right within each row. Also, adjacent numbers increase by a fixed integer b > 0\nmoving top to bottom within each column. For example, the grid shown is a 3×3\narithmetic grid with a = 2 and b = 5.\n1 3 5\n6 8 10\n11 13 15\nSuppose that an 8×8 arithmetic grid has a 1 in the top left corner, and a number\nless than 75 in the bottom right corner. How many such grids have a 45 somewhere\nin column 5?",
+      "choices": {
+        "A": "6",
+        "B": "3",
+        "C": "7",
+        "D": "5",
+        "E": "4"
+      },
+      "answer": "A",
+      "explanation": "We adopt the notation [row number, column number] to be equal to\nthe contents of a specific square in the grid.\nSince\n\\([1,1]\\)\nis\n\\(1\\)\nand adjacent numbers increase by a\nfixed integer\n\\(a>0\\)\nmoving left to\nright within each row, then\n\\([1,2]\\)\nis\n\\(1+a\\)\n,\n\\([1,3]\\)\nis\n\\(1+2a\\)\n, and so on to the end of the row\nwhere\n\\([1,8]\\)\nis\n\\(1+7a\\)\n.\nSimilarly, adjacent numbers increase by a fixed integer\n\\(b>0\\)\nmoving top to bottom within each\ncolumn, and so the contents of each square in row 2 is\n\\(b\\)\ngreater than the adjacent square in row\n1.\nThat is,\n\\([2,1]\\)\nis\n\\(1+b\\)\n,\n\\([2,2]\\)\nis\n\\(1+a+b\\)\n,\n\\([2,3]\\)\nis\n\\(1+2a+b\\)\n, and so on to the end of the row\nwhere\n\\([2,8]\\)\nis\n\\(1+7a+b\\)\n.\nContinuing in this way in row 3, we get\n\\([3,1]\\)\nis\n\\(1+2b\\)\n,\n\\([3,2]\\)\nis\n\\(1+a+2b\\)\n,\n\\([3,3]\\)\nis\n\\(1+2a+2b\\)\n, and so on to\n\\([3,8]\\)\nwhich is equal to\n\\(1+7a+2b\\)\n.\nWe continue this pattern in the table below, and include each of the\nentries in column 5 since the focus of the question is on this\ncolumn.\n1\n\\(1+a\\)\n\\(1+2a\\)\n\\(1+3a\\)\n\\(1+4a\\)\n\\(1+5a\\)\n\\(1+6a\\)\n\\(1+7a\\)\n\\(1+b\\)\n\\(1+a+b\\)\n\\(1+2a+b\\)\n\\(1+3a+b\\)\n\\(1+4a+b\\)\n\\(1+5a+b\\)\n\\(1+6a+b\\)\n\\(1+7a+b\\)\n\\(1+2b\\)\n\\(1+a+2b\\)\n\\(1+2a+2b\\)\n\\(1+3a+2b\\)\n\\(1+4a+2b\\)\n\\(1+5a+2b\\)\n\\(1+6a+2b\\)\n\\(1+7a+2b\\)\n\\(1+3b\\)\n\\(1+a+3b\\)\n\\(\\vdots\\)\n\\(\\vdots\\)\n\\(1+4a+3b\\)\n\\(\\vdots\\)\n\\(\\vdots\\)\n\\(\\vdots\\)\n\\(1+4b\\)\n\\(1+a+4b\\)\n\\(1+4a+4b\\)\n\\(1+5b\\)\n\\(1+a+5b\\)\n\\(1+4a+5b\\)\n\\(1+6b\\)\n\\(1+a+6b\\)\n\\(1+4a+6b\\)\n\\(1+7b\\)\n\\(1+a+7b\\)\n\\(1+4a+7b\\)\n\\(1+7a+7b\\)\nWe are given that the number in the bottom right corner of the grid\nis less than\n\\(75\\)\n, and so\n\\(1+7a+7b<75\\)\nor\n\\(7a+7b<74\\)\n.\nDividing each term of this inequality by\n\\(7\\)\n, we get\n\\(\\dfrac{7a}{7}+\\dfrac{7b}{7}<\\dfrac{74}{7}\\)\nor\n\\(a+b<\\dfrac{74}{7}\\)\nand since\n\\(a\\)\nand\n\\(b\\)\nare positive integers, then\n\\(a+b\\leq10\\)\n.\nSince\n\\(a+b\\leq10\\)\n, then by\nmultiplying each term by\n\\(4\\)\n, we get\n\\(4a+4b\\leq40\\)\n.\nIn the table above,\n\\([5,5]\\)\nis\n\\(1+4a+4b\\)\n. Since\n\\(4a+4b\\leq40\\)\n, then\n\\(1+4a+4b\\leq41\\)\nand so\n\\([5,5]\\)\ncannot equal\n\\(45\\)\n.\nFurther, since\n\\(b\\)\nis a positive\ninteger, then each of the entries in column\n\\(5\\)\nabove row 5 is less than\n\\(1+4a+4b\\)\nand thus cannot equal\n\\(45\\)\n.\nThus if\n\\(45\\)\nappears in column 5 of\nthis grid, then it can only appear in rows 6, 7 and 8.\nWe begin by noting that\n\\(a\\)\nand\n\\(b\\)\nare positive integers, and since\n\\(a+b\\leq10\\)\n, then\n\\(a\\leq9\\)\nand\n\\(b\\leq9\\)\n.\nIf\n\\([6,5]\\)\nis 45, then\n\\(1+4a+5b=45\\)\nor\n\\(4a+5b=44\\)\n.\nIf\n\\(a=1\\)\n, then\n\\(4\\times1+5b=44\\)\nor\n\\(5b=40\\)\n, and so\n\\(b=8\\)\n.\nWe confirm that when\n\\(a=1\\)\nand\n\\(b=8\\)\n, then\n\\(a+b\\leq10\\)\nand so the number appearing in\nthe bottom right corner of the grid is less than\n\\(75\\)\n.\nThus, in the arithmetic grid with\n\\(a=1\\)\nand\n\\(b=8\\)\n,\n\\([6,5]\\)\nis 45.\nIf\n\\(a=2\\)\n, then\n\\(4\\times2+5b=44\\)\nor\n\\(5b=36\\)\nor\n\\(b=\\dfrac{36}{5}\\)\n(which is not an\ninteger), and so there is no such arithmetic grid in which\n\\([6,5]\\)\nis\n\\(45\\)\nwhen\n\\(a=2\\)\n.\nWe could continue substituting the remaining values of\n\\(a\\)\nfrom\n\\(3\\)\nto\n\\(9\\)\nto determine for which values of\n\\(a\\)\n,\n\\(4a+5b=44\\)\nand\n\\(a+b\\leq10\\)\nand\n\\(b\\)\nis a positive integer.\nAlternately, we might notice that\n\\(4a\\)\nis a multiple of\n\\(4\\)\n, as is\n\\(44\\)\n.\nThus, if\n\\(4a+5b=44\\)\nthen\n\\(5b\\)\nmust also be a multiple of\n\\(4\\)\nand so\n\\(b\\)\nmust be a multiple of\n\\(4\\)\n.\nThe only remaining positive integer\n\\(b\\)\nfor which\n\\(b\\leq9\\)\nand\n\\(b\\)\nis a multiple of 4 is\n\\(b=4\\)\n.\nWhen\n\\(b=4\\)\n, we get\n\\(4a+5\\times4=44\\)\nor\n\\(4a=24\\)\nand so\n\\(a=6\\)\n.\nWe again confirm that when\n\\(a=6\\)\nand\n\\(b=4\\)\n, then\n\\(a+b\\leq10\\)\nand so the number appearing in\nthe bottom right corner of the grid is less than\n\\(75\\)\n.\nIn the arithmetic grid with\n\\(a=6\\)\nand\n\\(b=4\\)\n,\n\\([6,5]\\)\nis\n\\(45\\)\n.\nThus, there are exactly\n\\(2\\)\nsuch\ngrids in which\n\\(45\\)\nappears in row 6,\ncolumn 5.\nIf\n\\([7,5]\\)\nis\n\\(45\\)\n, then\n\\(1+4a+6b=45\\)\nor\n\\(4a+6b=44\\)\nor\n\\(2a+3b=22\\)\n.\nIn this case, we similarly notice that\n\\(2a\\)\nis a multiple of\n\\(2\\)\n, as is\n\\(22\\)\n.\nThus, if\n\\(2a+3b=22\\)\nthen\n\\(3b\\)\nmust also be a multiple of\n\\(2\\)\nand so\n\\(b\\)\nmust be a multiple of\n\\(2\\)\n.\nWe proceed by checking values of\n\\(b\\)\nwhich are equal to positive even integers.\nWhen\n\\(b=2\\)\n, we get\n\\(2a+3\\times2=22\\)\nor\n\\(2a=16\\)\nand so\n\\(a=8\\)\n.\nIn this case,\n\\(a+b\\leq10\\)\nand so the\nnumber appearing in the bottom right corner is less than\n\\(75\\)\n.\nIn the arithmetic grid with\n\\(a=8\\)\nand\n\\(b=2\\)\n,\n\\([7,5]\\)\nis\n\\(45\\)\n.\nWhen\n\\(b=4\\)\n, we get\n\\(2a+3\\times4=22\\)\nor\n\\(2a=10\\)\nand so\n\\(a=5\\)\n.\nIn this case,\n\\(a+b\\leq10\\)\n.\nIn the arithmetic grid with\n\\(a=5\\)\nand\n\\(b=4\\)\n,\n\\([7,5]\\)\nis\n\\(45\\)\n.\nWhen\n\\(b=6\\)\n, we get\n\\(2a+3\\times6=22\\)\nor\n\\(2a=4\\)\nand so\n\\(a=2\\)\n.\nIn this case,\n\\(a+b\\leq10\\)\n.\nIn the arithmetic grid with\n\\(a=2\\)\nand\n\\(b=6\\)\n,\n\\([7,5]\\)\nis\n\\(45\\)\n.\nWhen\n\\(b=8\\)\n, we get\n\\(2a+3\\times8=22\\)\nwhich is not possible\nsince\n\\(a>0\\)\n.\nThus, there are exactly\n\\(3\\)\nsuch\ngrids in which\n\\(45\\)\nappears in row 7,\ncolumn 5.\nIf\n\\([8,5]\\)\nis\n\\(45\\)\n, then\n\\(1+4a+7b=45\\)\nor\n\\(4a+7b=44\\)\n.\nWe notice that\n\\(4a\\)\nis a multiple of\n\\(4\\)\n, as is\n\\(44\\)\n.\nThus, if\n\\(4a+7b=44\\)\nthen\n\\(7b\\)\nmust also be a multiple of\n\\(4\\)\nand so\n\\(b\\)\nmust be a multiple of\n\\(4\\)\n.\nWe proceed by checking the two possible values of\n\\(b\\)\n, namely\n\\(b=4\\)\nand\n\\(b=8\\)\n.\nWhen\n\\(b=4\\)\n, we get\n\\(4a+7\\times4=44\\)\nor\n\\(4a=16\\)\nand so\n\\(a=4\\)\n.\nIn this case,\n\\(a+b\\leq10\\)\nand so the\nnumber appearing in the bottom right corner is less than\n\\(75\\)\n.\nIn the arithmetic grid with\n\\(a=4\\)\nand\n\\(b=4\\)\n,\n\\([8,5]\\)\nis\n\\(45\\)\n.\nWhen\n\\(b=8\\)\n, we get\n\\(4a+7\\times8=44\\)\nwhich is not possible\nsince\n\\(a>0\\)\n.\nThus, there is exactly\n\\(1\\)\nsuch grid\nin which\n\\(45\\)\nappears in row 8,\ncolumn 5, and so there are\n\\(2+3+1=6\\)\ngrids in total."
+    }
+  ]
+}

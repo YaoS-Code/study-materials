@@ -1,0 +1,331 @@
+{
+  "year": 2024,
+  "grade": 7,
+  "problems": [
+    {
+      "number": 1,
+      "question": "When the four digits of 2024 are added, the result is",
+      "choices": {
+        "A": "10",
+        "B": "8",
+        "C": "224",
+        "D": "44",
+        "E": "16"
+      },
+      "answer": "B",
+      "explanation": "Adding the digits of\n\\(2024\\)\n,\nwe get\n\\(2+0+2+4=8\\)\n."
+    },
+    {
+      "number": 2,
+      "question": "If n = 5, the value of n+2 is",
+      "choices": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "C",
+      "explanation": "Substituting\n\\(n=5\\)\n, we get\n\\(n+2=5+2=7\\)\n."
+    },
+    {
+      "number": 3,
+      "question": "Which of the following shapes has a vertical line of symmetry?",
+      "choices": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": ""
+      },
+      "answer": "E",
+      "explanation": "If a figure has a vertical line of symmetry, then when it is\nreflected in (or folded along) this vertical line, the two halves of the\nfigure are identical to one another. Of the given shapes, such a\nvertical line is only possible for (E)."
+    },
+    {
+      "number": 4,
+      "question": "Students at Gauss Middle School were asked to choose\ntheir favourite school day. The results are shown in Tuesday\n10%\nthe circle graph. Which day was chosen by exactly Wednesday\nMonday 25%\none-quarter of the students? 15%",
+      "choices": {
+        "A": "Monday",
+        "B": "Tuesday",
+        "C": "Wednesday Thursday\nFriday 20%\n30%",
+        "D": "Thursday",
+        "E": "Friday"
+      },
+      "answer": "C",
+      "explanation": "As a percent, one-quarter is equivalent to\n\\(25\\%\\)\n. Thus, Wednesday was chosen by\nexactly one-quarter of the students."
+    },
+    {
+      "number": 5,
+      "question": "A square with side length 5 has an area of",
+      "choices": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "16",
+        "E": "25"
+      },
+      "answer": "E",
+      "explanation": "A square with side length\n\\(5\\)\nhas area\n\\(5\\times5=25\\)\n."
+    },
+    {
+      "number": 6,
+      "question": "Inthediagram,∠PQRisastraightangle. Thevalueofx\nis\n146° x°",
+      "choices": {
+        "A": "54",
+        "B": "14",
+        "C": "24\nP Q R",
+        "D": "64",
+        "E": "34"
+      },
+      "answer": "E",
+      "explanation": "Since\n\\(\\angle PQR\\)\nis a\nstraight angle, its measure is\n\\(180\\degree\\)\n. Thus, the angles with\nmeasures\n\\(146\\degree\\)\nand\n\\(x\\degree\\)\nadd to\n\\(180\\degree\\)\n, and so the value of\n\\(x\\)\nis\n\\(180-146=34\\)\n."
+    },
+    {
+      "number": 7,
+      "question": "Katie completed two laps of a track without stopping. The first lap took 3 minutes\nand 45 seconds, and the second lap took 4 minutes and 35 seconds. What was her\ntotal time?",
+      "choices": {
+        "A": "8 minutes 30 seconds",
+        "B": "7 minutes 50 seconds",
+        "C": "8 minutes 50 seconds",
+        "D": "8 minutes 20 seconds",
+        "E": "7 minutes 40 seconds"
+      },
+      "answer": "D",
+      "explanation": "Katieâs total time is equal to the sum of\n\\(3\\)\nminutes and\n\\(45\\)\nseconds and\n\\(4\\)\nminutes and\n\\(35\\)\nseconds. Adding\n\\(45\\)\nseconds and\n\\(35\\)\nseconds, we get\n\\(45+35=80\\)\nseconds. Since there are\n\\(60\\)\nseconds in\n\\(1\\)\nminute, then\n\\(80\\)\nseconds is equal to\n\\(1\\)\nminute and\n\\(20\\)\nseconds. Thus, Katieâs total time was\n\\(3+4+1=8\\)\ncomplete minutes plus\n\\(20\\)\nseconds, for a total of\n\\(8\\)\nminutes and\n\\(20\\)\nseconds."
+    },
+    {
+      "number": 8,
+      "question": "The sequence of the five symbols (cid:13) (cid:74) (cid:2) (cid:52) (cid:70) repeats to form the pattern:\n(cid:13) (cid:74) (cid:2) (cid:52) (cid:70) (cid:13) (cid:74) (cid:2) (cid:52) (cid:70) ···\nIf the pattern is continued, the 23rd symbol in the pattern is",
+      "choices": {
+        "A": "(cid:13)",
+        "B": "(cid:74)",
+        "C": "(cid:2)",
+        "D": "(cid:52)",
+        "E": "(cid:70)"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\n:\nThe sequence repeats every\n\\(5\\)\nsymbols, and\n\\(23=4\\times5+3\\)\n. Thus,\nthe sequence of\n\\(5\\)\nsymbols repeats\n\\(4\\)\ntimes, and\n\\(3\\)\nadditional symbols follow. The 3rd\nsymbol in the sequence is\n\\(\\boxtimes\\)\n, and thus the 23rd symbol is\n\\(\\boxtimes\\)\n.\nSolution 2\n:\nIf the sequence of\n\\(5\\)\nsymbols is\nrepeated\n\\(4\\)\ntimes, then\n\\(5\\times4=20\\)\nsymbols are written.\nFollowing this,\n\\(3\\)\nmore symbols are\nneeded to reach\n\\(23\\)\n, and since the\n3rd symbol in the sequence is\n\\(\\boxtimes\\)\n, the 23rd symbol is\n\\(\\boxtimes\\)\n."
+    },
+    {
+      "number": 9,
+      "question": "Olivia cuts a 42 cm length of string into 2 cm pieces. Jeff cuts a 42 cm length of\nstring into 3 cm pieces. How many more pieces of string does Olivia have than Jeff?",
+      "choices": {
+        "A": "7",
+        "B": "8",
+        "C": "4",
+        "D": "6",
+        "E": "5\nGrade 7"
+      },
+      "answer": "A",
+      "explanation": "Since\n\\(\\frac{42\\text{ cm}}{2\\text{\ncm}}=21\\)\n, then Olivia cuts her string into 21 pieces.\nSince\n\\(\\frac{42\\text{ cm}}{3\\text{\ncm}}=14\\)\n, then Jeff cuts his string into 14 pieces.\nTherefore, Olivia has\n\\(21-14=7\\)\nmore\npieces of string than Jeff."
+    },
+    {
+      "number": 10,
+      "question": "A number is randomly chosen from the list 1, 2, 3, 4, 5, 6, 7, 8, 9. The probability\nthat the chosen number is divisible by 2, or by 3, or by both 2 and 3, is",
+      "choices": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8\n9 9 9 9 9\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "C",
+      "explanation": "From the given list, the numbers that are divisible by\n\\(2\\)\nare\n\\(2\\)\n,\n\\(4\\)\n,\n\\(6\\)\n,\n\\(8\\)\n.\nThe numbers that are divisible by\n\\(3\\)\nare\n\\(3\\)\n,\n\\(6\\)\n,\n\\(9\\)\n.\nThe numbers that are divisible by both\n\\(2\\)\nand\n\\(3\\)\nare the numbers which appear in both of\nthe previous two lists. The only number in both lists is\n\\(6\\)\n.\nThus, the numbers that are divisible by\n\\(2\\)\n, or by\n\\(3\\)\n, or by both\n\\(2\\)\nand\n\\(3\\)\nare\n\\(2\\)\n,\n\\(3\\)\n,\n\\(4\\)\n,\n\\(6\\)\n,\n\\(8\\)\n,\n\\(9\\)\n.\nSince\n\\(2\\)\n,\n\\(3\\)\n,\n\\(4\\)\n,\n\\(6\\)\n,\n\\(8\\)\n,\n\\(9\\)\nare\n\\(6\\)\nof the\n\\(9\\)\nnumbers listed, then the probability\nthat the chosen number is divisible by\n\\(2\\)\n, or by\n\\(3\\)\n, or by both\n\\(2\\)\nand\n\\(3\\)\n, is\n\\(\\frac69\\)\n."
+    },
+    {
+      "number": 11,
+      "question": "Inthesubtractionofthetwo-digitnumbersshown, thelettersP andQeachrepresent\na single digit.\n8P\n− Q6\n4 9\nThe value of P +Q is",
+      "choices": {
+        "A": "7",
+        "B": "9",
+        "C": "11",
+        "D": "8",
+        "E": "10"
+      },
+      "answer": "D",
+      "explanation": "We rearrange the given subtraction to create the addition\nstatement\n\\(Q6+49=8P\\)\n.\nNext, we consider the units digits.\nFrom the statement, the sum\n\\(6+9\\)\nhas\na units digit of\n\\(P\\)\nwhich means that\n\\(P=5\\)\n(since\n\\(6+9=15\\)\n). Therefore, we have\n\\(Q6+49=85\\)\n.\nRearranging this equation, we get\n\\(Q6=85-49=36\\)\n, and so\n\\(Q=3\\)\n.\nTherefore,\n\\(P+Q=5+3=8\\)\n.\n(We can check that\n\\(85-36=49\\)\n, as\nrequired.)"
+    },
+    {
+      "number": 12,
+      "question": "The length of a rectangle is twice its width. The perimeter of the rectangle is 120 cm.\nThe width of the rectangle is",
+      "choices": {
+        "A": "20 cm",
+        "B": "60 cm",
+        "C": "30 cm",
+        "D": "50 cm",
+        "E": "10 cm"
+      },
+      "answer": "A",
+      "explanation": "The perimeter of a rectangle is made up of two widths and two\nlengths.\nSince each length is twice the width, then two lengths is equivalent to\nfour widths, and so the perimeter is equal to\n\\(2+4=6\\)\ntimes the width.\nSince the perimeter of the rectangle is\n\\(120\n\\text{ cm}\\)\n, then the width of the rectangle is\n\\(\\frac{120\\text{ cm}}{6}=20 \\text{\ncm}\\)\n."
+    },
+    {
+      "number": 13,
+      "question": "Eloise purchased a number of water hand pumps to give to a charity. The mean\n(average) price was $85 per water pump. If Eloise spent a total of $765, how many\nwater pumps did she purchase?",
+      "choices": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10",
+        "E": "6"
+      },
+      "answer": "C",
+      "explanation": "Eloise spent a total of\n\\(\\$765\\)\nand the mean price of each water\npump was\n\\(\\$85\\)\n.\nThus, Eloise purchased\n\\(\\frac{\\$765}{\\$85}=9\\)\nwater pumps."
+    },
+    {
+      "number": 14,
+      "question": "The number 385 has three prime factors. The sum of these prime factors is",
+      "choices": {
+        "A": "21",
+        "B": "26",
+        "C": "25",
+        "D": "23",
+        "E": "22"
+      },
+      "answer": "D",
+      "explanation": "Since\n\\(385\\)\nhas a units digit\nof\n\\(5\\)\n, then it is divisible by\n\\(5\\)\n. Dividing, we get\n\\(\\frac{385}{5}=77\\)\n.\nSince\n\\(77=7\\times11\\)\n, then the three\nprime factors of\n\\(385\\)\nare\n\\(5\\)\n,\n\\(7\\)\nand\n\\(11\\)\n, and their sum is\n\\(5+7+11=23\\)\n."
+    },
+    {
+      "number": 15,
+      "question": "A circle has radius 2. If the radius of the circle is tripled, the area of the original\ncircle divided by the area of the new circle is",
+      "choices": {
+        "A": "1",
+        "B": "1",
+        "C": "1",
+        "D": "1",
+        "E": "1\n3 6 9 2 8"
+      },
+      "answer": "C",
+      "explanation": "A circle with radius\n\\(2\\)\nhas\narea\n\\(\\pi\\times2^2=4\\pi\\)\n.\nIf the radius is tripled, then the new radius is\n\\(3\\times2=6\\)\n.\nA circle with radius\n\\(6\\)\nhas area\n\\(\\pi\\times6^2=36\\pi\\)\n.\nThe area of the original circle divided by the area of the new circle is\n\\(\\frac{4\\pi}{36\\pi}=\\frac{4}{36}=\\frac19\\)\n."
+    },
+    {
+      "number": 16,
+      "question": "Brett and Juanita each have a glass containing 300 mL of water. Brett pours half\nof his water out and then Juanita pours 20% of her water into Brett’s glass. What\nvolume of water is now in Brett’s glass?",
+      "choices": {
+        "A": "210 mL",
+        "B": "360 mL",
+        "C": "180 mL",
+        "D": "330 mL",
+        "E": "240 mL"
+      },
+      "answer": "A",
+      "explanation": "After Brett pours half of his\n\\(300\n\\text{ mL}\\)\nof water out, he has\n\\(150\n\\text{ mL}\\)\nof water remaining in his glass.\nJuanita then pours\n\\(20\\%\\)\nof her\n\\(300 \\text{ mL}\\)\nor\n\\(0.20\\times 300\\text{ mL}=60\\text{ mL}\\)\nof\nwater into Brettâs glass.\nThe volume of water now in Brettâs glass is\n\\(150\\text{ mL}+60\\text{ mL}=210\\text{\nmL}\\)\n."
+    },
+    {
+      "number": 17,
+      "question": "A circular spinner is divided into 12 identical unshaded\nsections and 3 identical shaded sections, as shown. Each\nunshaded section is 3 times the size of each shaded\nsection. Anarrowisattachedtothecentreofthespinner.\nThe arrow is spun once. What is the probability that the\narrow stops in a shaded section?",
+      "choices": {
+        "A": "1",
+        "B": "1",
+        "C": "1\n15 5 12",
+        "D": "1",
+        "E": "1\n13 4"
+      },
+      "answer": "D",
+      "explanation": "Since each unshaded section is\n\\(3\\)\ntimes the size of each shaded section,\nthen together the size of\n\\(3\\)\nshaded\nsections is equal to the size of\n\\(1\\)\nunshaded section.\nThus, the combined size of all sections is equal to\n\\(12+1=13\\)\nunshaded sections.\nWe can now imagine the spinner as having\n\\(13\\)\nequal sized sections of which\n\\(1\\)\nis shaded.\nThe probability that the arrow stops in a shaded section is equal to the\nfraction of the spinnerâs area comprised of shaded sections, which is\n\\(\\frac{1}{13}\\)\n."
+    },
+    {
+      "number": 18,
+      "question": "The Gaussbot factory assembles robots. Each robot comes in one of three colours:\nred, blue, or green. Each robot also has a number stamped on its head: 1, 2, 3, or 4.\nThe nth robot assembled is the first robot to have the same colour and the same\nnumber as a previously assembled robot. What is the greatest possible value of n?",
+      "choices": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "7",
+        "E": "8\nGrade 7"
+      },
+      "answer": "C",
+      "explanation": "There are\n\\(3\\)\ndifferent\ncolours and\n\\(4\\)\ndifferent numbers,\nand therefore\n\\(3\\times 4=12\\)\ndifferent kinds of robots that may be assembled. (These are R1, R2, R3,\nR4, B1, B2, B3, B4, G1, G2, G3, G4, where R, B, G represent the\n\\(3\\)\ncolours red, blue, green.)\nSince there are\n\\(12\\)\ndifferent kinds\nof robots, it is possible that the first\n\\(12\\)\nrobots assembled are all different\nfrom one another.\nIn this case, the\n\\(13\\)\nth robot\nassembled would be the first robot to have the same colour and the same\nnumber as a previously assembled robot, and thus the greatest possible\nvalue of\n\\(n\\)\nis\n\\(13\\)\n.\nNotes:\nIt is possible that the first duplicate occurs earlier, but we\nwant the latest that it can occur.\nThere must be a duplicate robot among the first\n\\(13\\)\nassembled, and so\n\\(n<14\\)\n.\nThis solution makes use of the\nPigeonhole principle\nâ a\nconcept worth further investigation."
+    },
+    {
+      "number": 19,
+      "question": "Five different integers in a list have a median of 10 and a range of 7. What is the\nsmallest possible integer in the list?",
+      "choices": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "answer": "B",
+      "explanation": "Consider the following list of\n\\(5\\)\nintegers, ordered from smallest to\nlargest, and having a median of\n\\(10\\)\n:\n\\(a,b,10,c,d\\)\n.\nSince\n\\(a\\)\nis the smallest integer in\nthe list and\n\\(d\\)\nis the largest, and\nthe list has a range of\n\\(7\\)\n, then\n\\(d\\)\nis\n\\(7\\)\nmore than\n\\(a\\)\n.\nSince\n\\(a\\)\nand\n\\(d\\)\ndiffer by\n\\(7\\)\n, then to find the smallest possible\nvalue of\n\\(a\\)\n, we can find the\nsmallest possible value of\n\\(d\\)\nand\nsubtract\n\\(7\\)\n.\nThe\n\\(5\\)\nintegers in the list are\ndifferent from one another, and so the smallest possible value of\n\\(c\\)\nis 11 (\n\\(c\\)\nmust be greater than the median\n\\(10\\)\n), and the smallest possible value of\n\\(d\\)\nis thus\n\\(12\\)\n.\nSince\n\\(d\\)\nis\n\\(7\\)\nmore than\n\\(a\\)\n, then the smallest possible integer in\nthe list is\n\\(12-7=5\\)\n.\n(We note that\n\\(5,b,10,11,12\\)\n, where\n\\(b\\)\nis greater than\n\\(5\\)\nand less than\n\\(10\\)\n, is such a list.)"
+    },
+    {
+      "number": 20,
+      "question": "A standing desk has 31 height settings, numbered from the lowest height, 1, to the\nhighest height, 31. Since the desk is not working properly, when the up button is\npressed, the desk goes up 6 settings at a time if possible, otherwise it does not move.\nWhen the down button is pressed, the desk goes down 4 settings at a time if possible,\notherwise it does not move. If the desk starts at setting number 1, how many of the\n31 settings will the desk be able to stop at?",
+      "choices": {
+        "A": "14",
+        "B": "16",
+        "C": "9",
+        "D": "15",
+        "E": "10\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "B",
+      "explanation": "Beginning at height 1 and moving up\n\\(6\\)\nsettings at a time, the desk can stop\nat settings\n\\(7\\)\n,\n\\(13\\)\n,\n\\(19\\)\n,\n\\(25\\)\n, and\n\\(31\\)\n.\nBeginning at height\n\\(31\\)\nand moving\ndown 4 settings at a time, the desk can stop at settings\n\\(27\\)\n,\n\\(23\\)\n,\n\\(19\\)\n,\n\\(15\\)\n,\n\\(11\\)\n,\n\\(7\\)\n, and\n\\(3\\)\n.\nThe desk originally begins at an odd-numbered height,\n\\(1\\)\n.\nMoving up\n\\(6\\)\nsettings at a time, the\ndesk can stop at only odd-numbered heights (since an even number added\nto an odd number is odd).\nSimilarly, moving down\n\\(4\\)\nsettings\nat a time, the desk can stop at only odd-numbered heights.\nThus, it is not possible for the desk to stop at an even-numbered\nsetting.\nTo this point, we have shown that the desk is able to stop at the\nsettings\n\\[1,3,7,11,13,15,19,23,25,27,31,\\]\nand is not\nable to stop at even-numbered settings.\nNext, we will show that it is possible for the desk to stop at the\nremaining odd-numbered settings,\n\\(5\\)\n,\n\\(9\\)\n,\n\\(17\\)\n,\n\\(21\\)\n, and\n\\(29\\)\n.\nSince the desk can stop at setting\n\\(13\\)\n, then it can stop at settings\n\\(9\\)\nand\n\\(5\\)\nwith one and two presses of the down\nbutton, respectively.\nSimilarly, since the desk can stop at setting\n\\(25\\)\n, then it can stop at settings\n\\(21\\)\nand\n\\(17\\)\n.\nFinally, since the desk can stop at setting\n\\(23\\)\n, then one press of the up button will\ntake the desk to setting\n\\(29\\)\n.\nThe desk can stop at all odd-numbered settings from\n\\(1\\)\nto\n\\(31\\)\ninclusive, and thus is able to stop at\n\\(16\\)\ndifferent settings."
+    },
+    {
+      "number": 21,
+      "question": "Five different integers are selected from 1 to 6 and one\ninteger is placed into each of the five squares shown. The\nintegers are placed so that the sum of the three integers\nin the vertical column is 7, and the sum of the three\nintegers in the horizontal row is 11. Which integer does\nnot appear in any square?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "2",
+        "D": "6",
+        "E": "5"
+      },
+      "answer": "E",
+      "explanation": "The three different integers selected from\n\\(1\\)\nto\n\\(6\\)\nand whose sum is\n\\(7\\)\nmust be the integers\n\\(1\\)\n,\n\\(2\\)\n,\n\\(4\\)\n. Thus, the vertical column contains the\nintegers\n\\(1\\)\n,\n\\(2\\)\n,\n\\(4\\)\nin some order.\n(Can you see why no other combination of three of the given integers has\na sum of\n\\(7\\)\n?)\nThe three different integers selected from\n\\(1\\)\nto\n\\(6\\)\nand whose sum is\n\\(11\\)\nmust be\n\\(1\\)\n,\n\\(4\\)\n,\n\\(6\\)\nor\n\\(2\\)\n,\n\\(4\\)\n,\n\\(5\\)\nor\n\\(2\\)\n,\n\\(3\\)\n,\n\\(6\\)\n.\nIf the integers in the horizontal row are\n\\(1\\)\n,\n\\(4\\)\n,\n\\(6\\)\n, then there are two integers in common\nwith those in the vertical column, namely\n\\(1\\)\nand\n\\(4\\)\n.\nSince there have to be five different integers used in the squares, then\nthere cannot be two integers in common between the two lists, and so\n\\(1\\)\n,\n\\(4\\)\n,\n\\(6\\)\ncannot appear in the horizontal row.\nSimilarly,\n\\(2\\)\n,\n\\(4\\)\n,\n\\(5\\)\ncannot appear in the horizontal row.\nThus, the horizontal row must contain the integers\n\\(2\\)\n,\n\\(3\\)\n,\n\\(6\\)\nwith\n\\(2\\)\nappearing in the centre\nsquare since it is the integer in common between the two lists.\nThe integer not appearing in any square is\n\\(5\\)\n.\nThe figure shows a possible arrangement of the integers."
+    },
+    {
+      "number": 22,
+      "question": "In the diagram, 17 toothpicks are used to make a\n2 by 3 grid of squares. Of the toothpicks used, 10 are\noutertoothpicksand7areinnertoothpicks. Supposethat\ntoothpicks are used to make a 20 by 24 grid of squares.\nTo the nearest percent, what percentage of toothpicks\nused are inner toothpicks?",
+      "choices": {
+        "A": "88%",
+        "B": "95%",
+        "C": "93%",
+        "D": "70%",
+        "E": "91%"
+      },
+      "answer": "E",
+      "explanation": "We begin by determining the number of inner toothpicks used to\nmake a\n\\(20\\)\nby\n\\(24\\)\ngrid of squares.\nA grid containing\n\\(20\\)\nrows has\n\\(19\\)\nhorizontal lines of inner toothpicks,\neach of which contains\n\\(24\\)\ntoothpicks (since there are\n\\(24\\)\ncolumns).\nThus, the number of inner toothpicks positioned horizontally is\n\\(19\\times24=456\\)\n.\nA grid containing\n\\(24\\)\ncolumns has\n\\(23\\)\nvertical lines of inner\ntoothpicks, each of which contains\n\\(20\\)\ntoothpicks (since there are\n\\(20\\)\nrows).\nThus, the number of inner toothpicks positioned vertically is\n\\(23\\times20=460\\)\n.\nIn total, there are\n\\(456+460=916\\)\ninner toothpicks.\nNext, we determine the total number of toothpicks used to make a\n\\(20\\)\nby\n\\(24\\)\ngrid of squares.\nThere are\n\\(21\\)\nhorizontal lines of\ntoothpicks, each of which contains\n\\(24\\)\ntoothpicks.\nThere are\n\\(25\\)\nvertical lines of\ntoothpicks, each of which contains\n\\(20\\)\ntoothpicks.\nThus, there are a total of\n\\(21\\times24+25\\times20=1004\\)\ntoothpicks\nused to make a\n\\(20\\)\nby\n\\(24\\)\ngrid.\n(Alternately, we could have determined that there are\n\\(88\\)\nouter toothpicks, and so there are\n\\(916+88=1004\\)\ntoothpicks in\ntotal.)\nThe percentage of inner toothpicks used is\n\\(\\frac{916}{1004}\\times100\\%\\)\n, which is\n\\(91\\%\\)\nwhen rounded to the nearest\npercent."
+    },
+    {
+      "number": 23,
+      "question": "A rectangular prism has integer edge lengths and has a volume of V. The six faces\nof the prism are painted and then the prism is cut into 1 by 1 by 1 cubes. Of these\ncubes, 50 cubes have no paint on them. What is the mean (average) of all possible\nvalues of V?",
+      "choices": {
+        "A": "224",
+        "B": "310",
+        "C": "396",
+        "D": "288",
+        "E": "348"
+      },
+      "answer": "B",
+      "explanation": "All six faces of the prism are painted which means that the\n\\(1\\)\nby\n\\(1\\)\nby\n\\(1\\)\ncubes in the interior of the prism are\nthe only cubes that have no paint on them.\nEach of the three dimensions of the prism (length, width, height) must\nbe at least\n\\(3\\)\n, otherwise there are\nno\n\\(1\\)\nby\n\\(1\\)\nby\n\\(1\\)\ncubes without paint on them.\nThe set of interior\n\\(1\\)\nby\n\\(1\\)\nby\n\\(1\\)\ncubes must also be in the shape of a\nrectangular prism.\n(You should confirm each of these last two sentences for yourself before\nreading on.)\nThere are\n\\(50\\)\ninterior\n\\(1\\)\nby\n\\(1\\)\nby\n\\(1\\)\ncubes, and so the volume of the\ninterior prism is\n\\(50\\)\n.\nThus, we are looking for three positive integers, representing the\nlength, width and height of the interior prism, whose product is\n\\(50\\)\n.\nWe may use the positive divisors of\n\\(50\\)\n(\n\\(1\\)\n,\n\\(2\\)\n,\n\\(5\\)\n,\n\\(10\\)\n,\n\\(25\\)\n,\n\\(50\\)\n) to help identify the four\npossibilities:\n\\(1\\times1\\times50\\)\n,\n\\(1\\times2\\times25\\)\n,\n\\(1\\times5\\times10\\)\n, and\n\\(2\\times5\\times5\\)\n.\nThese are the only ways to express\n\\(50\\)\nas the product of three positive\nintegers.\nNext, we determine the dimensions of the original prisms given each set\nof dimensions for the interior prisms.\nConsider the interior prism with dimensions\n\\(1\\times1\\times50\\)\n.\nRecall that this is the prism that remains after all exterior (painted)\ncubes are removed.\nThat is,\n\\(1\\)\nby\n\\(1\\)\nby\n\\(1\\)\ncubes have been removed from the top\nand bottom of the\n\\(1\\times1\\times50\\)\ninterior prism, from the left and right sides, as well as from the two\nends (the front and back).\nThis means that the dimensions of the original prism are each\n\\(2\\)\ngreater than the dimensions of the\ninterior prism. (You should try to visualize this.)\nWe complete the following table to determine the dimensions and the\nvolume of the original prism in each case.\nInterior prism dimensions\nOriginal prism dimensions\nVolume of original prism\n\\(1\\times1\\times50\\)\n\\(3\\times3\\times52\\)\n\\(V=3\\times3\\times52=468\\)\n\\(1\\times2\\times25\\)\n\\(3\\times4\\times27\\)\n\\(V=3\\times4\\times27=324\\)\n\\(1\\times5\\times10\\)\n\\(3\\times7\\times12\\)\n\\(V=3\\times7\\times12=252\\)\n\\(2\\times5\\times5\\)\n\\(4\\times7\\times7\\)\n\\(V=4\\times7\\times7=196\\)\nTherefore, the mean of all possible values of\n\\(V\\)\nis\n\\(\\dfrac{468+324+252+196}{4}=\\frac{1240}{4}=310\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "A three-digit integer is an integer from 100 to 999, inclusive. A three-digit integer is\ncalled Tiny if no rearrangement of its digits gives a three-digit integer that is smaller.\nFor example, 138, 207 and 566 are Tiny, but 452, 360 and 727 are not. How many\nthree-digit integers are Tiny?",
+      "choices": {
+        "A": "255",
+        "B": "201",
+        "C": "212",
+        "D": "234",
+        "E": "219"
+      },
+      "answer": "E",
+      "explanation": "Each Tiny three-digit integer belongs to exactly one of the\nfollowing three cases.\nCase 1\n: The units digit is\n\\(0\\)\nIf the units digit of a Tiny integer is\n\\(0\\)\n, then the tens digit must also be\n\\(0\\)\n, otherwise, the units digit and tens\ndigit can be switched to give a smaller integer.\nIn this case, there are no restrictions on the hundreds digit and thus\nthere are 9 such Tiny integers. These are:\n\\(100\\)\n,\n\\(200\\)\n,\n\\(300\\)\n,\n\\(400\\)\n,\n\\(500\\)\n,\n\\(600\\)\n,\n\\(700\\)\n,\n\\(800\\)\n,\n\\(900\\)\n.\nCase 2\n: The units digit is not\n\\(0\\)\n, but the tens digit is\n\\(0\\)\nIf the hundreds digit is\n\\(x\\)\nand\nthe units digit is\n\\(z\\)\n, then the\nintegers in this case are of the form\n\\(x0z\\)\n, where\n\\(z\\neq0\\)\n. (If\n\\(x\\)\nis greater than\n\\(z\\)\n, then switching\n\\(x\\)\nand\n\\(z\\)\ncreates a smaller integer.)\nIntegers of this form are Tiny exactly when\n\\(x\\)\nis greater than or equal to\n\\(1\\)\n, and\n\\(x\\)\nis less than or equal to\n\\(z\\)\n. If\n\\(x=1\\)\n, then\n\\(z\\)\ncan be equal to any integer from\n\\(1\\)\nto\n\\(9\\)\ninclusive, and so there are\n\\(9\\)\nsuch Tiny integers. These are:\n\\(101,102, 103, \\dots, 108,109\\)\n.\nIf\n\\(x=2\\)\n, then\n\\(z\\)\ncan be equal to any integer from\n\\(2\\)\nto\n\\(9\\)\ninclusive, and so there are\n\\(8\\)\nsuch Tiny integers. These are:\n\\(202, 203, 204, \\dots, 208,209\\)\n.\nContinuing in this way, there are\n\\(7\\)\nTiny integers when\n\\(x=3\\)\n,\n\\(6\\)\nwhen\n\\(x=4\\)\n,\n\\(5\\)\nwhen\n\\(x=5\\)\n,\n\\(4\\)\nwhen\n\\(x=6\\)\n,\n\\(3\\)\nwhen\n\\(x=7\\)\n, 2 when\n\\(x=8\\)\n, and finally\n\\(1\\)\nwhen\n\\(x=9\\)\n.\nIn this case, there are\n\\(9+8+7+6+5+4+3+2+1=45\\)\nTiny integers.\nCase 3\n: The units digit and the tens digit are both not\n\\(0\\)\nIf the hundreds digit is\n\\(x\\)\n(where\n\\(x\\)\nis greater than or equal\nto\n\\(1\\)\n), the tens digit is\n\\(y\\)\n, and the units digit is\n\\(z\\)\n, then the integers in this case are of\nthe form\n\\(xyz\\)\n. Integers of this form\nare Tiny exactly when\n\\(x\\)\nis less\nthan or equal to\n\\(y\\)\n, and\n\\(y\\)\nis less than or equal to\n\\(z\\)\n.\nFor\n\\(x=1\\)\n, we count the number of\nsuch Tiny integers in the table that follows.\nValue of\n\\(x\\)\nValue of\n\\(y\\)\nPossible values of\n\\(z\\)\nNumber of Tiny integers\n\\(x=1\\)\n\\(y=1\\)\n\\(z=1,2,3,4,\\dots,9\\)\n\\(9\\)\n\\(x=1\\)\n\\(y=2\\)\n\\(z=2,3,4,\\dots,9\\)\n\\(8\\)\n\\(x=1\\)\n\\(y=3\\)\n\\(z=3,4,\\dots,9\\)\n\\(7\\)\n\\(\\vdots\\)\n\\(\\vdots\\)\n\\(\\vdots\\)\n\\(\\vdots\\)\n\\(x=1\\)\n\\(y=8\\)\n\\(z=8,9\\)\n\\(2\\)\n\\(x=1\\)\n\\(y=9\\)\n\\(z=9\\)\n\\(1\\)\nWhen\n\\(x=1\\)\n, there are\n\\(9+8+7+6+5+4+3+2+1=45\\)\nTiny integers in\nthis case.\nFor\n\\(x=2\\)\n, we may similarly count the\nnumber of Tiny integers.\nValue of\n\\(x\\)\nValue of\n\\(y\\)\nPossible values of\n\\(z\\)\nNumber of Tiny integers\n\\(x=2\\)\n\\(y=2\\)\n\\(z=2,3,4,\\dots,9\\)\n\\(8\\)\n\\(x=2\\)\n\\(y=3\\)\n\\(z=3,4,\\dots,9\\)\n\\(7\\)\n\\(x=2\\)\n\\(y=4\\)\n\\(z=4,\\dots,9\\)\n\\(6\\)\nâ®\nâ®\nâ®\nâ®\n\\(x=2\\)\n\\(y=8\\)\n\\(z=8,9\\)\n\\(2\\)\n\\(x=2\\)\n\\(y=9\\)\n\\(z=9\\)\n\\(1\\)\nWhen\n\\(x=2\\)\n, there are\n\\(8+7+6+5+4+3+2+1=36\\)\nTiny integers in this\ncase.\nNotice that for each increase in the value of\n\\(x\\)\nby\n\\(1\\)\n, the smallest possible value of\n\\(y\\)\nincreases by\n\\(1\\)\n(to match the value of\n\\(x\\)\n), and so the smallest possible value of\n\\(z\\)\nalso increases by\n\\(1\\)\n(to match the value of\n\\(y\\)\n).\nThis means that when\n\\(x=3\\)\n, for\nexample, the number of Tiny integers in the first row of the\ncorresponding table is 1 less than the first row of the table for\n\\(x=2\\)\n, and thus is 7.\nThat is, when\n\\(x=3\\)\n, there are\n\\(7+6+5+4+3+2+1=28\\)\nTiny integers, and when\n\\(x=4\\)\n, there are\n\\(6+5+4+3+2+1=21\\)\nTiny integers.\nContinuing in this way, we summarize the count of Tiny integers for Case\n3.\nValue of\n\\(x\\)\nNumber of Tiny integers\n\\(x=1\\)\n\\(9+8+7+6+5+4+3+2+1=45\\)\n\\(x=2\\)\n\\(8+7+6+5+4+3+2+1=36\\)\n\\(x=3\\)\n\\(7+6+5+4+3+2+1=28\\)\n\\(x=4\\)\n\\(6+5+4+3+2+1=21\\)\n\\(x=5\\)\n\\(5+4+3+2+1=15\\)\n\\(x=6\\)\n\\(4+3+2+1=10\\)\n\\(x=7\\)\n\\(3+2+1=6\\)\n\\(x=8\\)\n\\(2+1=3\\)\n\\(x=9\\)\n\\(1\\)\nThe number of Tiny three-digit integers in this case is\n\\[45+36+28+21+15+10+6+3+1=165\\]\nand so the\ntotal number of Tiny three-digit integers is\n\\(9+45+165=219\\)\n."
+    },
+    {
+      "number": 25,
+      "question": "Suppose that\nw,x,y,z,(x+y),(x+z),(234+z), and (234−z)\nare 8 different prime numbers. If w+x+y = 234, and each of y and z is less than 50,\nthe value of w−y is",
+      "choices": {
+        "A": "226",
+        "B": "150",
+        "C": "210",
+        "D": "174",
+        "E": "222"
+      },
+      "answer": "B",
+      "explanation": "We begin by recognizing that\n\\(2\\)\nis the only even prime number.\nIf\n\\(x\\)\n,\n\\(y\\)\nand\n\\(z\\)\nare each odd prime numbers, then both\n\\(x+y\\)\nand\n\\(x+z\\)\nare even prime numbers (since the sum\nof two odd numbers is even).\nHowever, both\n\\(x+y\\)\nand\n\\(x+z\\)\nare each at least\n\\(2+3=5\\)\n, and therefore each must be an odd\nprime number.\nThis tells us that\n\\(x,y,z\\)\ncannot all\nbe odd prime numbers, and so exactly one of them is equal to\n\\(2\\)\n(since they are all different from one\nanother and\n\\(2\\)\nis the only even\nprime number).\nIf\n\\(y=2\\)\n, then each of\n\\(x\\)\nand\n\\(z\\)\nis odd and so\n\\(x+z\\)\nis even, which is not possible.\nSimilarly, if\n\\(z=2\\)\n, then each of\n\\(x\\)\nand\n\\(y\\)\nis odd and so\n\\(x+y\\)\nis even, which is not possible, and\nso we conclude that\n\\(x=2\\)\n.\nSubstituting\n\\(x=2\\)\n, the list of\n\\(8\\)\ndifferent prime numbers becomes:\n\\[w, 2, y, z, 2+y, 2+z, 234+z, 234-z,\\]\nand\nwe note that\n\\(w+x+y=234\\)\nbecomes\n\\(w+y=232\\)\n.\nSince\n\\(z\\)\nand\n\\(2+z\\)\nare prime numbers that differ by\n\\(2\\)\n, next we consider the consecutive\nodd prime numbers with\n\\(z\\)\nless than\n\\(50\\)\n.\nThese are:\n\\(3\\)\nand\n\\(5\\)\n,\n\\(5\\)\nand\n\\(7\\)\n,\n\\(11\\)\nand\n\\(13\\)\n,\n\\(17\\)\nand\n\\(19\\)\n,\n\\(29\\)\nand\n\\(31\\)\n,\n\\(41\\)\nand\n\\(43\\)\n.\nSo then\n\\(z\\)\nis equal to one of\n\\(3\\)\n,\n\\(5\\)\n,\n\\(11\\)\n,\n\\(17\\)\n,\n\\(29\\)\n, or\n\\(41\\)\n.\nIf\n\\(z=3\\)\n, then\n\\(234-z=231\\)\nwhich is divisible by\n\\(3\\)\nand thus not a prime number.\nIf\n\\(z=11\\)\n, then\n\\(234+z=245\\)\nwhich is divisible by\n\\(5\\)\nand thus not a prime number.\nIf\n\\(z=17\\)\n, then\n\\(234-z=217\\)\nwhich is divisible by\n\\(7\\)\nand thus not a prime number.\nIf\n\\(z=29\\)\n, then\n\\(234-z=205\\)\nwhich is divisible by\n\\(5\\)\nand thus not a prime number.\nIf\n\\(z=41\\)\n, then\n\\(234+z=275\\)\nwhich is divisible by\n\\(5\\)\nand thus not a prime number.\nFinally, if\n\\(z=5\\)\n, then\n\\(234-z=229\\)\nand\n\\(234+z=239\\)\n, and both of these are prime\nnumbers.\nAlternately, we may have noted that if\n\\(z\\)\nhas units digit\n\\(1\\)\n, then\n\\(234+z\\)\nhas units digit\n\\(5\\)\n, and if\n\\(z\\)\nhas units digit\n\\(9\\)\n, then\n\\(234-z\\)\nalso has units digit\n\\(5\\)\n, and so each is divisible by\n\\(5\\)\n, which is not possible since each is a\nprime number. We could have then removed\n\\(z=11,29,41\\)\nas possibilities and\nconsidered only\n\\(z=3,5,17\\)\nas we did\nabove.\nThe table below summarizes what we know about the\n\\(8\\)\ndifferent prime numbers to this\npoint.\n\\(w\\)\n\\(x\\)\n\\(y\\)\n\\(z\\)\n\\(x+y\\)\n\\(x+z\\)\n\\(234+z\\)\n\\(234-z\\)\n\\(2\\)\n\\(5\\)\n\\(2+y\\)\n\\(7\\)\n\\(239\\)\n\\(229\\)\nAs shown previously, since\n\\(y\\)\nand\n\\(2+y\\)\nare consecutive odd prime\nnumbers (with\n\\(y\\)\nless than 50), then\n\\(y\\)\nis equal to one of 3, 11, 17, 29,\nor 41 (recall that\n\\(z=5\\)\nand the 8\nnumbers must all be different).\nSince\n\\(w+y=232\\)\n, then\n\\(w=232-y\\)\n.\nFor which value(s) of\n\\(y\\)\nis\n\\(w=232-y\\)\na prime number different from\nthose already in our list?\nIf\n\\(y=3\\)\n, then\n\\(w=229\\)\nwhich is not possible since\n\\(234-z=229\\)\n.\nIf\n\\(y=11\\)\n, then\n\\(w=221\\)\nwhich is divisible by 13 and\ntherefore not a prime number.\nIf\n\\(y=17\\)\n, then\n\\(w=215\\)\nwhich is divisible by 5 and\ntherefore not a prime number.\nIf\n\\(y=29\\)\n, then\n\\(w=203\\)\nwhich is divisible by 7 and\ntherefore not a prime number.\nFinally, if\n\\(y=41\\)\n, then\n\\(w=191\\)\nwhich is a prime number.\nThe final list of 8 different prime numbers is shown below.\n\\(w\\)\n\\(x\\)\n\\(y\\)\n\\(z\\)\n\\(x+y\\)\n\\(x+z\\)\n\\(234+z\\)\n\\(234-z\\)\n\\(191\\)\n\\(2\\)\n\\(41\\)\n\\(5\\)\n\\(43\\)\n\\(7\\)\n\\(239\\)\n\\(229\\)\nThe value of\n\\(w-y\\)\nis\n\\(191-41=150\\)\n."
+    }
+  ]
+}

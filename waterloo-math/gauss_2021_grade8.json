@@ -1,0 +1,331 @@
+{
+  "year": 2021,
+  "grade": 8,
+  "problems": [
+    {
+      "number": 1,
+      "question": "The value of 999+999 is",
+      "choices": {
+        "A": "2999",
+        "B": "181818",
+        "C": "1998",
+        "D": "999999",
+        "E": "198"
+      },
+      "answer": "C",
+      "explanation": "Since 1000 is 1 more than 999, then\n\\(1000+1000=2000\\)\nis 2 more than\n\\(999+999\\)\n.\nThus,\n\\(999+999=2000-2=1998\\)\n."
+    },
+    {
+      "number": 2,
+      "question": "The perimeter of an equilateral triangle is 15 m. What is the length of each side of\nthe triangle?",
+      "choices": {
+        "A": "7.5 m",
+        "B": "5 m",
+        "C": "3.75 m",
+        "D": "10 m",
+        "E": "17 m"
+      },
+      "answer": "B",
+      "explanation": "An equilateral triangle has 3 sides of equal length.\nIf the perimeter of an equilateral triangle is 15 m, then the length of each side is\n\\(\\dfrac{15 \\textrm{ m}}{3}=5 \\textrm{ m}\\)\n."
+    },
+    {
+      "number": 3,
+      "question": "What is the greatest multiple of 4 that is less than 100?",
+      "choices": {
+        "A": "99",
+        "B": "96",
+        "C": "97",
+        "D": "98",
+        "E": "94"
+      },
+      "answer": "B",
+      "explanation": "Since\n\\(25\\times4=100\\)\n, then 100 is a multiple of 4.\nTherefore, the greatest multiple of 4 less than 100 is\n\\(24\\times4=96\\)\n(or alternately,\n\\(100-4=96\\)\n)."
+    },
+    {
+      "number": 4,
+      "question": "In the graph shown, which of the following statements is y\ntrue about the coordinates of the point P(x,y)?",
+      "choices": {
+        "A": "The values of both x and y are positive.",
+        "B": "The value of x is positive and the value of y is negative. x",
+        "C": "The value of x is negative and the value of y is positive.\nP (x, y)",
+        "D": "The values of both x and y are negative.",
+        "E": "The value of x is 0 and the value of y is negative."
+      },
+      "answer": "B",
+      "explanation": "Points which lie to the right of the\n\\(y\\)\n-axis have\n\\(x\\)\n-coordinates which are positive.\nPoints which lie below the\n\\(x\\)\n-axis have\n\\(y\\)\n-coordinates which are negative.\nPoint\n\\(P(x,y)\\)\nlies to the right of the\n\\(y\\)\n-axis and below the\n\\(x\\)\n-axis and thus the value of\n\\(x\\)\nis positive and the value of\n\\(y\\)\nis negative."
+    },
+    {
+      "number": 5,
+      "question": "If x = −6, which of the following is greatest in value?",
+      "choices": {
+        "A": "2+x",
+        "B": "2−x",
+        "C": "x−1",
+        "D": "x",
+        "E": "x÷2"
+      },
+      "answer": "B",
+      "explanation": "Substituting\n\\(x=-6\\)\ninto each expression and evaluating, we get the following:\n(A):\n\\(2+x=2+(-6)=-4\\)\n(B):\n\\(2-x=2-(-6)=2+6=8\\)\n(C):\n\\(x-1=-6-1=-7\\)\n(D):\n\\(x=-6\\)\n(E):\n\\(x\\div2=(-6)\\div2=-3\\)\nOf these,\n\\(2-x\\)\ngives the greatest value when\n\\(x=-6\\)\n."
+    },
+    {
+      "number": 6,
+      "question": "A water fountain flows at a steady rate of 500 mL every 6 seconds. At this rate, how\nlong will it take to fill a 250 mL bottle?",
+      "choices": {
+        "A": "2 s",
+        "B": "9 s",
+        "C": "3 s",
+        "D": "6 s",
+        "E": "1 s"
+      },
+      "answer": "C",
+      "explanation": "At this rate, it would take 6 seconds to fill a 500 mL bottle.\nA 250 mL bottle has half the volume of a 500 mL bottle and so it will take half as long or 3 seconds to fill."
+    },
+    {
+      "number": 7,
+      "question": "Thenumber17isanexampleofaprimenumberthatremainsprimewhenyoureverse\nits digits (that is, 71 is also prime). Which of the following prime numbers also has\nthis property?",
+      "choices": {
+        "A": "29",
+        "B": "53",
+        "C": "23",
+        "D": "13",
+        "E": "41"
+      },
+      "answer": "D",
+      "explanation": "If the tens digit of a two-digit number is even, then when the digits are reversed the new number will have a units digit that is even and therefore the number will be even.\nIf a two-digit number is even, then it is divisible by 2 and so it cannot be a prime number.\nSince 29, 23 and 41 each have a tens digit that is even, we may eliminate these three as possible answers.\nWhen the digits of 53 are reversed, the result is 35.\nSince 35 is divisible by 5, it is not a prime number.\nFinally, when the digits of 13 are reversed, the result is 31.\nSince 31 has no positive divisors other than 1 and 31, it is a prime number."
+    },
+    {
+      "number": 8,
+      "question": "Initially, there are 5 red beans and 9 black beans in a bag. Then, 3 red beans and\n3 black beans are added to the bag. If one bean is randomly chosen from the bag,\nwhat is the probability that this bean is red?",
+      "choices": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "5",
+        "E": "8\n8 5 5 8 17"
+      },
+      "answer": "B",
+      "explanation": "When 3 red beans are added to the bag, the number of red beans in the bag is\n\\(5+3=8\\)\n.\nWhen 3 black beans are added to the bag, the number of black beans in the bag is\n\\(9+3=12\\)\n.\nThe number of beans now in the bag is\n\\(8+12=20\\)\n.\nIf one bean is randomly chosen from the bag, the probability that the bean is red is\n\\(\\frac{8}{20}=\\frac{2}{5}\\)\n."
+    },
+    {
+      "number": 9,
+      "question": "An ant begins its path at A, travels only right or down, A\nand remains on the line segments shown. The number of\ndifferent paths from A to C that pass through B is\nB",
+      "choices": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6 C"
+      },
+      "answer": "C",
+      "explanation": "We begin by labelling additional points, as shown.\nBeginning at\n\\(A\\)\n, the ant may travel right (to\n\\(D\\)\n) or down (to\n\\(F\\)\n).\nAssume the ant begins by travelling right, to\n\\(D\\)\n. From\n\\(D\\)\n, if the ant continues travelling right (to\n\\(E\\)\n) the path cannot pass through\n\\(B\\)\n(since the ant can travel only right or down). From\n\\(D\\)\n, the ant must travel down to\n\\(B\\)\n. From\n\\(B\\)\n, there are two paths that end at\n\\(C\\)\n, one travelling right to\n\\(G\\)\nand then down to\n\\(C\\)\n, and another travelling down to\n\\(I\\)\nand then right to\n\\(C\\)\n.\nTherefore, there are two paths in which the ant begins by travelling right:\n\\(A-D-B-G-C\\)\nand\n\\(A-D-B-I-C\\)\n.\nAssume the ant begins by travelling down, to\n\\(F\\)\n. From\n\\(F\\)\n, if the ant continues travelling down (to\n\\(H\\)\n) the path cannot pass through\n\\(B\\)\n(since the ant can travel only right or down).\nThus, from\n\\(F\\)\n, the ant must travel right to\n\\(B\\)\n. From\n\\(B\\)\n, there are two paths that end at\n\\(C\\)\n, as discussed above.\nTherefore, there are two paths in which the ant begins by travelling down:\n\\(A-F-B-G-C\\)\nand\n\\(A-F-B-I-C\\)\n.\nThere are 4 different paths from\n\\(A\\)\nto\n\\(C\\)\nthat pass through\n\\(B\\)\n."
+    },
+    {
+      "number": 10,
+      "question": "The digits of 2021 can be rearranged to form other four-digit whole numbers between\n1000 and 3000. What is the largest possible differerence between two such four-digit\nwhole numbers?",
+      "choices": {
+        "A": "1188",
+        "B": "1098",
+        "C": "1080",
+        "D": "2088",
+        "E": "999\nGrade 8\nPart B: Each correct answer is worth 6.\nP"
+      },
+      "answer": "A",
+      "explanation": "By assigning the largest digits to the largest place values, we form the largest possible four-digit number.\nThe largest four-digit number that can be formed by rearranging the digits of 2021 is 2210.\nBy assigning the smallest digits to the largest place values, we form the smallest possible four-digit number.\nThe smallest four-digit number (greater than 1000) that can be formed by rearranging the digits of 2021 is 1022.\nThus the largest possible difference between two such four-digit numbers is\n\\(2210-1022=1188\\)\n."
+    },
+    {
+      "number": 11,
+      "question": "In the diagram, PQ and RS intersect at T. If S\n∠STQ = 140◦ and ∠PTU = 90◦, what is the measure T\nof ∠RTU?\nU 140˚",
+      "choices": {
+        "A": "30◦",
+        "B": "90◦",
+        "C": "50◦\nR",
+        "D": "40◦",
+        "E": "140◦\nQ"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\n\\(PQ\\)\nand\n\\(RS\\)\nintersect at\n\\(T\\)\n. Thus,\n\\(\\angle PTR\\)\nand\n\\(\\angle STQ\\)\nare vertically opposite angles and so\n\\(\\angle PTR=\\angle STQ=140\\degree\\)\n.\nSince\n\\(\\angle PTR=\\angle PTU+\\angle RTU\\)\n, then\n\\[\\begin{aligned}\n\\angle RTU&=\\angle PTR-\\angle PTU\\\\\n&=140\\degree-90\\degree\\\\\n&=50\\degree\\end{aligned}\\]\nand so the measure of\n\\(\\angle RTU\\)\nis\n\\(50\\degree\\)\n.\nSolution 2\n\\(RS\\)\nis a line segment and so\n\\(\\angle RTQ+\\angle STQ=180\\degree\\)\nor\n\\(\\angle RTQ=180\\degree-140\\degree=40\\degree\\)\n.\n\\(PQ\\)\nis a line segment and so\n\\(\\angle RTQ+\\angle RTU +\\angle PTU=180\\degree\\)\nor\n\\(\\angle RTU=180\\degree-40\\degree-90\\degree=50\\degree\\)\n."
+    },
+    {
+      "number": 12,
+      "question": "Which of the following is the sum of three consecutive integers?",
+      "choices": {
+        "A": "17",
+        "B": "11",
+        "C": "25",
+        "D": "21",
+        "E": "8"
+      },
+      "answer": "D",
+      "explanation": "Given three consecutive integers, the smallest integer is one less than the middle integer and the largest integer is one more than the middle integer.\nSo, the sum of the smallest and largest integers is twice the middle integer.\nThen, the sum of three consecutive integers is equal to 3 times the middle integer and so the sum of three consecutive integers is a multiple of 3.\nOf the answers given, the only number that is a multiple of 3 is 21.\nAlternately, we could use trial and error to solve this problem to find that\n\\(6+7+8=21\\)\n."
+    },
+    {
+      "number": 13,
+      "question": "Which of the following circle graphs best represents the\ninformation in the bar graph shown?\nyellow yellow yellow",
+      "choices": {
+        "A": "",
+        "B": "",
+        "C": "red green green green red blue blue blue red\nyellow yellow",
+        "D": "",
+        "E": "red\ngreen\ngreen blue red blue\nstrihS\nfo rebmuN 4 3\n2\n1\n0\nwolley der eulb neerg\nColours of Shirts\n8\n7\n6\n5\nColour"
+      },
+      "answer": "E",
+      "explanation": "Reading from the bar graph, there are 8 yellow shirts, 4 red shirts, 2 blue shirts, and 2 green shirts. In total, the number of shirts is\n\\(8+4+2+2=16\\)\n.\nThus, 8 yellow shirts represents\n\\(\\frac{8}{16}\\)\nor\n\\(\\frac12\\)\nof the total number of shirts.\nThe only circle graph showing that approximately half of the shirts are yellow is (E) and thus it probably best represents the information in the bar graph.\nWe may confirm that this circle graph also shows that approximately\n\\(\\frac{4}{16}=\\frac14\\)\nof the shirts are red, approximately\n\\(\\frac{2}{16}=\\frac18\\)\nof the shirts are green and approximately\n\\(\\frac18\\)\nof the shirts are blue."
+    },
+    {
+      "number": 14,
+      "question": "A whole number has exactly 6 positive factors. One of its factors is 16. Which of the\nfollowing could this number be?",
+      "choices": {
+        "A": "16",
+        "B": "32",
+        "C": "6",
+        "D": "49",
+        "E": "48"
+      },
+      "answer": "B",
+      "explanation": "Let the unknown whole number be\n\\(n\\)\n.\nSince 16 is a factor of\n\\(n\\)\n, then each positive factor of 16 is also a factor of\n\\(n\\)\n.\nThat is, the positive factors of\n\\(n\\)\ninclude 1, 2, 4, 8, 16, and\n\\(n\\)\n.\nSince 16 is a factor of\n\\(n\\)\n, then\n\\(n\\)\nis a positive multiple of 16.\nThe smallest whole number multiple of 16 is 16.\nHowever, if\n\\(n=16\\)\n, then\n\\(n\\)\nhas exactly 5 positive factors, namely 1, 2, 4, 8, and 16.\nThe next smallest whole number multiple of 16 is 32.\nIf\n\\(n=32\\)\n, then\n\\(n\\)\nhas exactly 6 positive factors, namely 1, 2, 4, 8, 16, and 32, as required."
+    },
+    {
+      "number": 15,
+      "question": "The measures of a triangle’s three interior angles are in the ratio 1 : 4 : 7. What are\nthe measures of the angles?",
+      "choices": {
+        "A": "12◦,48◦,120◦",
+        "B": "10◦,40◦,70◦",
+        "C": "20◦,25◦,155◦",
+        "D": "15◦,60◦,105◦",
+        "E": "14◦,56◦,110◦"
+      },
+      "answer": "D",
+      "explanation": "Solution 1\nThe sum of the three interior angles in a triangle is\n\\(180\\degree\\)\n.\nA triangleâs three interior angles are in the ratio\n\\(1:4:7\\)\nand so the smallest of the angles measures\n\\(\\frac{1}{1+4+7}=\\frac{1}{12}\\)\nof the sum of the three interior angles.\nThus, the smallest angle in the triangle measures\n\\(\\frac{1}{12}\\)\nof\n\\(180\\degree\\)\nor\n\\(\\frac{180\\degree}{12}=15\\degree\\)\n.\nThe measure of the next largest angle is 4 times the measure of the smallest angle or\n\\(4\\times15\\degree=60\\degree\\)\n.\nThe measure of the largest angle is 7 times the measure of the smallest angle or\n\\(7\\times15\\degree=105\\degree\\)\n.\nThe measures of the interior angles are\n\\(15\\degree\\)\n,\n\\(60\\degree\\)\nand\n\\(105\\degree\\)\n.\nSolution 2\nThe sum of the three interior angles in a triangle is\n\\(180\\degree\\)\n.\nWorking backward from the possible answers, we may eliminate (B) and (C) since the sum of the three given angles is not\n\\(180\\degree\\)\n.\nThe measures of the smallest and largest angles in the triangle are in the ratio\n\\(1:7\\)\n.\nSince\n\\(7\\times12\\degree=84\\degree\\)\nand not\n\\(120\\degree\\)\n, we may eliminate (A).\nSince\n\\(7\\times14\\degree=98\\degree\\)\nand not\n\\(110\\degree\\)\n, we may eliminate (E).\nThe remaining possibility is (D) and we may confirm that\n\\(15\\degree\\)\n,\n\\(60\\degree\\)\nand\n\\(105\\degree\\)\nhave a sum of\n\\(180\\degree\\)\nand are in the ratio\n\\(1:4:7\\)\n."
+    },
+    {
+      "number": 16,
+      "question": "The seven numbers 1,2,5,10,25,50,100 repeat to form the following pattern\n1,2,5,10,25,50,100,1,2,5,10,25,50,100,...\nWhat is the sum of the 18th and the 75th numbers in the pattern?",
+      "choices": {
+        "A": "110",
+        "B": "11",
+        "C": "27",
+        "D": "7",
+        "E": "35"
+      },
+      "answer": "E",
+      "explanation": "The seven numbers\n\\(1,2,5,10,25,50,100\\)\nrepeat to form the pattern shown.\nThus, the 7\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 100, the 14\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 100, the 21\n\\(^{\\textrm{st}}\\)\nnumber in the pattern is 100, and so on.\nThe 14\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 100 and so the 15\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 1, the 16\n\\(^{\\textrm{th}}\\)\nis 2, the 17\n\\(^{\\textrm{th}}\\)\nis 5, and the 18\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 10.\nSince 70 is a multiple of 7, the 70\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is also 100 and so the 71\n\\(^{\\textrm{st}}\\)\nnumber in the pattern is 1, the 72\n\\(^{\\textrm{nd}}\\)\nis 2, the 73\n\\(^{\\textrm{rd}}\\)\nis 5, the 74\n\\(^{\\textrm{th}}\\)\nis 10, and the 75\n\\(^{\\textrm{th}}\\)\nnumber in the pattern is 25.\nThe sum of the 18\n\\(^{\\textrm{th}}\\)\nand 75\n\\(^{\\textrm{th}}\\)\nnumbers in the pattern is\n\\(10+25=35\\)\n."
+    },
+    {
+      "number": 17,
+      "question": "Gaussville’s soccer team won 40% of their first 40 games. They went on to win\nn games in a row. At this point, they had won 50% of the total games they had\nplayed. What is the value of n?",
+      "choices": {
+        "A": "4",
+        "B": "10",
+        "C": "12",
+        "D": "8",
+        "E": "9"
+      },
+      "answer": "D",
+      "explanation": "Solution 1\nGaussvilleâs soccer team won 40% of their first 40 games.\nThus they won\n\\(0.40\\times40=16\\)\ngames.\nAfter winning the next\n\\(n\\)\ngames in a row, they had won\n\\(16+n\\)\ngames and had played\n\\(40+n\\)\ngames.\nAt this point, they had won 50% or\n\\(\\frac12\\)\nof their games.\nThis means that the number of games won,\n\\(16+n\\)\n, was\n\\(\\frac12\\)\nof the number of games played,\n\\(40+n\\)\n.\nFor which of the possible answers is\n\\(16+n\\)\nequal to\n\\(\\frac12\\)\nof\n\\(40+n\\)\n?\nSubstituting each of the five possible answers, we get that\n\\(16+8=24\\)\nis\n\\(\\frac12\\)\nof\n\\(40+8=48\\)\n, and so the value of\n\\(n\\)\nis 8.\nSolution 2\nGaussvilleâs soccer team won 40% of their first 40 games.\nThus they had\n\\(0.40\\times40=16\\)\nwins and\n\\(40-16=24\\)\nnon-wins (losses or ties) in their first 40 games.\nAt this point, the team went on a winning streak which means they did not accumulate any additional non-wins.\nThus, their 24 non-wins represent 50% of the final total, and so the final number of wins is 24.\nTherefore, Gaussvilleâs soccer team won\n\\(n=24-16=8\\)\ngames in a row."
+    },
+    {
+      "number": 18,
+      "question": "In the diagram, the radius of the larger circle is 3 times\ntheradiusofthesmallercircle. Whatfractionofthearea\nof the larger circle is not shaded?",
+      "choices": {
+        "A": "8",
+        "B": "2",
+        "C": "5\n9 3 6",
+        "D": "7",
+        "E": "1\n9 3\nGrade 8"
+      },
+      "answer": "A",
+      "explanation": "The fraction of the area of the larger circle that is not shaded does not depend on the actual radius of either circle, and so we begin by letting the radius of the smaller circle be 1 and thus the radius of the larger circle is 3.\nIn this case, the area of the smaller circle is\n\\(\\pi(1)^2=\\pi\\)\n.\nThe area of the larger circle is\n\\(\\pi(3)^2=9\\pi\\)\n.\nThe area of the larger circle that is not shaded is\n\\(9\\pi-\\pi=8\\pi\\)\n.\nTherefore, the fraction of the area of the larger circle that is not shaded is\n\\(\\frac{8\\pi}{9\\pi}=\\frac89\\)\n.\n(Alternately, we could note that the fraction of the area of the larger circle that is shaded is\n\\(\\frac{\\pi}{9\\pi}=\\frac19\\)\nand so the fraction of the area of the larger circle that is not shaded is\n\\(1-\\frac19=\\frac89\\)\n.)"
+    },
+    {
+      "number": 19,
+      "question": "Asima and Nile each think of an integer greater than 0. Each of them performs\nthe following operations on their integer: they double it, then subtract 10, and then\nmultiply it by 4. The sum of their results is 440. How many possibilities are there\nfor Asima’s original integer?",
+      "choices": {
+        "A": "64",
+        "B": "44",
+        "C": "65",
+        "D": "45",
+        "E": "66"
+      },
+      "answer": "A",
+      "explanation": "We proceed to work backward from the final sum, 440, âundoingâ each of the three operations to determine the sum of their two numbers before any operations were performed.\nThe final operation performed by each of Asima and Nile was to multiply their number by 4.\nMultiplying each of their numbers by 4 increases the sum of the two numbers by a factor of 4.\nThat is, the final sum of their two numbers was 440, and so the sum of their two numbers immediately before the last operation was performed was\n\\(440\\div4=110\\)\n.\nThe second operation performed by each of Asima and Nile was to subtract 10 from their number.\nSubtracting 10 from each of their numbers decreases the sum of the two numbers by 20.\nThat is, the sum of their two numbers immediately following the second operation was 110, and so the sum of their two numbers immediately before the second operation was performed was\n\\(110+20=130\\)\n.\nFinally, the first operation performed by each of Asima and Nile was to double their number.\nDoubling each of their numbers increases the sum of the two numbers by a factor of 2.\nThat is, the sum of their two numbers immediately following the first operation was 130, and so the sum of their two numbers before the first operation was performed was\n\\(130\\div2=65\\)\n.\nEach of their original integers is greater than 0 and the two integers have a sum of 65.\nTherefore, Asimaâs original integer could be any integer from 1 to 64, inclusive.\nThus, there are 64 possibilities for Asimaâs original integer."
+    },
+    {
+      "number": 20,
+      "question": "Ruby and Sam each roll a fair 6-sided die with the numbers 1,2,3,4,5, and 6 on its\nfaces. Sam subtracts the number on his roll from the number on Ruby’s roll. What\nis the probability that the result is a negative number?",
+      "choices": {
+        "A": "5",
+        "B": "5",
+        "C": "7",
+        "D": "1",
+        "E": "5\n18 12 12 2 6\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "B",
+      "explanation": "Solution 1\nThe table below shows the possible differences between the number on Rubyâs roll and the number on Samâs roll.\nNumber on Ruby's Roll\n1\n2\n3\n4\n5\n6\nNumber on Sam's Roll\n1\n\\(0\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n\\(5\\)\n2\n\\(-1\\)\n\\(0\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n\\(4\\)\n3\n\\(-2\\)\n\\(-1\\)\n\\(0\\)\n\\(1\\)\n\\(2\\)\n\\(3\\)\n4\n\\(-3\\)\n\\(-2\\)\n\\(-1\\)\n\\(0\\)\n\\(1\\)\n\\(2\\)\n5\n\\(-4\\)\n\\(-3\\)\n\\(-2\\)\n\\(-1\\)\n\\(0\\)\n\\(1\\)\n6\n\\(-5\\)\n\\(-4\\)\n\\(-3\\)\n\\(-2\\)\n\\(-1\\)\n\\(0\\)\nLooking at the table above, the total number of possible outcomes is\n\\(6\\times6=36\\)\n.\nThe total number of outcomes for which the difference is negative is 15.\nThe probability that the result from subtracting the number on Samâs roll from the number on Rubyâs roll is negative is\n\\(\\frac{15}{36}=\\frac{5}{12}\\)\n.\nSolution 2\nRuby and Sam each have 6 possible outcomes when they roll the dice, and so the total number of possible outcomes is\n\\(6\\times6=36\\)\n.\nOf these 36 possible outcomes, there are 6 outcomes in which Sam and Ruby each roll the same number and thus the difference between the numbers rolled is 0.\nFor the remaining\n\\(36-6=30\\)\npossible outcomes, it is equally probable that the number on Rubyâs roll is greater than the number on Samâs roll as it is that the number on Samâs roll is greater than the number on Rubyâs roll.\nThat is, one half of these 30, or 15 possible outcomes have a result that is negative and 15 have a result that is positive.\nTherefore, the probability that the result from subtracting the number on Samâs roll from the number on Rubyâs roll is negative is\n\\(\\frac{15}{36}=\\frac{5}{12}\\)\n."
+    },
+    {
+      "number": 21,
+      "question": "When evaluated, the sum of the digits of the integer equal to 102021−2021 is",
+      "choices": {
+        "A": "18194",
+        "B": "18176",
+        "C": "18167",
+        "D": "18153",
+        "E": "18185"
+      },
+      "answer": "E",
+      "explanation": "If\n\\(n\\)\nis a positive integer,\n\\(10^n\\)\nis equal to 1 followed by\n\\(n\\)\nzeros, when evaluated.\nFor example,\n\\(10^4=10\\,000\\)\nand\n\\(10^{2021}\\)\nis equal to\n\\(1\\underbrace{00...0}\\)\n.\n2021 0s\nThe result of adding 1 to the positive integer consisting of only\n\\(n\\)\n9s is\n\\(10^n\\)\n.\nFor example,\n\\(1+9999=10\\,000=10^4\\)\nand\n\\(1+\\underbrace{99...9}=1\\underbrace{00...0}=10^{2021}\\)\n.\n2021 9s\n2021 0s\nLet\n\\(S\\)\nbe the integer equal to\n\\(10^{2021}-2021\\)\n.\nSince\n\\(10^{2021}=1+\\underbrace{99...9}\\)\n, then\n\\(S=1+\\underbrace{99...9}-2021=\\underbrace{99...9}-2020=\\underbrace{99...9}7979\\)\n.\n2021 9s\n2021 9s\n2021 9s\n2017 9s\nThe sum of the digits of the integer equal to\n\\(10^{2021}-2021\\)\nis\n\\(2019\\times9+2\\times7=18\\,185\\)\n."
+    },
+    {
+      "number": 22,
+      "question": "The prime numbers 23 and 29 are consecutive prime numbers since 29 is the smallest\nprime number that is greater than the prime number 23. How many positive integers\nless than 900 can be written as a product of two or more consecutive prime numbers?",
+      "choices": {
+        "A": "14",
+        "B": "13",
+        "C": "11",
+        "D": "12",
+        "E": "15"
+      },
+      "answer": "A",
+      "explanation": "We begin by listing the prime numbers up to and including 31.\nWe choose to end the list at 31 since\n\\(30\\times30=900\\)\nand so\n\\(31\\times37\\)\nis greater than 900.\nThis list of prime numbers is\n\\[2,3,5,7,11,13,17,19,23,29,31\\]\nConsidering consecutive pairs of prime numbers from the list above, we get 10 positive integers less than 900 that can be written as a product of two consecutive prime numbers. These are\n\\[\\begin{aligned}\n2\\times3&=6 \\\\\n3\\times5&=15 \\\\\n5\\times7&=35 \\\\\n7\\times11&=77 \\\\\n11\\times13&=143 \\\\\n13\\times17&=221 \\\\\n17\\times19&=323 \\\\\n19\\times23&=437 \\\\\n23\\times29&=667 \\\\\n29\\times31&=899\n\\end{aligned}\\]\nThere are 3 positive integers less than 900 that can be written as a product of three consecutive prime numbers. These are\n\\[\\begin{aligned}\n2\\times3\\times5& =30 \\\\\n3\\times5\\times7&=105 \\\\\n5\\times7\\times11&=385 \\end{aligned}\\]\nSince each positive integer greater than 1 is either a prime number or can be written as a unique product of prime numbers, it must be that these 3 numbers, 30, 105, 385, are different than those obtained from a product of two consecutive prime numbers. (Alternatively, we could check that 30, 105 and 385 do not appear in the previous list.)\nFurther, we note that the next smallest positive integer that can be written as a product of three consecutive prime numbers is\n\\(7\\times11\\times13=1001\\)\nwhich is greater than 900.\nExactly one positive integer less than 900 can be written as a product of four consecutive prime numbers. This number is\n\\[2\\times3\\times5\\times7=210\\]\nThe next smallest positive integer that can be written as a product of four consecutive prime numbers is\n\\(3\\times5\\times7\\times11=1155\\)\nwhich is greater than 900.\nThere are no positive integers that can be written as a product of five or more consecutive prime numbers since\n\\(2\\times3\\times5\\times7\\times11=2310\\)\nwhich is greater than 900.\nIn total, the number of positive integers less than 900 that can be written as a product of two or more consecutive prime numbers is\n\\(10+3+1=14\\)\n."
+    },
+    {
+      "number": 23,
+      "question": "A dog’s leash is 4 m long and is attached to the corner of\n2 m\na 2 m × 2 m square doghouse at C, as shown. The dog is\nattached to the other end of the leash, at D. What is the 2 m\narea outside of the doghouse in which the dog can play? m\n4 C",
+      "choices": {
+        "A": "14π m2",
+        "B": "16π m2",
+        "C": "20π m2",
+        "D": "15π m2",
+        "E": "24π m2 D"
+      },
+      "answer": "A",
+      "explanation": "We begin by labelling some additional points as shown.\nWith the leash extended the full 4 m, the dog can reach points\n\\(A\\)\n,\n\\(B\\)\nand\n\\(D\\)\nwhere\n\\(AC=BC=DC=4\\)\nm and thus the dog is able to play anywhere inside the shaded area shown.\nThe doghouse\n\\(EFGC\\)\nis a square and so\n\\(\\angle ECG=90\\degree\\)\n.\nTherefore, the shaded figure is\n\\(\\frac34\\)\nof a circle centred at\n\\(C\\)\n, has radius\n\\(CD=4\\)\nm, and thus has area\n\\(\\frac34\\pi(4\\mbox{ m})^2=12\\pi\\)\nm\n\\(^2\\)\n.\nThere is additional area outside the doghouse in which the dog can play, as shaded in the diagram.\nSince\n\\(AC=4\\)\nm and\n\\(EC=2\\)\nm, then\n\\(AE=2\\)\nm. Since\n\\(EC+EF=2 \\textrm{ m}+2 \\textrm{ m}=4\\)\nm, the length of the leash, then the dog can reach\n\\(F\\)\n.\nSimilarly,\n\\(BG=2\\)\nm and\n\\(GC+GF=2 \\textrm{ m}+2 \\textrm{ m}=4\\)\nm, the length of the leash, and so the dog can also reach\n\\(F\\)\nby travelling around sides\n\\(GC\\)\nand\n\\(GF\\)\nof the doghouse.\nSince\n\\(\\angle AEF=\\angle FGB=90\\degree\\)\n, then each of these two shaded figures is\n\\(\\frac14\\)\nof a circle (centred at\n\\(E\\)\nand\n\\(G\\)\nrespectively), has radius 2 m, and thus each has area\n\\(\\frac14\\pi(2)^2=\\pi\\)\nm\n\\(^2\\)\n. (For example, when the dog is above and to the right of\n\\(E\\)\n, it can stretch to at most 2 m of rope and so can form a quarter circle of radius 2 m coming from\n\\(E\\)\n.)\nThe area outside of the doghouse in which the dog can play is\n\\(12\\pi \\textrm{ m}^2+2\\times\\pi\\textrm{ m}^2=14\\pi\\)\nm\n\\(^{2}\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "Jonas builds a large n×n×n cube using 1×1×1 cubes\neach having the net shown. What is the smallest value 1\nof n for which the sum of the exterior faces of the\n2 0 1 0\nn×n×n cube can be greater than 1500?",
+      "choices": {
+        "A": "9",
+        "B": "11",
+        "C": "12 2",
+        "D": "13",
+        "E": "16"
+      },
+      "answer": "D",
+      "explanation": "Let the sum of the numbers on the exterior faces of the\n\\(n\\times n\\times n\\)\ncube be\n\\(S\\)\n.\nTo determine the smallest value of\n\\(n\\)\nfor which\n\\(S>1500\\)\n, we choose to position the\n\\(1\\times1\\times1\\)\ncubes within the large cube in such a way that\n\\(S\\)\nis as large as possible.\nThe\n\\(1\\times1\\times1\\)\ncubes which contribute to the numbers on the exterior faces of the large cube can be classified as one of three types.\nWe call these three types: corner, edge and inside.\nIn the portion of the large\n\\(n\\times n\\times n\\)\ncube shown in the diagram below, each of these three types is shown.\nA\ncorner cube\nis shown in Figure 1. These are cubes that appear in one of the âcornersâ of the large cube and so there are 8 such corner cubes.\nAn\nedge cube\nis shown in Figure 2. These are cubes that appear along the edges but not in the corners of the large cube.\nA cube has 12 edges and each edge of the large cube contains\n\\(n-2\\)\nedge cubes, and so there are\n\\(12 \\times (n-2)\\)\nsuch cubes.\nAn\ninside cube\nis shown in Figure 3. These are the remaining cubes that contribute to the numbers on the exterior faces of the large cube.\nA cube has 6 faces and each face of the large cube contains\n\\((n-2)\\times(n-2)\\)\ninside cubes, and so there are\n\\(6\\times(n-2)^2\\)\nsuch cubes.\nEach corner cube has 3 faces which contribute to\n\\(S\\)\n.\nFor\n\\(S\\)\nto be as large as possible, the\n\\(1\\times1\\times1\\)\ncube must be positioned in such a way that the sum of the 3 external faces is as large as possible.\nWe may determine from the given net that the three faces meeting at a vertex of the\n\\(1\\times1\\times1\\)\ncube may contain the numbers:\n\\(-1,0,1\\)\nor\n\\(-1,2,0\\)\nor\n\\(-2,2,0\\)\nor\n\\(-2,1,0\\)\n.\nThe sums of these three faces are\n\\(0,1,0\\)\n, and\n\\(-1\\)\nrespectively.\nTo make\n\\(S\\)\nas large as possible, we choose to place each corner cube so that the numbers appearing on the exterior faces of the large cube are\n\\(-1,2\\)\nand 0, and thus have the largest possible sum of 1.\nTherefore, the 8 corner cubes contribute\n\\(8\\times1 =8\\)\nto\n\\(S\\)\n.\nEach edge cube has 2 faces which contribute to\n\\(S\\)\n. For\n\\(S\\)\nto be as large as possible, the\n\\(1\\times1\\times1\\)\ncube must be positioned in such a way that the sum of the 2 external faces is as large as possible.\nWe may determine from the given net that two faces which share an edge of the\n\\(1\\times1\\times1\\)\ncube contain the numbers:\n\\(-1,0\\)\nor\n\\(-1,2\\)\nor\n\\(-1,1\\)\nor\n\\(2,0\\)\nor\n\\(1,0\\)\nor\n\\(-2,0\\)\nor\n\\(-2,1\\)\nor\n\\(-2,2\\)\n.\nThe sums of these two adjacent faces are\n\\(-1,1,0,2,1,-2,-1\\)\n, and\n\\(0\\)\nrespectively.\nTo make\n\\(S\\)\nas large as possible, we choose to place each edge cube so that the numbers appearing on the exterior faces of the large cube are 2 and 0, and thus have the largest possible sum of 2.\nTherefore, the\n\\(12\\times(n-2)\\)\nedge cubes contribute\n\\(2\\times12\\times(n-2)\\)\nor\n\\(24\\times(n-2)\\)\nto\n\\(S\\)\n.\nFinally, each inside cube has 1 face which contributes to\n\\(S\\)\n. For\n\\(S\\)\nto be as large as possible, we position each of these cubes so that 2 will appear on this face (since 2 is the largest number in the given net).\nThus, the\n\\(6\\times(n-2)^2\\)\ninside cubes contribute\n\\(2\\times6\\times(n-2)^2\\)\nor\n\\(12\\times(n-2)^2\\)\nto\n\\(S\\)\n.\nIn total, we get\n\\(S=8+24\\times(n-2)+12\\times(n-2)^2\\)\n.\nWe want the smallest value of\n\\(n\\)\nfor which\n\\(S>1500\\)\nor\n\\(8+24\\times(n-2)+12\\times(n-2)^2>1500\\)\n.\nUsing trial and error with the given answers, we get the following:\nWhen\n\\(n=9\\)\n,\n\\(S=8+24\\times(n-2)+12\\times(n-2)^2=8+24\\times7+12\\times7^2=764\\)\nwhich is less than 1500.\nWhen\n\\(n=11\\)\n,\n\\(S=8+24\\times9+12\\times9^2=1196\\)\nwhich is less than 1500.\nWhen\n\\(n=12\\)\n,\n\\(S=8+24\\times10+12\\times10^2=1448\\)\nwhich is less than 1500.\nWhen\n\\(n=13\\)\n,\n\\(S=8+24\\times11+12\\times11^2=1724\\)\nwhich is greater than 1500.\nThe smallest value of\n\\(n\\)\nfor which the sum of the exterior faces of the\n\\(n\\times n\\times n\\)\ncube is greater than 1500 is 13."
+    },
+    {
+      "number": 25,
+      "question": "Square PQRS has sides of length 8. It is split into four rectangular regions by two\nline segments, one parallel to PQ and another parallel to QR. There are N ways in\nwhichtheselinescanbedrawnsothattheareaofeachofthefourrectangularregions\nis a positive integer. What is the remainder when N2 is divided by 100?",
+      "choices": {
+        "A": "9",
+        "B": "61",
+        "C": "1",
+        "D": "41",
+        "E": "36"
+      },
+      "answer": null,
+      "explanation": null
+    }
+  ]
+}

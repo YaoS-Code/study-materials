@@ -1,0 +1,331 @@
+{
+  "year": 2023,
+  "grade": 7,
+  "problems": [
+    {
+      "number": 1,
+      "question": "Kiyana gives half of her 24 grapes to a friend. How many grapes does she give away?",
+      "choices": {
+        "A": "2",
+        "B": "4",
+        "C": "6",
+        "D": "12",
+        "E": "48"
+      },
+      "answer": "D",
+      "explanation": "Half of 24 is\n\\(24\\div2=12\\)\n.\nKiyana gives her friend 12 grapes."
+    },
+    {
+      "number": 2,
+      "question": "Based on the graph shown, which day of the week had\nthe highest temperature?",
+      "choices": {
+        "A": "Tuesday",
+        "B": "Thursday",
+        "C": "Friday",
+        "D": "Saturday",
+        "E": "Sunday\n)\nC˚(\nerutarepmeT\nDaily Temperature\n20\n10\n0\nMon Tue WedThu Fri Sat Sun\nDay of the Week"
+      },
+      "answer": "C",
+      "explanation": "Reading from the graph, Friday had the highest temperature."
+    },
+    {
+      "number": 3,
+      "question": "At a local farm, strawberries are sold at $16.50 for each basket. What is the cost to\nbuy 4 baskets of strawberries?",
+      "choices": {
+        "A": "$64.00",
+        "B": "$66.00",
+        "C": "$64.50",
+        "D": "$65.50",
+        "E": "$65.00"
+      },
+      "answer": "B",
+      "explanation": "At a cost of $16.50 a basket, the cost to buy 4 baskets of\nstrawberries is\n\\(4\\times\\$16.50=\\$66.00\\)\n."
+    },
+    {
+      "number": 4,
+      "question": "The temperature last night was −5◦C. It is now 3◦C. How many degrees warmer is\nit now?",
+      "choices": {
+        "A": "8◦C",
+        "B": "3◦C",
+        "C": "2◦C",
+        "D": "13◦C",
+        "E": "5◦C"
+      },
+      "answer": "A",
+      "explanation": "The difference between\n\\(3\\)\nand\n\\(-5\\)\nis\n\\(3-(-5)=3+5=8\\)\n. Therefore, it is now\n\\(8\\)\nâ warmer."
+    },
+    {
+      "number": 5,
+      "question": "Sarah multiplied an integer by itself. Which of the following could be the result?",
+      "choices": {
+        "A": "32",
+        "B": "33",
+        "C": "34",
+        "D": "35",
+        "E": "36"
+      },
+      "answer": "E",
+      "explanation": "Since\n\\(5\\times5=25\\)\nand each\nof the given answers is greater than 25, then the integer that Sarah\nmultiplied by itself must have been greater than 5.\nFurther,\n\\(6\\times6=36\\)\nand each of\nthe given answers is less than or equal to 36.\nThus, of the given answers, only 36 could be the result of multiplying\nan integer by itself.\nAlternatively, we may have noted that the result of multiplying an\ninteger by itself is a perfect square, and of the answers given, 36 is\nthe only perfect square."
+    },
+    {
+      "number": 6,
+      "question": "Inthefigureshown,PQRS hasthreesidesofequallength\nand SR = 16 cm. If the perimeter of PQRS is 40 cm, P Q\nthen the length of PQ is",
+      "choices": {
+        "A": "6 cm",
+        "B": "7 cm",
+        "C": "8 cm\nS 16 cm R",
+        "D": "9 cm",
+        "E": "10 cm"
+      },
+      "answer": "C",
+      "explanation": "Since the perimeter of\n\\(PQRS\\)\nis 40 cm and\n\\(SR=16\\)\ncm, then the\ncombined length of the remaining three sides is\n\\(40 \\text{ cm}-16 \\text{ cm}=24\\)\ncm.\nEach of the remaining three sides is equal in length, and so\n\\(PQ=\\dfrac{24 \\text{ cm}}{3}=8\\)\ncm."
+    },
+    {
+      "number": 7,
+      "question": "Which of the following is equal to a whole number?",
+      "choices": {
+        "A": "52",
+        "B": "52",
+        "C": "52",
+        "D": "52",
+        "E": "52\n5 7 4 3 6"
+      },
+      "answer": "C",
+      "explanation": "Dividing 52 by each of the given denominators, we get that\n\\(\\dfrac{52}{4}=13\\)\nis the only whole\nnumber."
+    },
+    {
+      "number": 8,
+      "question": "A circle has a radius of 4 cm. A line segment joins two points on the circle. What is\nthe greatest possible length of the line segment?",
+      "choices": {
+        "A": "10 cm",
+        "B": "8 cm",
+        "C": "4 cm",
+        "D": "12 cm",
+        "E": "6 cm"
+      },
+      "answer": "B",
+      "explanation": "The line segment with greatest length that joins two points on a\ncircle is a diameter of the circle. Since the circle has a radius of 4\ncm, then its diameter has length\n\\(2\\times4\n\\text{ cm}=8\\)\ncm, and so the greatest possible length of the\nline segment is 8 cm."
+    },
+    {
+      "number": 9,
+      "question": "An integer is randomly chosen from the list 10, 11, 12, 13, 14, 15, 16, 17, 18, 19.\nWhat is the probability that the chosen integer is even?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7\n10 10 10 10 10\nGrade 7"
+      },
+      "answer": "C",
+      "explanation": "The number of integers in the list is 10. Of these integers, 5\nare even (they are 10, 12, 14, 16, and 18). Thus, the probability that\nthe chosen integer is even is\n\\(\\dfrac{5}{10}\\)\n."
+    },
+    {
+      "number": 10,
+      "question": "The grocery receipt shows the cost of three items before\ntax is added. When a 5% tax is added to the cost of the Sponge $4.20\nitems, what is the total cost for the three items? Shampoo $7.60",
+      "choices": {
+        "A": "$15.16",
+        "B": "$15.08",
+        "C": "$15.22 Soap $3.20",
+        "D": "$15.75",
+        "E": "$15.38\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "D",
+      "explanation": "Before adding tax, the combined cost of the three items is\n\\(\\$4.20+\\$7.60+\\$3.20=\\$15.00\\)\n.\nThe 5% tax on $15.00 is\n\\(0.05\\times\n\\$15.00=\\$0.75\\)\n, and so the total cost of the three items, after\ntax is added, is\n\\(\\$15.00+\\$0.75=\\$15.75\\)\n.\nNote that we could have calculated the 5% tax on each individual item,\nhowever doing so is less efficient than calculating tax on the $15.00\ntotal."
+    },
+    {
+      "number": 11,
+      "question": "In the diagram, BCD is a straight line segment. The\nmeasure of ∠ABC is A",
+      "choices": {
+        "A": "35◦",
+        "B": "40◦",
+        "C": "60◦\n35°",
+        "D": "75◦",
+        "E": "45◦\n75°\nD C B"
+      },
+      "answer": "B",
+      "explanation": "Since\n\\(BCD\\)\nis a straight line\nsegment, then\n\\(\\angle BCD\n=180\\degree\\)\n.\nTherefore,\n\\(\\angle ACB =\\angle BCD-\\angle\nACD=180\\degree-75\\degree=105\\degree\\)\n.\nSince the sum of the three angles in\n\\(\\triangle ABC\\)\nis\n\\(180\\degree\\)\n, then\n\\(\\angle\nABC=180\\degree-105\\degree-35\\degree=40\\degree\\)\n."
+    },
+    {
+      "number": 12,
+      "question": "Square WXYZ is divided into 100 small identical\nsquares. Some small squares are shaded and some are W Z\nunshaded,asshown. Howmanymoreofthesmallsquares\nneed to be shaded so that 75% of the area of WXYZ is\nshaded?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7 X Y"
+      },
+      "answer": "A",
+      "explanation": "Of the 100 small identical squares, 28 are presently unshaded,\nand so\n\\(100-28=72\\)\nare shaded.\nSo that 75% of the area of\n\\(WXYZ\\)\nis\nshaded, 75 of the 100 small squares must be shaded.\nTherefore,\n\\(75-72=3\\)\nmore of the\nsmall squares must be shaded."
+    },
+    {
+      "number": 13,
+      "question": "Inthediagram,thepoints(2,1),(4,1)and(2,5)arethree\nvertices of a rectangle. What are the coordinates of the y\nfourth vertex of the rectangle? (2,5)",
+      "choices": {
+        "A": "(5,2)",
+        "B": "(4,4)",
+        "C": "(1,5)",
+        "D": "(4,5)",
+        "E": "(2,4)\n(2,1) (4,1)\nx"
+      },
+      "answer": "D",
+      "explanation": "Suppose we call the unknown vertex\n\\(V\\)\n.\nThe side of the rectangle joining the points\n\\((2,1)\\)\nand\n\\((2,5)\\)\nis vertical, and so the opposite\nside of the rectangle (the side joining\n\\((4,1)\\)\nto\n\\(V\\)\n) must also be vertical.\nThis means that\n\\(V\\)\nhas the same\n\\(x\\)\n-coordinate as\n\\((4,1)\\)\n, which is 4.\nSimilarly, the side of the rectangle joining the points\n\\((2,1)\\)\nand\n\\((4,1)\\)\nis horizontal, and so the opposite\nside of the rectangle (the side joining\n\\((2,5)\\)\nto\n\\(V\\)\n) must also be horizontal.\nThis means that\n\\(V\\)\nhas the same\n\\(y\\)\n-coordinate as\n\\((2,5)\\)\n, which is 5.\nTherefore, the coordinates of the fourth vertex of the rectangle are\n\\((4,5)\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "The sum of two different prime numbers is 10. The product of these two numbers is",
+      "choices": {
+        "A": "24",
+        "B": "16",
+        "C": "4",
+        "D": "21",
+        "E": "9"
+      },
+      "answer": "D",
+      "explanation": "The prime numbers that are less than 10 are\n\\(2,3,5\\)\n, and 7.\nThus, the only two different prime numbers whose sum is 10 are 3 and\n7.\nThe product of these two numbers is\n\\(3\\times7=21\\)\n."
+    },
+    {
+      "number": 15,
+      "question": "Supposenisanumbersuchthatthemean(average)ofthelistofnumbers2,9,4,n,2n\nis equal to 6. What is the value of n?",
+      "choices": {
+        "A": "9",
+        "B": "12",
+        "C": "10",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "D",
+      "explanation": "The given list,\n\\(2,9,4,n,2n\\)\ncontains 5 numbers.\nThe average of these 5 numbers is 6, and so the sum of the 5 numbers is\n\\(5\\times 6=30\\)\n.\nThat is,\n\\(2+9+4+n+2n=30\\)\nor\n\\(15+3n=30\\)\n, and so\n\\(3n=15\\)\nor\n\\(n=5\\)\n."
+    },
+    {
+      "number": 16,
+      "question": "Each number from 1 to 6 replaces one of the letters P,Q,R,S,T, and U. The sum of\nP and Q is 5 and the difference between R and S is 5. If T is greater than U, what\nnumber replaces the letter T?",
+      "choices": {
+        "A": "4",
+        "B": "6",
+        "C": "2",
+        "D": "3",
+        "E": "5"
+      },
+      "answer": "E",
+      "explanation": "The sum of\n\\(P\\)\nand\n\\(Q\\)\nis equal to 5, and so\n\\(P\\)\nand\n\\(Q\\)\nare (in some order) either equal to 1\nand 4, or they are equal to 2 and 3.\nThe difference between\n\\(R\\)\nand\n\\(S\\)\nis equal to 5, and so\n\\(R\\)\nand\n\\(S\\)\nmust be (in some order) equal to 1 and\n6.\nSince\n\\(R\\)\nand\n\\(S\\)\nare equal to 1 and 6, then neither\n\\(P\\)\nnor\n\\(Q\\)\ncan be 1, which means that\n\\(P\\)\nandÂ\n\\(Q\\)\ncannot be equal to 1 and 4, and so they\nmust be equal to 2 and 3.\nThe only numbers from 1 to 6 not accounted for are 4 and 5.\nSince\n\\(T\\)\nis greater than\n\\(U\\)\n, then the number that replaces\n\\(T\\)\nis 5."
+    },
+    {
+      "number": 17,
+      "question": "In the diagram, (cid:52)ABC is a right-angled isosceles\ntriangle. D is the midpoint of BC and E is the midpoint A\nof AB. If AB = BC = 24 cm, what is the area of\n(cid:52)AED?\nE",
+      "choices": {
+        "A": "48 cm2",
+        "B": "36 cm2",
+        "C": "72 cm2",
+        "D": "9 cm2",
+        "E": "54 cm2\nB D C\nGrade 7"
+      },
+      "answer": "C",
+      "explanation": "Solution 1\nThe area of\n\\(\\triangle AED\\)\nis\nequal to one-half its base times its height.\nSuppose the base of\n\\(\\triangle AED\\)\nis\n\\(AE\\)\n, then its height is\n\\(BD\\)\n(\n\\(AE\\)\nis perpendicular to\n\\(BD\\)\n).\nSince\n\\(AB=BC=24\\)\ncm and\n\\(E\\)\nand\n\\(D\\)\nare the midpoints of their respective\nsides, then\n\\(AE=12\\)\ncm and\n\\(BD=12\\)\ncm.\nThus, the area of\n\\(\\triangle AED\\)\nis\n\\(\\frac12\\times12\\text{ cm}\\times12\\text{\ncm}=72 \\text{ cm}^2\\)\n.\nSolution 2\nThe area of\n\\(\\triangle AED\\)\nis\nequal to the area of\n\\(\\triangle ABD\\)\nminus the area of\n\\(\\triangle\nEBD\\)\n.\nSuppose the base of\n\\(\\triangle EBD\\)\nis\n\\(BD\\)\n, then its height is\n\\(EB\\)\n.\nSince\n\\(AB=BC=24\\)\ncm and\n\\(E\\)\nand\n\\(D\\)\nare the midpoints of their respective\nsides, then\n\\(EB=12\\)\ncm and\n\\(BD=12\\)\ncm.\nThus, the area of\n\\(\\triangle EBD\\)\nis\n\\(\\frac12\\times12\\text{ cm}\\times12\\text{\ncm}=72 \\text{ cm}^2\\)\n.\nThe area of\n\\(\\triangle ABD\\)\nis\nequal to\n\\(\\frac12\\times BD\\times\nAB=\\frac12\\times 12\\text{ cm} \\times 24\\text{ cm}=144\\text{\ncm}^2\\)\n.\nThus, the area of\n\\(\\triangle AED\\)\nis\n\\(144\\text{ cm}^2-72\\text{ cm}^2=72\\text{\ncm}^2\\)\n."
+    },
+    {
+      "number": 18,
+      "question": "A closed rectangular prism with height 8 cm is standing\non a face with dimensions 2 cm by 5 cm. The prism\ncontains water with a depth of 6 cm, as shown. When\nthe prism is tipped so that it stands on a face with the 6 cm\n8 cm\ngreatest area, the depth of the water is",
+      "choices": {
+        "A": "0.75 cm",
+        "B": "1 cm",
+        "C": "1.25 cm\n5 cm\n2 cm",
+        "D": "1.5 cm",
+        "E": "1.75 cm"
+      },
+      "answer": "D",
+      "explanation": "The water is in the shape of a rectangular prism with a 2 cm by 5\ncm base and depth 6 cm.\nTherefore, the volume of water is\n\\(2 \\text{\ncm} \\times 5 \\text{ cm} \\times 6\\text{ cm} = 60\\text{\ncm}^3\\)\n.\nA face of the prism having the greatest area has dimensions 5 cm by 8\ncm.\nWhen the prism is tipped so that it stands on a 5 cm by 8 cm face, the\nwater is once again in the shape of a rectangular prism with a 5 cm by 8\ncm base and unknown depth.\nSuppose that after the prism is tipped, the waterâs depth is\n\\(d\\)\ncm.\nSince the volume of water is still\n\\(60\\text{\ncm}^3\\)\nwhen the prism is tipped, then\n\\(5 \\text{ cm} \\times 8 \\text{ cm} \\times d\\text{\ncm} = 60\\text{ cm}^3\\)\nor\n\\(40d\\text{\ncm}^3 = 60\\text{ cm}^3\\)\n, and so\n\\(d=\\dfrac{60}{40}=\\dfrac32\\)\n.\nWhen the prism is tipped so that it stands on a face with the greatest\narea, the depth of the water is\n\\(\\dfrac32\n\\text{ cm}=1.5\\)\ncm."
+    },
+    {
+      "number": 19,
+      "question": "Two standard dice are rolled. The product of the two numbers rolled is calculated.\nWhat is the probability that the ones digit of this product is 0?",
+      "choices": {
+        "A": "11",
+        "B": "2",
+        "C": "1",
+        "D": "1",
+        "E": "5\n36 9 36 6 36\na 2"
+      },
+      "answer": "D",
+      "explanation": "Solution 1\nWe begin by completing a table in which the ones digit of each\npossible product is listed.\nFor example, when the number on the first die is 3 and the number on the\nsecond die is 6, the entry in the table is 8 since\n\\(3\\times6=18\\)\nand the ones digit of 18 is\n8.\n\\(\\times\\)\nNumber on the second die\n1\n2\n3\n4\n5\n6\nNumber on the First Die\n1\n1\n2\n3\n4\n5\n6\n2\n2\n4\n6\n8\n0\n2\n3\n3\n6\n9\n2\n5\n8\n4\n4\n8\n2\n6\n0\n4\n5\n5\n0\n5\n0\n5\n0\n6\n6\n2\n8\n4\n0\n6\nOf the 36 possible outcomes in the table above, 6 outcomes have a\nones digit that is equal to 0.\nThus, the probability that the ones digit of the product is 0 is\n\\(\\dfrac{6}{36}=\\dfrac{1}{6}\\)\n.\nSolution 2\nSince the ones digit of the product is 0, then the product is\ndivisible by 5 and is even.\nSince the possible numbers in the product are 1, 2, 3, 4, 5, 6, then one\nof the numbers rolled must be 5.\nSince the product is even (and 5 is not), then the other number rolled\nmust be one of the three even numbers, namely 2, 4, 6.\nThus, the possible pairs of numbers that can be rolled to give a product\nwhose ones digit is 0, are\n\\((5,2)\\)\n,\n\\((5,4)\\)\n,\n\\((5,6)\\)\nor\n\\((2,5)\\)\n,\n\\((4,5)\\)\n,\n\\((6,5)\\)\n. (We note that the first number in\nthe ordered pair represents the first number rolled, while the second\nnumber in the pair is the second number rolled.)\nSince there are 6 possible rolls for each of the two dice, then there\nare\n\\(6\\times6=36\\)\npossible ordered\npairs representing all possible outcomes.\nSince 6 of these ordered pairs represent a product whose ones digit is\n0, then the required probability is\n\\(\\dfrac{6}{36}=\\dfrac{1}{6}\\)\n."
+    },
+    {
+      "number": 20,
+      "question": "How many pairs of positive integers a and b satisfy the equation + = 1?\n7 b",
+      "choices": {
+        "A": "4",
+        "B": "1",
+        "C": "0",
+        "D": "5",
+        "E": "2\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "E",
+      "explanation": "Since\n\\(a\\)\nand\n\\(b\\)\nare positive integers, then each of\n\\(\\dfrac{a}{7}\\)\nand\n\\(\\dfrac{2}{b}\\)\nis greater than 0.\nThe sum of\n\\(\\dfrac{a}{7}\\)\nand\n\\(\\dfrac{2}{b}\\)\nis equal to 1, and so each\nis less than 1.\nSince\n\\(\\dfrac{a}{7}\\)\nis greater than\n0 and less than 1, then the possible values of\n\\(a\\)\nare\n\\(1,2,3,4,5,6\\)\n.\nBy substituting each of these values for\n\\(a\\)\ninto the equation one at a time, we can\ndetermine if there is a positive integer value of\n\\(b\\)\nfor which the equation is true.\nSubstituting\n\\(a=1\\)\n, we get\n\\(\\dfrac{1}{7}+\\dfrac{2}{b}=1\\)\nor\n\\(\\dfrac{2}{b}=1-\\dfrac{1}{7}\\)\n, and so\n\\(\\dfrac{2}{b}=\\dfrac{6}{7}\\)\n.\nSince\n\\(\\dfrac{2}{b}=\\dfrac{6}{7}\\)\n,\nwe can multiply the numerator and denominator of the first fraction by 3\n(which is\n\\(6\\div2\\)\n) to get\n\\(\\dfrac{6}{3b}=\\dfrac{6}{7}\\)\n.\nThis gives\n\\(3b=7\\)\nwhich does not\nhave an integer solution (\n\\(b=\\dfrac73\\)\n).\nThus when\n\\(a=1\\)\n, there is no positive\ninteger value of\n\\(b\\)\nthat satisfies\nthe equation.\nSubstituting\n\\(a=2\\)\n, we get\n\\(\\dfrac{2}{7}+\\dfrac{2}{b}=1\\)\nor\n\\(\\dfrac{2}{b}=1-\\dfrac{2}{7}\\)\n, and so\n\\(\\dfrac{2}{b}=\\dfrac{5}{7}\\)\n.\nSince\n\\(\\dfrac{2}{b}=\\dfrac{5}{7}\\)\n, we\ncan multiply the numerator and denominator of the first fraction by 5,\nand the numerator and denominator of the second fraction by 2 to get\n\\(\\dfrac{10}{5b}=\\dfrac{10}{14}\\)\n.\nThis gives\n\\(5b=14\\)\nwhich does not\nhave an integer solution.\nThus when\n\\(a=2\\)\n, there is no positive\ninteger value of\n\\(b\\)\nthat satisfies\nthe equation.\nSubstituting\n\\(a=3\\)\n, we get\n\\(\\dfrac{3}{7}+\\dfrac{2}{b}=1\\)\nor\n\\(\\dfrac{2}{b}=1-\\dfrac{3}{7}\\)\n, and so\n\\(\\dfrac{2}{b}=\\dfrac{4}{7}\\)\n.\nSince\n\\(\\dfrac{2}{b}=\\dfrac{4}{7}\\)\n, we\ncan multiply the numerator and denominator of the first fraction by 2 to\nget\n\\(\\dfrac{4}{2b}=\\dfrac{4}{7}\\)\n.\nThis gives\n\\(2b=7\\)\nwhich does not have\nan integer solution. Thus when\n\\(a=3\\)\n,\nthere is no positive integer value of\n\\(b\\)\nthat satisfies the equation.\nSubstituting\n\\(a=4\\)\nand\nsimplifying, we get\n\\(\\dfrac{2}{b}=\\dfrac{3}{7}\\)\n.\nSince\n\\(\\dfrac{2}{b}=\\dfrac{3}{7}\\)\n, we\ncan multiply the numerator and denominator of the first fraction by 3,\nand the numerator and denominator of the second fraction by 2 to get\n\\(\\dfrac{6}{3b}=\\dfrac{6}{14}\\)\n.\nThis gives\n\\(3b=14\\)\nwhich does not\nhave an integer solution.\nThus when\n\\(a=4\\)\n, there is no\npositive integer value of\n\\(b\\)\nthat\nsatisfies the equation.\nSubstituting\n\\(a=5\\)\nand\nsimplifying, we get\n\\(\\dfrac{2}{b}=\\dfrac{2}{7}\\)\n.\nSince the numerators are equal, then the denominators must be equal, and\nso\n\\(b=7\\)\nsatisfies the equation.\nFinally, substituting\n\\(a=6\\)\nand\nsimplifying, we get\n\\(\\dfrac{2}{b}=\\dfrac{1}{7}\\)\n.\nSince\n\\(\\dfrac{2}{b}=\\dfrac{1}{7}\\)\n, we\ncan multiply the numerator and denominator of the second fraction by 2\nto get\n\\(\\dfrac{2}{b}=\\dfrac{2}{14}\\)\n,\nand so\n\\(b=14\\)\n.\nThus, there are two pairs of positive integers\n\\(a\\)\nand\n\\(b\\)\nthat satisfy the given equation:\n\\(a=5, b=7\\)\nand\n\\(a=6, b=14\\)\n."
+    },
+    {
+      "number": 21,
+      "question": "Eight-sided polygon ABCDEFGH has integer side\nlengths. It can be divided into a rectangle and a square, A B\nas shown. The area of the square is greater than the area\nG H\nof the rectangle. The product of the two areas is equal\nto 98. Which of the following could be the perimeter of F E\nABCDEFGH?",
+      "choices": {
+        "A": "51",
+        "B": "32",
+        "C": "44\nD C",
+        "D": "34",
+        "E": "33"
+      },
+      "answer": "B",
+      "explanation": "Since\n\\(ABCD\\)\nis a square and\nits side lengths are integers, then its area is equal to a perfect\nsquare.\nSince the product of the areas of\n\\(ABCD\\)\nand\n\\(EFGH\\)\n(the rectangle) is equal to 98, then\nthe area of\n\\(ABCD\\)\nis a divisor of\n98.\nThe positive divisors of 98 are 1, 2, 7, 14, 49, and 98.\nThere are exactly two divisors of 98 that are perfect squares, namely 1\nand 49.\nSince the area of\n\\(ABCD\\)\nis greater\nthan the area of\n\\(EFGH\\)\n, then the\narea of\n\\(ABCD\\)\nis 49, and so the area\nof\n\\(EFGH\\)\nis 2 (since\n\\(49\\times2=98\\)\n).\nSquare\n\\(ABCD\\)\nhas area 49, and so\n\\(AB=BC=CD=DA=7\\)\n.\nThe perimeter of\n\\(ABCDEFGH\\)\nis\nequal to\n\\[\\begin{align*}\n&AB+BC+CD+DE+EF+FG+GH+HA & \\\\\n= &7+7+7+DE+EF+EH+GH+HA & \\text{(since $EH=FG$)}\\\\\n= &21+DE+EH+HA+EF+GH & \\text{(reorganizing)}\\\\\n= &21+DA+EF+GH & \\text{(since $DE+EH+HA=DA$)}\\\\\n= &21+7+EF+GH & \\text{(since $DA=7$)}\\\\\n= &28+2\\times GH & \\text{(since $EF=GH$)}\\end{align*}\\]\nSince the side lengths are integers and the area of\n\\(EFGH\\)\nis 2, then either\n\\(GH=1\\)\n(and\n\\(FG=2\\)\n), or\n\\(GH=2\\)\n(and\n\\(FG=1\\)\n).\nIf\n\\(GH=1\\)\n, then the perimeter of\n\\(ABCDEFGH\\)\nis\n\\(28+2\\times1=30\\)\n.\nSince 30 is not given as a possible answer, then\n\\(GH=2\\)\nand the perimeter is\n\\(28+2\\times2=32\\)\n."
+    },
+    {
+      "number": 22,
+      "question": "A Gareth sequence is a sequence of numbers in which each number after the second\nis the non-negative difference between the two previous numbers. For example, if a\nGareth sequence begins 15,12, then\n• the third number in the sequence is 15−12 = 3,\n• the fourth number is 12−3 = 9,\n• the fifth number is 9−3 = 6,\nand so the resulting sequence is 15,12,3,9,6,.... If a Gareth sequence begins 10,8,\nwhat is the sum of the first 30 numbers in the sequence?",
+      "choices": {
+        "A": "40",
+        "B": "72",
+        "C": "34",
+        "D": "56",
+        "E": "64"
+      },
+      "answer": "E",
+      "explanation": "If a Gareth sequence begins 10, 8, then the 3rd number in the\nsequence is\n\\(10-8=2\\)\n, the 4th is\n\\(8-2=6\\)\n, the 5th is\n\\(6-2=4\\)\n, the 6th is\n\\(6-4=2\\)\n, the 7th is\n\\(4-2=2\\)\n, the 8th is\n\\(2-2=0\\)\n, the 9th is\n\\(2-0=2\\)\n, the 10th is\n\\(2-0=2\\)\n, and the 11th is\n\\(2-2=0\\)\n.\nThus, the resulting sequence is\n\\(10,8,2,6,4,2,2,0,2,2,0,\\dots\\)\n.\nThe first 5 numbers in the sequence are\n\\(10,8,2,6,4\\)\n, the next 3 numbers are\n\\(2,2,0\\)\n, and this block of 3 numbers\nappears to repeat.\nSince each new number added to the end of this sequence is determined by\nthe two previous numbers in the sequence, then this block of 3 numbers\nwill indeed continue to repeat. (That is, since the block repeats once,\nthen it will continue repeating.)\nThe first 30 numbers of the sequence begins with the first 5 numbers,\nfollowed by 8 blocks of\n\\(2,2,0\\)\n,\nfollowed by one additional 2 (since\n\\(5+8\\times 3+1=30\\)\n).\nThe sum of the first 5 numbers is\n\\(10+8+2+6+4=30\\)\n.\nThe sum of each repeating block is\n\\(2+2+0=4\\)\n, and so the sum of 8 such blocks\nis\n\\(8\\times 4=32\\)\n.\nThus, the sum of the first 30 numbers in the sequence is\n\\(30+32+2=64\\)\n."
+    },
+    {
+      "number": 23,
+      "question": "The digits from 1 to 9 are each used exactly once to write three one-digit integers\nand three two-digit integers. The one-digit integers are equal to the length, width\nand height of a rectangular prism. The two-digit integers are equal to the areas of\nthe faces of the same prism. What is the surface area of the rectangular prism?",
+      "choices": {
+        "A": "176",
+        "B": "184",
+        "C": "186",
+        "D": "198",
+        "E": "212\nGrade 7"
+      },
+      "answer": "D",
+      "explanation": "Suppose that the length, or the width, or the height of the\nrectangular prism is equal to 5.\nThe product of 5 with any of the remaining digits has a units (ones)\ndigit that is equal to 5 or it is equal to 0.\nThis means that if the length, or the width, or the height of the\nrectangular prism is equal toÂ 5, then at least one of the two-digit\nintegers (the area of a face) has a units digit that is equal to 5 or\n0.\nHowever, 0 is not a digit that can be used, and each digit from 1 to 9\nis used exactly once (that is, 5 cannot be used twice), and so it is not\npossible for one of the dimensions of the rectangular prism to equal\n5.\nThus, the digit 5 occurs in one of the two-digit integers (the area of a\nface).\nThe digit 5 cannot be the units digit of the area of a face, since this\nwould require that one of the dimensions be 5.\nTherefore, one of the areas of a face has a tens digit that is equal to\n5.\nThe two-digit integers with tens digit 5 that are equal to the product\nof two different one-digit integers (not equal to 5) are\n\\(54=6\\times 9\\)\nand\n\\(56=7\\times 8\\)\n.\nSuppose that two of the dimensions of the prism are 7 and 8, and so one\nof the areas is 56.\nIn this case, the digits\n\\(5,6,7\\)\n, and\n8 have been used, and so the digits\n\\(1,2,3,4\\)\n, and 9 remain.\nWhich of these digits is equal to the remaining dimension of the\nprism?\nIt cannot be 1 since the product of 1 and 7 does not give a two-digit\narea, nor does the product of 1 and 8.\nIt cannot be 2 since the product of 2 and 8 is 16 and the digit 6 has\nalready been used.\nIt cannot be 3 since\n\\(3\\times 7=21\\)\nand\n\\(3\\times 8=24\\)\n, and so the areas\nof two faces share the digit 2.\nIt cannot be 4 since\n\\(4\\times 7=28\\)\nand the digit 8 has already been used.\nFinally, it cannot be 9 since\n\\(9\\times7=63\\)\nand the digit 6 has already\nbeen used.\nTherefore, it is not possible for 7 and 8 to be the dimensions of the\nprism, and thus 6 and 9 must be two of the three dimensions.\nUsing a similar systematic check of the remaining digits, we determine\nthat 3 is the third dimension of the prism.\nThat is, when the dimensions of the prism are\n\\(3,6\\)\nand 9, the areas of the faces are\n\\(3\\times 6=18\\)\n,\n\\(3\\times 9=27\\)\n, and\n\\(6\\times9=54\\)\n, and we may confirm that each\nof the digits from 1 to 9 has been used exactly once.\nSince the areas of the faces are 18, 27 and 54, the surface area of the\nrectangular prism is\n\\(2\\times(18+27+54)\\)\nor\n\\(2\\times99=198\\)\n."
+    },
+    {
+      "number": 24,
+      "question": "A circle is divided into six equal sections. Each section is\nto be coloured with a single colour so that three sections red yellow\nare red, one is blue, one is green, and one is yellow. Two red green red blue\ncircles have the same colouring if one can be rotated to blue red green red\nmatch the other. In the diagram, Figure 1 and Figure 2 yellow red\nhave the same colouring, while Figure 1 and Figure 3 Figure 1 Figure 2\nhave different colourings. How many different colourings\nred\nare there for the circle?\ngreen red",
+      "choices": {
+        "A": "14",
+        "B": "12",
+        "C": "24\nred blue",
+        "D": "10",
+        "E": "20 yellow\nFigure 3"
+      },
+      "answer": "E",
+      "explanation": "Solution 1\nBegin by colouring the section at the top blue.\nSince two circles have the same colouring if one can be rotated to match\nthe other, it does not matter which section is coloured blue, so we\narbitrarily choose the top section.\nThere are now 5 sections which can be coloured green.\nAfter choosing the section to be coloured green, there are 4 sections\nremaining which can be coloured yellow.\nEach of the remaining 3 sections must then be coloured red.\nThus, the total number of different colourings of the circle is\n\\(5 \\times 4 = 20\\)\n.\nSolution 2\nWe begin by considering the locations of the three sections coloured\nred, relative to one another.\nThe three red sections could be adjacent to one another, or exactly two\nred sections could be adjacent to one another, or no red section could\nbe adjacent to another red section.\nWe consider each of these 3 cases separately.\nCase 1\n: All three red sections are adjacent to one\nanother.\nBegin by colouring any three adjacent sections red.\nSince two circles have the same colouring if one can be rotated to\nmatch the other, it does not matter which three adjacent sections are\ncoloured red.\nConsider the first section that follows the three red sections as we\nmove clockwise around the circle.\nThere are 3 choices for the colour of this section: blue, green or\nyellow.\nContinuing to move clockwise to the next section, there are now 2\nchoices for the colour of this section.\nFinally, there is 1 choice for the colour of the final section, and thus\nthere are\n\\(3\\times2\\times1=6\\)\ndifferent colourings of the circle in which all three red sections are\nadjacent to one another.\nThese 6 colourings are shown below.\nCase 2\n: Exactly two red sections are adjacent to one\nanother.\nThere are two different possible arrangements in which exactly two\nred sections are adjacent to one another.\nIn the first of these, the next two sections that follow the two\nadjacent red sections as we move clockwise around the circle, are both\nnot red. We call this Case 2a.\nIn the second of these, the section that follows the two adjacent red\nsections as we move clockwise around the circle is not red, but the next\nsection is. We call this Case 2b.\nThe arrangements for Cases 2a and 2b are shown below.\nNotice that the first of these two circles cannot be rotated to match\nthe second.\nThe number of colourings in Case 2a and in Case 2b are each equal to the\nnumber of colourings as in Case 1.\nThat is, there are 3 choices for the first uncoloured section that\nfollows the two red sections as we move clockwise around the\ncircle.\nContinuing to move clockwise to the next uncoloured section, there are\nnow 2 choices for the colour of this section.\nFinally, there is 1 choice for the colour of the final section, and thus\nthere are\n\\(3\\times2\\times1=6\\)\ndifferent colourings of the circle in Case 2a as well as in Case\n2b.\nThese 12 colourings are shown below.\nCase 3\n: No red section is adjacent to another red section.\nBegin by colouring any three non-adjacent sections red.\nSince two circles have the same colouring if one can be rotated to\nmatch the other, it does not matter which three non-adjacent sections\nare coloured red.\nIn this case, there are 2 possible colourings as shown below.\nA circle with any other arrangement of the green, yellow and blue\nsections can be rotated to match one of the two circles above.\nThe total number of different colourings of the circle is\n\\(6+12+2=20\\)\n."
+    },
+    {
+      "number": 25,
+      "question": "A school trip offered its participants three activities: hiking, canoeing and swimming.\nAttendance records show that of all participants\n• 10 students participated in all three activities,\n• 50% participated in at least hiking and canoeing,\n• 60% participated in at least hiking and swimming,\n• k% participated in at least canoeing and swimming, and\n• no students participated in fewer than two activities.\nIf k is a positive integer, what is the sum of all possible values of k?",
+      "choices": {
+        "A": "191",
+        "B": "185",
+        "C": "261",
+        "D": "95",
+        "E": "175"
+      },
+      "answer": "B",
+      "explanation": "We can represent the given information in a Venn diagram by first\nintroducing some variables.\nLet\n\\(x\\)\nbe the number of students\nthat participated in hiking and canoeing, but not swimming.\nLet\n\\(y\\)\nbe the number of students\nthat participated in hiking and swimming, but not canoeing.\nLet\n\\(z\\)\nbe the number of students\nthat participated in canoeing and swimming, but not hiking.\nSince 10 students participated in all three activities and no students\nparticipated in fewer than two activities, we complete the Venn diagram\nas shown.\nSuppose that the total number of students participating in the school\ntrip was\n\\(n\\)\n.\nSince 50% of all students participated in at least hiking and canoeing,\nthen\n\\(\\dfrac{50}{100}n\\)\nor\n\\(\\dfrac{n}{2}\\)\nparticipated in at least\nhiking and canoeing.\nSince this number of students,\n\\(\\dfrac{n}{2}\\)\n, is an integer, then\n\\(n\\)\nmust be divisible by 2.\nSimilarly,\n\\(\\dfrac{60}{100}n\\)\nor\n\\(\\dfrac{3n}{5}\\)\nstudents participated\nin at least hiking and swimming.\nSince this number of students,\n\\(\\dfrac{3n}{5}\\)\n, is an integer, then\n\\(n\\)\nmust be divisible by 5 (since 3 and 5\nhave no factors in common).\nThis means that\n\\(n\\)\nis divisible by\nboth 2 and 5, and thus\n\\(n\\)\nis\ndivisible by 10.\nFrom the Venn diagram, we see that\n\\(x+10=\\dfrac{n}{2}\\)\n, and\n\\(y+10=\\dfrac{3n}{5}\\)\n.\nSince the total number of participants is\n\\(n\\)\n, we also get that\n\\(x+y+z+10=n\\)\nor\n\\(z=n-10-x-y\\)\n.\nWe may now use these equations,\n\\[x=\\dfrac{n}{2}-10,\\ y=\\dfrac{3n}{5}-10, \\text{\nand } z=n-10-x-y\\]\nand the fact that\n\\(n\\)\nis divisible by 10, to determine all\npossible values of\n\\(z\\)\n.\nWe can then use the values of\n\\(z\\)\nto\ndetermine all possible values of the positive integer\n\\(k\\)\n, where\n\\(k\\%\\)\nparticipated in at least canoeing and\nswimming.\nSince\n\\(n\\)\nis a positive integer\nthat is divisible by 10, its smallest possible value is 10.\nHowever, substituting\n\\(n=10\\)\ninto\n\\(x=\\dfrac{n}{2}-10\\)\n, we get\n\\(x=5-10\\)\nand so\n\\(x=-5\\)\nwhich is not possible. (Recall that\n\\(x\\)\nis the number of students that\nparticipated in hiking and canoeing, but not swimming, and so\n\\(x\\geq0\\)\n.)\nNext, we try\n\\(n=20\\)\n.\nWhen\n\\(n=20\\)\n,\n\\(x=10-10\\)\nand so\n\\(x=0\\)\n.\nWhen\n\\(n=20\\)\n,\n\\(y=\\dfrac{3\\times20}{5}-10\\)\nor\n\\(y=12-10\\)\n, and so\n\\(y=2\\)\n.\nFinally, when\n\\(n=20\\)\n,\n\\(x=0\\)\n, and\n\\(y=2\\)\n, we get\n\\(z=20-10-0-2=8\\)\n.\nWhen\n\\(z=8\\)\n, the number of students\nwho participated in at least canoeing and swimming is\n\\(8+10=18\\)\n(since 10 students participated\nin all three), and so the percentage of students who participated in at\nleast canoeing and swimming is\n\\(\\dfrac{18}{20}\\times 100\\%=90\\%\\)\n, and so\n\\(k=90\\)\n.\nIn the table below, we continue in this way by using successively\ngreater multiples of 10 for the value of\n\\(n\\)\n.\n\\(n\\)\n\\(x=\\dfrac{n}{2}-10\\)\n\\(y=\\dfrac{3n}{5}-10\\)\n\\(z=n-10-x-y\\)\n\\(k=\\dfrac{z+10}{n}\\times100\\)\n20\n0\n2\n8\n\\(k=\\dfrac{8+10}{20}\\times100=90\\)\n30\n5\n8\n7\n\\(k=\\dfrac{7+10}{30}\\times100\\approx56.7\\)\n40\n10\n14\n6\n\\(k=\\dfrac{6+10}{40}\\times100=40\\)\n50\n15\n20\n5\n\\(k=\\dfrac{5+10}{50}\\times100=30\\)\n60\n20\n26\n4\n\\(k=\\dfrac{4+10}{60}\\times100\\approx23.3\\)\n70\n25\n32\n3\n\\(k=\\dfrac{3+10}{70}\\times100\\approx18.6\\)\n80\n30\n38\n2\n\\(k=\\dfrac{2+10}{80}\\times100=15\\)\n90\n35\n44\n1\n\\(k=\\dfrac{1+10}{90}\\times100\\approx12.2\\)\n100\n40\n50\n0\n\\(k=\\dfrac{0+10}{100}\\times100=10\\)\nFor values of\n\\(n\\)\nthat are greater\nthan 100, we get that\n\\(z<0\\)\n, which\nis not possible.\nTherefore, the sum of all such positive integers\n\\(k\\)\nis\n\\(90+40+30+15+10=185\\)\n."
+    }
+  ]
+}

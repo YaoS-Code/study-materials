@@ -1,0 +1,331 @@
+{
+  "year": 2024,
+  "grade": 8,
+  "problems": [
+    {
+      "number": 1,
+      "question": "How many 5 cent coins are needed to make 25 cents?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "E",
+      "explanation": "The number of\n\\(5 \\text{ cent}\\)\ncoins needed to make\n\\(25 \\text{\ncents}\\)\nis\n\\(\\dfrac{25 \\text{\ncents}}{5\\text{ cents}}=5\\)\n."
+    },
+    {
+      "number": 2,
+      "question": "Which of the following shapes has a vertical line of symmetry?",
+      "choices": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": ""
+      },
+      "answer": "E",
+      "explanation": "If a figure has a vertical line of symmetry, then when it is\nreflected in (or folded along) this vertical line, the two halves of the\nfigure are identical to one another. Of the given shapes, such a\nvertical line is only possible for (E)."
+    },
+    {
+      "number": 3,
+      "question": "Which of the following numbers is largest?",
+      "choices": {
+        "A": "0.58",
+        "B": "1.32",
+        "C": "0.97",
+        "D": "1.03",
+        "E": "0.12"
+      },
+      "answer": "B",
+      "explanation": "Of the given numbers, only\n\\(1.32\\)\nand\n\\(1.03\\)\nare greater than\n\\(1\\)\n. Since the tenths digit of\n\\(1.32\\)\n, namely\n\\(3\\)\n, is greater than the tenths digit of\n\\(1.03\\)\n, which is\n\\(0\\)\n, then\n\\(1.32\\)\nis the largest number in the\nlist."
+    },
+    {
+      "number": 4,
+      "question": "50% of n is 2024. The value of n is",
+      "choices": {
+        "A": "2074",
+        "B": "24",
+        "C": "50",
+        "D": "4048",
+        "E": "4042"
+      },
+      "answer": "D",
+      "explanation": "If\n\\(50\\%\\)\nof\n\\(n\\)\nis\n\\(2024\\)\n, then half of\n\\(n\\)\nis\n\\(2024\\)\n, and so\n\\(n\\)\nis equal to\n\\(2\\)\ntimes\n\\(2024\\)\n, which is equal to\n\\(4048\\)\n. (We may confirm that\n\\(50\\%\\)\nof\n\\(4048\\)\n, or half of\n\\(4048\\)\n, is\n\\(2024\\)\nas required.)"
+    },
+    {
+      "number": 5,
+      "question": "Ryan recorded the distance, in kilometres, that he ran\non each day from Monday to Friday, as shown. The total\ndistance that Ryan ran over the five days is",
+      "choices": {
+        "A": "14 km",
+        "B": "16 km",
+        "C": "18 km",
+        "D": "20 km",
+        "E": "22 km 1\n)mk(\necnatsiD\nDistance Ryan Ran\n6\n5\n4\n3\n2\n0\nMon Tue WedThu Fri\nDay of the Week"
+      },
+      "answer": "D",
+      "explanation": "Reading from the graph, Ryan ran\n\\(2\\)\nkm on Monday,\n\\(4\\)\nkm on Tuesday,\n\\(6\\)\nkm on Wednesday,\n\\(5\\)\nkm on Thursday, and\n\\(3\\)\nkm on Friday.\nThus, the total distance that Ryan ran over the five days is\n\\(2+4+6+5+3=20\\)\nkm."
+    },
+    {
+      "number": 6,
+      "question": "When the number 11 is increased by 2 and the result is then multiplied by 3, the final\nresult is",
+      "choices": {
+        "A": "35",
+        "B": "39",
+        "C": "28",
+        "D": "25",
+        "E": "363"
+      },
+      "answer": "B",
+      "explanation": "When\n\\(11\\)\nis increased by\n\\(2\\)\n, the result is\n\\(13\\)\n.\nWhen\n\\(13\\)\nis then multiplied by\n\\(3\\)\n, the final result is\n\\(13\\times3=39\\)\n."
+    },
+    {
+      "number": 7,
+      "question": "The value of a that satisfies the equation 15+a = 10 is",
+      "choices": {
+        "A": "−10",
+        "B": "−5",
+        "C": "0",
+        "D": "5",
+        "E": "10"
+      },
+      "answer": "B",
+      "explanation": "If\n\\(15+a=10\\)\n, then\n\\(a=10-15\\)\nand so\n\\(a=-5\\)\n."
+    },
+    {
+      "number": 8,
+      "question": "In the diagram, ∠ABC is a straight angle.\nThe value of x is\nx°",
+      "choices": {
+        "A": "80",
+        "B": "65",
+        "C": "75 40° x°",
+        "D": "70",
+        "E": "60 A B C"
+      },
+      "answer": "D",
+      "explanation": "Since the measure of a straight angle is 180\n\\(\\degree\\)\n, then\n\\(40\\degree + x\\degree + x\\degree =\n180\\degree\\)\n.\nSolving this equation, we get\n\\(40+x+x=180\\)\nor\n\\(2x=140\\)\n, and so\n\\(x=70\\)\n."
+    },
+    {
+      "number": 9,
+      "question": "In a drawer, the ratio of the number of spoons to the number of forks is 1 : 2. The\ntotal number of spoons and forks in the drawer cannot be equal to",
+      "choices": {
+        "A": "12",
+        "B": "6",
+        "C": "18",
+        "D": "10",
+        "E": "3"
+      },
+      "answer": "D",
+      "explanation": "The ratio of the number of spoons to the number of forks is\n\\(1:2\\)\n, which means that for each spoon in\nthe drawer, there are\n\\(2\\)\nforks in\nthe drawer.\nThat is, the spoons and forks in the drawer can be separated into groups\nof\n\\(3\\)\n(\n\\(1\\)\nspoon and\n\\(2\\)\nforks), and thus the total number of\nspoons and forks in the drawer must be a multiple of\n\\(3\\)\n.\nEach of the answers\n\\(12\\)\n,\n\\(6\\)\n,\n\\(18\\)\n, and\n\\(3\\)\nis a multiple of\n\\(3\\)\n.\nThe only answer given that is not a multiple of\n\\(3\\)\nis\n\\(10\\)\n, and so the total number of spoons and\nforks in the drawer cannot be\n\\(10\\)\n."
+    },
+    {
+      "number": 10,
+      "question": "In the diagram, a square with side length 6 is partially\nshaded. The largest shaded region is a square with side\nlength 3. The other two shaded regions are squares with\nside lengths 2 and 1. What is the total area of the\nunshaded region?",
+      "choices": {
+        "A": "12",
+        "B": "18",
+        "C": "22",
+        "D": "24",
+        "E": "30\nGrade 8\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "C",
+      "explanation": "The large square with side length\n\\(6\\)\nhas area\n\\(6\\times6=36\\)\n.\nThe shaded squares with side lengths\n\\(3\\)\n,\n\\(2\\)\nand\n\\(1\\)\n, have areas\n\\(3\\times3=9\\)\n, and\n\\(2\\times2=4\\)\n, and\n\\(1\\times1=1\\)\n, respectively.\nThe total area of the shaded regions is\n\\(9+4+1=14\\)\n.\nThe total area of the unshaded region is equal to the area of the shaded\nregions subtracted from the area of the large square, or\n\\(36-14=22\\)\n."
+    },
+    {
+      "number": 11,
+      "question": "In the sequence 1,3,4,7,..., each number beginning with the 4 is the sum of the two\nnumbers before it. This means that the next number in the sequence is 4+7 = 11.\nThe smallest number greater than 100 that appears in the sequence is",
+      "choices": {
+        "A": "133",
+        "B": "199",
+        "C": "113",
+        "D": "101",
+        "E": "123"
+      },
+      "answer": "E",
+      "explanation": "Continuing the sequence, we get\n\\(1\\)\n,\n\\(3\\)\n,\n\\(4\\)\n,\n\\(7\\)\n,\n\\(11\\)\n,\n\\(18\\)\n,\n\\(29\\)\n,\n\\(47\\)\n,\n\\(76\\)\n,\n\\(123\\)\n, and so the smallest number greater\nthan\n\\(100\\)\nthat appears in the\nsequence is\n\\(123\\)\n."
+    },
+    {
+      "number": 12,
+      "question": "The number 385 has three prime factors. The sum of these prime factors is",
+      "choices": {
+        "A": "21",
+        "B": "26",
+        "C": "25",
+        "D": "23",
+        "E": "22"
+      },
+      "answer": "D",
+      "explanation": "Since 385 has a units digit of\n\\(5\\)\n, then it is divisible by\n\\(5\\)\n. Dividing, we get\n\\(\\frac{385}{5}=77\\)\n.\nSince\n\\(77=7\\times11\\)\n, then the three\nprime factors of\n\\(385\\)\nare\n\\(5\\)\n,\n\\(7\\)\nand\n\\(11\\)\n, and their sum is\n\\(5+7+11=23\\)\n."
+    },
+    {
+      "number": 13,
+      "question": "Trapezoid ABCD can be divided into three equilateral\ntriangles. If the perimeter of the trapezoid is equal to D C\n840 cm, what is the length of AB? 60° 60°",
+      "choices": {
+        "A": "120 cm",
+        "B": "140 cm",
+        "C": "168 cm",
+        "D": "25 cm",
+        "E": "210 cm A B"
+      },
+      "answer": "C",
+      "explanation": "We begin by splitting\n\\(ABCD\\)\ninto three equilateral triangles, as shown. (Confirm for yourself that\nthis is the only way to do this.)\nSince the equilateral triangle in the middle shares a side with each\nof the two other equilateral triangles, then the sides of all three\nequilateral triangles are equal in length.\nThe perimeter of\n\\(ABCD\\)\nis made up of\n\\(5\\)\nside lengths of these equilateral\ntriangles.\nSince the perimeter of\n\\(ABCD\\)\nis\n\\(840 \\text{ cm}\\)\n, then each side\nlength of these equilateral triangles is\n\\(\\frac{840\\textrm { cm}}{5}=168\\text{\ncm}\\)\n.\nSince\n\\(AB\\)\nis a side of an\nequilateral triangle, then\n\\(AB=168 \\text{\ncm}\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "A container of ice cream can make 6 cones or it can make 4 sundaes. If 5 such\ncontainers of ice cream are used to make 12 cones, what is the greatest number of\nsundaes that can be made with the ice cream that remains?",
+      "choices": {
+        "A": "4",
+        "B": "8",
+        "C": "12",
+        "D": "16",
+        "E": "20"
+      },
+      "answer": "C",
+      "explanation": "One container of ice cream can make\n\\(6\\)\ncones.\nThus,\n\\(2\\)\ncontainers of ice cream can\nmake\n\\(2\\times6=12\\)\ncones.\nSince\n\\(12\\)\ncones were made from\n\\(5\\)\ncontainers of ice cream, and it takes\n\\(2\\)\ncontainers of ice cream to make\n\\(12\\)\ncones, then\n\\(5-2=3\\)\ncontainers of ice cream remain\nafter the\n\\(12\\)\ncones are made.\nOne container of ice cream can make\n\\(4\\)\nsundaes.\nThus, the remaining\n\\(3\\)\ncontainers of\nice cream can make\n\\(3\\times4=12\\)\nsundaes."
+    },
+    {
+      "number": 15,
+      "question": "When a positive integer n is divided by 10, the remainder is 8. When n is divided\nby 5, the remainder is",
+      "choices": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3",
+        "E": "4"
+      },
+      "answer": "D",
+      "explanation": "Given that\n\\(n\\)\nhas a remainder\nof\n\\(8\\)\nwhen divided by\n\\(10\\)\n, then\n\\(n\\)\nis\n\\(8\\)\nmore than a multiple of\n\\(10\\)\n.\nThis means that\n\\(n\\)\nhas a units digit\nof\n\\(8\\)\n, which is\n\\(3\\)\nmore than a units digit of\n\\(5\\)\n, and thus\n\\(n\\)\nhas a remainder of\n\\(3\\)\nwhen divided by\n\\(5\\)\n.\nWe may confirm that examples of numbers that are equal to\n\\(8\\)\nmore than a multiple of\n\\(10\\)\n, such as\n\\(8\\)\n,\n\\(18\\)\n,\n\\(28\\)\n,\n\\(38\\)\n, do indeed leave a remainder of\n\\(3\\)\nwhen divided by\n\\(5\\)\n."
+    },
+    {
+      "number": 16,
+      "question": "A block of wood in the shape of a rectangular prism has\nlength 4 cm, width 4 cm, and height 7 cm. A cylindrical\nhole with radius 1 cm is drilled through the centre, as\nshown. To the nearest cm3, what is the volume of the\n7 cm\nblock of wood after the hole is drilled? (Note: The\nvolume of a cylinder with radius r and height h is πr2h.)",
+      "choices": {
+        "A": "90 cm3",
+        "B": "122 cm3",
+        "C": "106 cm3 4 cm",
+        "D": "84 cm3",
+        "E": "92 cm3 4 cm"
+      },
+      "answer": "A",
+      "explanation": "Before the hole was drilled, the volume of the block of wood was\n\\(4\\text{ cm}\\times4\\text{ cm}\\times7\\text{\ncm}=112\\text{ cm}^3\\)\n.\nThe cylindrical hole has radius\n\\(1 \\text{\ncm}\\)\nand height equal to that of the block of wood,\n\\(7 \\text{ cm}\\)\n.\nThe volume of the cylindrical hole is thus\n\\(\\pi\\times(1\\text{ cm})^2\\times7\\text{\ncm}=7\\pi\\text{ cm}^3\\)\n.\nIn\n\\(\\text{cm}^3\\)\n, the volume of the\nblock of wood after the hole is drilled is\n\\(112-7\\pi\\approx90.01\\)\n, which when rounded\nto the nearest\n\\(\\text{cm}^3\\)\n, is\n\\(90 \\text{ cm}^3\\)\n."
+    },
+    {
+      "number": 17,
+      "question": "The Gaussbot factory assembles robots. Each robot comes in one of three colours:\nred, blue, or green. Each robot also has a number stamped on its head: 1, 2, 3, or 4.\nThe nth robot assembled is the first robot to have the same colour and the same\nnumber as a previously assembled robot. What is the greatest possible value of n?",
+      "choices": {
+        "A": "11",
+        "B": "12",
+        "C": "13",
+        "D": "7",
+        "E": "8"
+      },
+      "answer": "C",
+      "explanation": "There are\n\\(3\\)\ndifferent\ncolours and\n\\(4\\)\ndifferent numbers,\nand therefore\n\\(3\\times 4=12\\)\ndifferent kinds of robots that may be assembled. (These are R1, R2, R3,\nR4, B1, B2, B3, B4, G1, G2, G3, G4, where R, B, G represent the\n\\(3\\)\ncolours red, blue, green.)\nSince there are\n\\(12\\)\ndifferent kinds\nof robots, it is possible that the first\n\\(12\\)\nrobots assembled are all different\nfrom one another.\nIn this case, the\n\\(13\\)\nth robot\nassembled would be the first robot to have the same colour and the same\nnumber as a previously assembled robot, and thus the greatest possible\nvalue of\n\\(n\\)\nis\n\\(13\\)\n.\nNotes:\nIt is possible that the first duplicate occurs earlier, but we\nwant the latest that it can occur.\nThere must be a duplicate robot among the first\n\\(13\\)\nassembled, and so\n\\(n<14\\)\n.\nThis solution makes use of the\nPigeonhole principle\nâ a\nconcept worth further investigation."
+    },
+    {
+      "number": 18,
+      "question": "A circular spinner is divided into five equal sections. An\narrow is attached to the centre of the spinner and is\npositioned as shown. The arrow is spun clockwise, and E A\nit stops in the section labelled D. Which of the following\ncould have been the angle of rotation? D B",
+      "choices": {
+        "A": "530◦",
+        "B": "550◦",
+        "C": "630◦ C",
+        "D": "675◦",
+        "E": "700◦\nGrade 8"
+      },
+      "answer": "C",
+      "explanation": "The angle of one complete rotation measures 360\n\\(\\degree\\)\n.\nSince the spinner is divided into\n\\(5\\)\nequal sections, each\n\\(\\dfrac{360\\degree}{5}=72\\degree\\)\nrotation\nmoves the arrow to the next dividing line between two sections.\nRotating clockwise, the section labelled\n\\(D\\)\nis the\n\\(4\\)\nth section.\nThis means that if the angle of rotation is greater than\n\\(3\\times72\\degree=216\\degree\\)\nand less\nthan\n\\(4\\times72\\degree=288\\degree\\)\n,\nthen the arrow stops in the section labelled\n\\(D\\)\n.\nSince each of the given answers is greater than\n\\(360\\degree\\)\nand less than\n\\(720\\degree\\)\n, the arrow must have spun\nthrough more than one and less than two complete rotations.\nOn the second spin around, the arrow will stop in the section labelled\n\\(D\\)\nif the angle of rotation is\ngreater than\n\\(216\\degree+360\\degree=576\\degree\\)\nand less\nthan\n\\(288\\degree+360\\degree=648\\degree\\)\n.\nOnly one of the given answers lies in this range, and so the angle of\nrotation must be\n\\(630\\degree\\)\n."
+    },
+    {
+      "number": 19,
+      "question": "Three different integers in a list have a mean (average) of 50 and a range of 14. What\nis the smallest possible integer in the list?",
+      "choices": {
+        "A": "40",
+        "B": "43",
+        "C": "39",
+        "D": "42",
+        "E": "41"
+      },
+      "answer": "E",
+      "explanation": "Solution 1\n:\nIn this solution, we work backward from each of the given choices.\nSince we are asked to find the smallest possible integer in the list, we\nbegin with the smallest of the five choices,\n\\(39\\)\n.\nIf the smallest integer in the list is\n\\(39\\)\n, then the largest integer in the list\nis\n\\(39+14=53\\)\n(since the three\nintegers have a range of\n\\(14\\)\n).\nIf the three integers have a mean of\n\\(50\\)\n, then they have a sum of\n\\(50\\times3=150\\)\n. Two of the integers are\n\\(39\\)\nand\n\\(53\\)\n, and so the third (the middle) integer\nis\n\\(150-39-53=58\\)\n.\nSince\n\\(58\\)\nis greater than\n\\(53\\)\n, this is not possible (the range of\nthese three integers is\n\\(58-39=19\\)\n,\nnot\n\\(14\\)\n).\nIf the smallest integer in the list is\n\\(40\\)\n(the next smallest answer given), then\nthe largest integer in the list is\n\\(40+14=54\\)\n.\nIf two of the integers are\n\\(40\\)\nand\n\\(54\\)\n, then the third (the middle)\ninteger is\n\\(150-40-54=56\\)\n.\nSince\n\\(56\\)\nis greater than\n\\(54\\)\n, this is not possible (the range of\nthese three integers is\n\\(56-40=16\\)\n,\nnot\n\\(14\\)\n).\nIf the smallest integer in the list is\n\\(41\\)\n(the next smallest answer given), then\nthe largest integer in the list is\n\\(41+14=55\\)\n.\nIf two of the integers are\n\\(41\\)\nand\n\\(55\\)\n, then the third (the middle)\ninteger is\n\\(150-41-55=54\\)\n.\nWe may confirm that the three integers\n\\(41\\)\n,\n\\(54\\)\n,\n\\(55\\)\nindeed have a range of\n\\(14\\)\nand a mean of\n\\(50\\)\n.\nWe have shown that\n\\(41\\)\nis the\nsmallest of the five choices to satisfy the given conditions, and so\n\\(41\\)\nis the smallest possible integer\nin the list.\nSolution 2\n:\nAssume that the list of\n\\(3\\)\nintegers, ordered from smallest to largest, is\n\\(a,b,c\\)\n.\nSince\n\\(a\\)\nis the smallest integer in\nthe list and\n\\(c\\)\nis the largest, and\nthe list has a range of\n\\(14\\)\n, then\n\\(c\\)\nis\n\\(14\\)\nmore than\n\\(a\\)\nor\n\\(c=a+14\\)\n.\nThe three integers have a mean of\n\\(50\\)\n, and so\n\\(\\frac{a+b+c}{3}=50\\)\nor\n\\(a+b+c=150\\)\n.\nSubstituting\n\\(c=a+14\\)\n, the previous\nequation becomes\n\\(a+b+a+14=150\\)\nor\n\\(2a+b=136\\)\n.\nTo find the smallest possible value of\n\\(a\\)\n, we determine the largest possible\nvalue of\n\\(b\\)\n, recalling that\n\\(a\n54\\)\n.\nContinuing to increase the value of\n\\(b\\)\nwill continue to give values of\n\\(c\\)\nthat are less than\n\\(b\\)\n.\nDecreasing the value of\n\\(b\\)\nwill give\nvalues of\n\\(a\\)\nthat are greater than\n\\(41\\)\n.\nTherefore, the smallest possible integer in the list is\n\\(41\\)\n."
+    },
+    {
+      "number": 20,
+      "question": "Kiran has a box containing three different types of fruit: apples, pears, and bananas.\nIn the box, 21 pieces of fruit are not apples, 25 pieces of fruit are not pears, and 28\npieces of fruit are not bananas. How many pieces of fruit are in the box?",
+      "choices": {
+        "A": "53",
+        "B": "32",
+        "C": "46",
+        "D": "37",
+        "E": "51\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "D",
+      "explanation": "Since\n\\(21\\)\npieces of fruit are\nnot apples, then the number of pears added to the number of bananas is\n\\(21\\)\n.\nSince\n\\(25\\)\npieces of fruit are not\npears, then the number of apples added to the number of bananas is\n\\(25\\)\n.\nSince\n\\(28\\)\npieces of fruit are not\nbananas, then the number of apples added to the number of pears is\n\\(28\\)\n.\nIn adding these three totals\n\\(21+25+28\\)\n, we are counting the number of\npears twice, the number of bananas twice, and the number of apples twice\n(since each appears in exactly two of the three statements above).\nThat is,\n\\(21+25+28=74\\)\nis twice the\ntotal number of pieces of fruit, and so the number of pieces of fruit in\nthe box is\n\\(\\frac{74}{2}=37\\)\n."
+    },
+    {
+      "number": 21,
+      "question": "The prime factorization of 6×5×4×3×2×1 can be written in the form 2a×3b×5c.\nThe value of a+b+c is",
+      "choices": {
+        "A": "6",
+        "B": "7",
+        "C": "9",
+        "D": "5",
+        "E": "8"
+      },
+      "answer": "B",
+      "explanation": "Expressing the product\n\\(6\\times5\\times4\\times3\\times2\\times1\\)\nin\nterms of prime factors, we get\n\\[6\\times5\\times4\\times3\\times2\\times1=(2\\times3)\\times5\\times(2\\times2)\\times3\\times2\\]\nThis\nproduct has\n\\(4\\)\nfactors of\n\\(2\\)\n,\n\\(2\\)\nfactors of\n\\(3\\)\n, and\n\\(1\\)\nfactor of\n\\(5\\)\n, and thus is equal to\n\\(2^4\\times3^2\\times5^1\\)\n.\nThe value of\n\\(a+b+c\\)\nis\n\\(4+2+1=7\\)\n."
+    },
+    {
+      "number": 22,
+      "question": "The ratio of the number of quarters (worth $0.25 each) to the number of dimes\n(worth $0.10 each) to the number of nickels (worth $0.05 each) in a jar is 9 : 3 : 2.\nIf the total value of the quarters and dimes is $17.85, what is the total value of the\nnickels?",
+      "choices": {
+        "A": "$0.45",
+        "B": "$0.50",
+        "C": "$0.70",
+        "D": "$0.35",
+        "E": "$0.55"
+      },
+      "answer": "C",
+      "explanation": "The ratio of the number of quarters to the number of dimes to the\nnumber of nickels is\n\\(9:3:2\\)\n.\nThis means that for some positive integer\n\\(k\\)\n, the number of quarters is\n\\(9k\\)\n, the number of dimes is\n\\(3k\\)\n, and the number of nickels is\n\\(2k\\)\n.\nThe value of each quarter is\n\\(\\$0.25\\)\nor\n\\(25\\)\ncents, and so the value of\nthe quarters in the jar, in cents, is\n\\(25\\times9k=225k\\)\n.\nThe value of each dime is\n\\(\\$0.10\\)\nor\n\\(10\\)\ncents, and so the value of the\ndimes in the jar, in cents, is\n\\(10\\times3k=30k\\)\n.\nThe total value of the quarters and dimes is\n\\(\\$17.85\\)\nor\n\\(1785\\)\ncents, and so\n\\(225k+30k=1785\\)\nor\n\\(255k=1785\\)\n, and so\n\\(k=\\frac{1785}{255}=7\\)\n.\nThe number of nickels is\n\\(2k=14\\)\n, and\nso the value of the nickels is\n\\(\\$0.05\\times14=\\$0.70\\)\n."
+    },
+    {
+      "number": 23,
+      "question": "Five different integers, each greater than 0, have a sum of 264. The greatest common\ndivisor of these five positive integers is d. What is the sum of the digits of the largest\npossible value of d?",
+      "choices": {
+        "A": "4",
+        "B": "3",
+        "C": "8",
+        "D": "2",
+        "E": "6"
+      },
+      "answer": "B",
+      "explanation": "The smallest five positive integers, each having a divisor of\n\\(d\\)\n, are\n\\(d\\)\n,\n\\(2d\\)\n,\n\\(3d\\)\n,\n\\(4d\\)\n, and\n\\(5d\\)\n.\nThus, the smallest possible sum of five different positive integers\nwhose greatest common divisor is\n\\(d\\)\nis\n\\(d+2d+3d+4d+5d=15d\\)\n.\nWe know that the sum is at least\n\\(15d\\)\nand is equal to\n\\(264\\)\n, which means that\n\\(15d\\leq264\\)\n, and so\n\\(d\\leq\\frac{264}{15}\\)\nor\n\\(d\\leq17.6\\)\n.\nEach of the five integers is divisible by\n\\(d\\)\n, and so the sum of the five integers,\n\\(264\\)\n, is divisible by\n\\(d\\)\n.\nThus, we want the largest possible divisor of\n\\(264\\)\nthat is less than or equal to\n\\(17\\)\n.\nSince\n\\(264=2^3\\times3\\times11\\)\n, the\ndivisors of\n\\(264\\)\nthat are less than\nor equal to\n\\(17\\)\nare:\n\\(1\\)\n,\n\\(2\\)\n,\n\\(3\\)\n,\n\\(4\\)\n,\n\\(6\\)\n,\n\\(8\\)\n,\n\\(11\\)\n, and\n\\(12\\)\n, and so the largest possible value of\n\\(d\\)\nis\n\\(12\\)\n.\nThe sum of the digits of the largest possible value of\n\\(d\\)\nis\n\\(1+2=3\\)\n.\n(We note that\n\\(12\\)\n,\n\\(24\\)\n,\n\\(36\\)\n,\n\\(48\\)\n, and\n\\(144\\)\nare five such integers whose greatest\ncommon divisor is\n\\(12\\)\nand whose sum\nis\n\\(264\\)\n.)"
+    },
+    {
+      "number": 24,
+      "question": "Anetworkofpathwaysleadfromasingleopeningtothree\nbins, labelled A, B, C as shown. If a ball is dropped into\nthe opening, it will follow a path and land in one of the\nbins. Every time a path splits, it is equally likely for the\nball to follow either of the downward paths. Ellen drops\ntwo balls, one after the other, into the opening. What is\nthe probability that the two balls land in different bins?",
+      "choices": {
+        "A": "17",
+        "B": "27",
+        "C": "25\n32 50 64",
+        "D": "1",
+        "E": "15\n3 32"
+      },
+      "answer": "A",
+      "explanation": "There are\n\\(6\\)\ndifferent\nlocations at which the path splits, and we label these splits\n\\(1\\)\nto\n\\(6\\)\n, as shown.\nHide/Reveal Description of Network for Solution 24\nThere are six different locations where the path splits. The opening leads to split 1.\nFrom split 1, moving to the left leads to split 2 and moving to the right leads to split 4.\nFrom 2, left leads to 3 and right leads to 5.\nFrom 4, left leads to 5 and right leads to 6.\nFrom 3, left leads to bin A and right leads to bin B.\nFrom 5, left leads to bin B and right leads to split 6.\nFrom 6, left leads to bin B and right leads to bin C.\nWe begin by determining the probability that a ball lands in the bin\nlabelled\n\\(A\\)\n.\nThere is exactly one path that leads to bin\n\\(A\\)\n.\nThis path travels downward to the left at each of the three splits\nlabelled\n\\(1\\)\n,\n\\(2\\)\nand\n\\(3\\)\n.\nAt each of these splits, the probability that a ball travels to the left\nis\n\\(\\frac12\\)\n, and so the probability\nthat a ball lands in bin\n\\(A\\)\nis\n\\(\\frac12\\times\\frac12\\times\\frac12=\\frac18\\)\n.\nNext, we determine the probability that a ball lands in the bin\nlabelled\n\\(C\\)\n.\nThere are exactly three paths that lead to bin\n\\(C\\)\n.\nOne of these paths travels downward to the right at each of the three\nsplits labelled\n\\(1\\)\n,\n\\(4\\)\nand\n\\(6\\)\n.\nThus, the probability that a ball lands in bin\n\\(C\\)\nby following this path is\n\\(\\frac12\\times\\frac12\\times\\frac12=\\frac18\\)\n.\nA second path to bin\n\\(C\\)\ntravels\ndownward to the right at split\n\\(1\\)\n,\nto the left at split\n\\(4\\)\n, to the\nright at split\n\\(5\\)\n, and to the right\nat split\n\\(6\\)\n.\nThe probability that a ball follows this path is\n\\(\\frac12\\times\\frac12\\times\\frac12\\times\\frac12=\\frac{1}{16}\\)\n.\nThe third and final path to bin\n\\(C\\)\ntravels left at split\n\\(1\\)\n, and to the\nright at each of the three splits\n\\(2\\)\n,\n\\(5\\)\nand\n\\(6\\)\n.\nThe probability that a ball follows this path is also\n\\(\\frac{1}{16}\\)\n.\nThe probability that a ball lands in bin\n\\(C\\)\nis the sum of the probabilities of\ntravelling each of these three paths or\n\\[\\tfrac{1}{8}+\\tfrac{1}{16}+\\tfrac{1}{16}=\\tfrac{2+1+1}{16}=\\tfrac{4}{16}=\\tfrac{1}{4}\\]\nFinally, we determine the probability that a ball lands in bin\n\\(B\\)\n.\nThere are six different paths that lead to bin\n\\(B\\)\n, and we could determine the probability\nthat a ball follows each of these just as we did for bins\n\\(A\\)\nand\n\\(C\\)\n.\nHowever, it is more efficient to recognize that a ball must land in one\nof the three bins, and thus the probability that it lands in bin\n\\(B\\)\nis 1 minus the probability that it\nlands in bin\n\\(A\\)\nminus the\nprobability that it lands in bin\n\\(C\\)\n,\nor\n\\[1-\\tfrac{1}{8}-\\tfrac{1}{4}=\\tfrac{8-1-2}{8}=\\tfrac{5}{8}\\]\nThe probability that the two balls land in different bins is equal to\n\\(1\\)\nminus the probability that the\ntwo balls land in the same bin.\nThe probability that a ball lands in bin\n\\(A\\)\nis\n\\(\\frac{1}{8}\\)\n, and so the probability that\ntwo balls land in bin\n\\(A\\)\nis\n\\(\\frac{1}{8}\\times\\frac{1}{8}=\\frac{1}{64}\\)\n.\nThe probability that a ball lands in bin\n\\(C\\)\nis\n\\(\\frac{1}{4}\\)\n, and so the probability that\ntwo balls land in bin\n\\(C\\)\nis\n\\(\\dfrac{1}{4}\\times\\frac{1}{4}=\\frac{1}{16}\\)\n.\nThe probability that a ball lands in bin\n\\(B\\)\nis\n\\(\\frac{5}{8}\\)\n, and so the probability that\ntwo balls land in bin\n\\(B\\)\nis\n\\(\\frac{5}{8}\\times\\frac{5}{8}=\\frac{25}{64}\\)\n.\nTherefore, the probability that the two balls land in different bins is\nequal to\n\\[1-\\tfrac{1}{64}-\\tfrac{1}{16}-\\tfrac{25}{64}=\\tfrac{64-1-4-25}{64}=\\tfrac{34}{64}=\\tfrac{17}{32}\\]"
+    },
+    {
+      "number": 25,
+      "question": "A figure is constructed using fourteen 1 × 1 × 1 cubes.\nNine of the 1×1×1 cubes are used to make the bottom Q\nlayer and five additional 1×1×1 cubes are positioned\non top of the bottom layer. The figure is shown from two\ndifferent perspectives. An ant begins at P and walks a\ndistancedonthesurfaceofthefiguretoarriveatQ. The\nsmallest possible value of d is closest to P",
+      "choices": {
+        "A": "6.43",
+        "B": "6.40",
+        "C": "6.71\nQ",
+        "D": "6.66",
+        "E": "6.48\nP"
+      },
+      "answer": "B",
+      "explanation": "The smallest possible value of\n\\(d\\)\nis closest to\n\\(6.40\\)\n.\nOn a flat surface, the shortest distance between two points is along a\nstraight line between the points. The ant must walk on the surface of\nthe figure, and so to determine a straight line distance between\n\\(P\\)\nand\n\\(Q\\)\n, we can \"flatten\" the figure.\nIn the figures below, we show a straight line path whose distance is\nclosest to\n\\(6.40\\)\nfrom each of the\ntwo perspectives.\nHide/Reveal Description of Path for Solution 25\nA path from \\(P\\) to \\(Q\\) that moves along the surface of the figure.\nFirst perspective\nThe first perspective shows the path starting at \\(P\\) and moving across the following cube faces, in order:\nIn the bottom layer, the right face of the rightmost cube in the front row, the right face of the rightmost cube in the middle row, then the top face of the rightmost cube in the middle row, and\nin the middle layer, the front face of the rightmost cube.\nThe path then moves out of view through and behind the arch.\nSecond perspective\nThe second perspective shows the start of the path (which is on the front face from this perspective) and the continuation of the path behind the arch (which is on the right face from this perspective). The end of the path moves across the right faces of the back two cubes in the top layer, ending at \\(Q\\).\nTo help see this path more clearly, we strip away all but the 5 cubes\nthat the ant walks on, below.\nTo see that this path is along a straight line from\n\\(P\\)\nto\n\\(Q\\)\n, we draw a partial net of the previous\ndiagrams. This partial net includes each face that the ant walks on. The\nnumbers shown in the diagram below indicate that the face is from the\ncube with the matching number in the diagrams above.\nTo determine the length of\n\\(PQ\\)\n,\nwe position\n\\(R\\)\nso that\n\\(PR\\)\nis perpendicular to\n\\(QR\\)\n, as shown below.\nTriangle\n\\(PQR\\)\nis a right-angled\ntriangle with\n\\(PR=5\\)\nand\n\\(QR=4\\)\n, and so by the Pythagorean Theorem,\nwe get\n\\(PQ=\\sqrt{5^2+4^2}=\\sqrt{41}\\)\n,\nand so the distance\n\\(d\\)\nis closest to\n\\(6.40\\)\n. Since\n\\(6.40\\)\nis the smallest of the five choices\ngiven, and we have shown that there is a path of this length from\n\\(P\\)\nto\n\\(Q\\)\non the figureâs surface, then the\nsmallest possible value of\n\\(d\\)\nis\n\\(6.40\\)\n.\nEach of the other four given answers,\n\\(6.43\\)\n,\n\\(6.48\\)\n,\n\\(6.66\\)\n, and\n\\(6.71\\)\nis a result of the ant travelling\nalong other paths from\n\\(P\\)\nto\n\\(Q\\)\n. For example, there exists a second\npossible straight line path on a net of this figure for which\n\\(PQ\\)\nis approximately\n\\(6.71\\)\n. Can you determine this path, and\neach of the other three paths from\n\\(P\\)\nto\n\\(Q\\)\nwhose lengths are equal to\n\\(6.43\\)\n,\n\\(6.48\\)\n, and\n\\(6.66\\)\n? There are also paths different from\nthe one shown above for which\n\\(PQ=\\sqrt{41}\\)\n. Can you find these?"
+    }
+  ]
+}

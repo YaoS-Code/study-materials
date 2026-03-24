@@ -1,0 +1,331 @@
+{
+  "year": 2022,
+  "grade": 8,
+  "problems": [
+    {
+      "number": 1,
+      "question": "The regular pentagon shown has a side length of 2 cm.\nThe perimeter of the pentagon is",
+      "choices": {
+        "A": "2 cm",
+        "B": "4 cm",
+        "C": "6 cm",
+        "D": "8 cm",
+        "E": "10 cm"
+      },
+      "answer": "E",
+      "explanation": "The regular pentagon shown has 5 sides, each with length 2\ncm.\nThe perimeter of the pentagon is\n\\(5\\times\n2\\)\ncm\n\\(=10\\)\ncm."
+    },
+    {
+      "number": 2,
+      "question": "The faces of a cube are labelled with 1, 2, 3, 4, 5,\nand 6 dots. Three of the faces are shown. What is the\ntotal number of dots on the other three faces?",
+      "choices": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12",
+        "E": "15"
+      },
+      "answer": "D",
+      "explanation": "The faces shown are labelled with\n\\(1,3\\)\nand 5 dots. Therefore, the other\nthree faces are labelled with\n\\(2, 4\\)\nand 6 dots. The total number of dots on the other three faces is\n\\(2+4+6=12\\)\n."
+    },
+    {
+      "number": 3,
+      "question": "The equation that best represents “a number increased by five equals 15” is",
+      "choices": {
+        "A": "n−5 = 15",
+        "B": "n÷5 = 15",
+        "C": "n+5 = 15",
+        "D": "n+15 = 5",
+        "E": "n×5 = 15"
+      },
+      "answer": "C",
+      "explanation": "If the number is\n\\(n\\)\n, then \"a\nnumber increased by five\" is best represented by the expression\n\\(n+5\\)\n. The equation that best represents \"a\nnumber increased by five equals 15\" is\n\\(n+5=15\\)\n."
+    },
+    {
+      "number": 4,
+      "question": "The line graph shows the number of bobbleheads sold at\na store each year. The sale of bobbleheads increased the\nmost between",
+      "choices": {
+        "A": "2016 and 2017",
+        "B": "2017 and 2018",
+        "C": "2018 and 2019",
+        "D": "2019 and 2020",
+        "E": "2020 and 2021\nfo\nrebmuN\n6102 7102 8102 9102 0202\nSale of Bobbleheads\nYear\nsdaehelbboB\n1202\n80\n60\n40\n20"
+      },
+      "answer": "D",
+      "explanation": "Reading from the graph, the approximate number of bobbleheads\nsold in the years 2016, 2017, 2018, 2019, 2020, and 2021 were 20, 35,\n40, 38, 60, and 75, respectively.\nBeginning with 2016 and 2017, the increases (or decreases) in the sale\nof bobbleheads between consecutive years are approximately\n\\(35-20=15\\)\n,\n\\(40-35=5\\)\n,\n\\(38-40=-2\\)\n(a decrease of 2),\n\\(60-38=22\\)\n, and\n\\(75-60=15\\)\n.\nThus the greatest increase in the sale of bobbleheads was approximately\n22 and this occurred between 2019 and 2020."
+    },
+    {
+      "number": 5,
+      "question": "Starting at 72, Aryana counts down by 11s: 72,61,50,.... What is the last number\ngreater than 0 that Aryana will count?",
+      "choices": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8\nDay of the Week"
+      },
+      "answer": "C",
+      "explanation": "Continuing to count down by 11, we get\n\\[72,61,50,39,28,17,6,-5,\\ldots\\]\nThe last\nnumber that Aryana will count that is greater than 0 is 6."
+    },
+    {
+      "number": 6,
+      "question": "In the diagram, ∠ABC = 90◦. The value of x is A",
+      "choices": {
+        "A": "68",
+        "B": "23",
+        "C": "56",
+        "D": "28",
+        "E": "26\n44°\nx°\nx°\nB C"
+      },
+      "answer": "B",
+      "explanation": "Since\n\\(\\angle ABC=90\\degree\\)\n,\nthen\n\\(44+x+x=90\\)\nor\n\\(2x=90-44\\)\n, and so\n\\(2x=46\\)\nor\n\\(x=23\\)\n."
+    },
+    {
+      "number": 7,
+      "question": "Which of the following values is closest to zero?",
+      "choices": {
+        "A": "−1",
+        "B": "5",
+        "C": "12",
+        "D": "−4",
+        "E": "0.9\n4 5\nGrade 8"
+      },
+      "answer": "D",
+      "explanation": "Since\n\\(\\tfrac54=1\\tfrac14\\)\nand\n\\(1^2=1\\)\n, then each of the choices (A)\n\\(-1\\)\n, (B)\n\\(\\tfrac54\\)\nand (C)\n\\(1^2\\)\nis at least 1 away from 0.\nSince\n\\(-\\tfrac45=-0.8\\)\nand\n\\(-0.8\\)\nis closer to 0 than 0.9 is to 0,\nthen\n\\(-\\tfrac45\\)\nis the closest value\nto zero."
+    },
+    {
+      "number": 8,
+      "question": "A jar contains 267 quarters. One quarter is worth $0.25. How many quarters must\nbe added to the jar so that the total value of the quarters is $100.00?",
+      "choices": {
+        "A": "33",
+        "B": "53",
+        "C": "103",
+        "D": "133",
+        "E": "153"
+      },
+      "answer": "D",
+      "explanation": "Solution 1\nThe value of 4 quarters is $1.00.\nThus, the value of\n\\(4\\times100=400\\)\nquarters is\n\\(\\$1.00\\times100=\\$100.00\\)\n.\nSince the jar initially contains 267 quarters, then\n\\(400-267=133\\)\nquarters must be added to the\njar for the total value of the quarters to equal $100.00.\nSolution 2\nThe value of 267 quarters is\n\\(\\$0.25\\times267=\\$66.75\\)\nand so\n\\(\\$100.00-\\$66.75=\\$33.25\\)\nmust be added to\nthe jar so that it contains $100.00.\nThus, the number of quarters that must be added to the jar is\n\\(\\dfrac{\\$33.25}{\\$0.25}=133\\)\n."
+    },
+    {
+      "number": 9,
+      "question": "A package of 8 greeting cards comes with 10 envelopes. Kirra has 7 cards but no\nenvelopes. What is the smallest number of packages that Kirra needs to buy to have\nmore envelopes than cards?",
+      "choices": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6",
+        "E": "7\ny"
+      },
+      "answer": "B",
+      "explanation": "Each package of greeting cards comes with\n\\(10-8=2\\)\nmore envelopes than cards.\nThus, 3 packages of greeting cards comes with\n\\(3\\times2=6\\)\nmore envelopes than cards, and\n4 packages of greeting cards comes with\n\\(4\\times2=8\\)\nmore envelopes than\ncards.\nKirra began with 7 cards and no envelopes.\nTo have more envelopes than cards, Kirra must buy enough packages to\nmake up the difference between the number of cards and the number of\nenvelopes (which is 7).\nThus, the smallest number of packages that Kirra must buy is 4.\nNote: We can check that if Kirra buys 3 packages she has\n\\(3\\times8+7=31\\)\ncards and\n\\(3\\times10=30\\)\nenvelopes, and thus fewer\nenvelopes than cards. However, if she buys 4 packages, she has\n\\(4\\times8+7=39\\)\ncards and\n\\(4\\times10=40\\)\nenvelopes, and thus more\nenvelopes than cards, as required."
+    },
+    {
+      "number": 10,
+      "question": "For the points in the diagram, which statement is true?",
+      "choices": {
+        "A": "e > c",
+        "B": "b < d",
+        "C": "f > b (a, b)",
+        "D": "a < e",
+        "E": "a > c (c, d )\nx\n(e, f )\nPart B: Each correct answer is worth 6."
+      },
+      "answer": "E",
+      "explanation": "The horizontal distance between the point\n\\((a,b)\\)\nand the\n\\(y\\)\n-axis is\n\\(a\\)\nunits, and the horizontal distance\nbetween the point\n\\((c,d)\\)\nand the\n\\(y\\)\n-axis is\n\\(c\\)\nunits.\nSince\n\\((a,b)\\)\nis horizontally farther\nfrom the\n\\(y\\)\n-axis than\n\\((c,d)\\)\nis from the\n\\(y\\)\n-axis, then\n\\(a>c\\)\nand so statement (E) is true.\nLet us consider why each of the other statements is false.\nThe points\n\\((a,b)\\)\nand\n\\((c,d)\\)\neach lie above the\n\\(x\\)\n-axis and thus\n\\(b>0\\)\nand\n\\(d>0\\)\n.\nThe point\n\\((e,f)\\)\nlies below the\n\\(x\\)\n-axis and thus\n\\(f<0\\)\n.\nSince\n\\(b>0\\)\nand\n\\(f<0\\)\n, then\n\\(b>f\\)\nand so statement (C) is\nfalse.\nFurther, the vertical distance between the point\n\\((a,b)\\)\nand the\n\\(x\\)\n-axis is\n\\(b\\)\nunits, and the vertical distance\nbetween the point\n\\((c,d)\\)\nand the\n\\(x\\)\n-axis is\n\\(d\\)\nunits.\nSince\n\\((a,b)\\)\nis vertically farther\nfrom the\n\\(x\\)\n-axis than\n\\((c,d)\\)\nis from the\n\\(x\\)\n-axis, then\n\\(b>d\\)\nand so statement (B) is false.\nSimilarly, the points\n\\((a,b)\\)\nand\n\\((c,d)\\)\neach lie to the right of the\n\\(y\\)\n-axis and thus\n\\(a>0\\)\nand\n\\(c>0\\)\n.\nThe point\n\\((e,f)\\)\nlies to the left of\nthe\n\\(y\\)\n-axis and thus\n\\(e<0\\)\n.\nSince\n\\(a>0\\)\nand\n\\(e<0\\)\n, then\n\\(a>e\\)\nand so statement (D) is\nfalse.\nSince\n\\(c>0\\)\nand\n\\(e<0\\)\n, then\n\\(c>e\\)\nand so statement (A) is also\nfalse."
+    },
+    {
+      "number": 11,
+      "question": "The 26 letters of the English alphabet are listed in an infinite, repeating loop:\nABCDEFGHIJKLMNOPQRSTUVWXYZABC...\nWhat is the 258th letter in this sequence?",
+      "choices": {
+        "A": "V",
+        "B": "W",
+        "C": "X",
+        "D": "Y",
+        "E": "Z"
+      },
+      "answer": "C",
+      "explanation": "In the sequence, the letters of the alphabet repeat in blocks of\n26 letters.\nThus, 10 of these blocks gives a sequence that contains\n\\(10\\times26=260\\)\nletters.\nEach block of 26 letters ends with the letter\n\\(Z\\)\n, and so t1\nst\nhe 260\n\\(^{\\text{th}}\\)\nletter is a\n\\(Z\\)\n.\nMoving backward in the sequence from this\n\\(Z\\)\n, we get that the 259\n\\(^{\\text{th}}\\)\nletter is a\n\\(Y\\)\n, and the 258\n\\(^{\\text{th}}\\)\nletter is an\n\\(X\\)\n."
+    },
+    {
+      "number": 12,
+      "question": "A public holiday is always celebrated on the third Wednesday of a certain month. In\nthat month, the holiday cannot occur on which of the following days?",
+      "choices": {
+        "A": "16th",
+        "B": "22nd",
+        "C": "18th",
+        "D": "19th",
+        "E": "21st"
+      },
+      "answer": "B",
+      "explanation": "The first Wednesday of a month must occur on one of the first 7\ndays of a month, that is, the 1\nst\n, 2\nnd\n,\n3\nrd\n, 4\nth\n, 5\nth\n, 6\nth\n, or 7\nth\nof the month.\nThe second Wednesday of a month occurs 7 days following the first\nWednesday of that month, and the third Wednesday of a month occurs 14\ndays following the first Wednesday of that month.\nAdding 14 days to each of the possible dates for the first Wednesday of\nthe month, we get that the third Wednesday of a month must occur on the\n15\nth\n, 16\nth\n, 17\nth\n, 18\nth\n, 19\nth\n, 20\nth\n, or 21\nst\nof that month.\nOf the given answers, the public holiday cannot occur on the 22\nnd\nof that month."
+    },
+    {
+      "number": 13,
+      "question": "A circular spinner is divided into three sections. An arrow is attached to the centre\nof the spinner. The arrow is spun once. The probability that the arrow stops on the\nlargest section is 50%. The probability it stops on the next largest section is 1 in 3.\nThe probability it stops on the smallest section is",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "1",
+        "D": "2",
+        "E": "3\n4 5 6 7 10"
+      },
+      "answer": "C",
+      "explanation": "The probability that the arrow stops on the largest section is\n50% or\n\\(\\frac12\\)\n.\nThe probability that it stops on the next largest section is 1 in 3 or\n\\(\\frac13\\)\n.\nThus, the probability that the arrow stops on the smallest section is\n\\(1-\\frac12-\\frac13=\\frac66-\\frac36-\\frac26=\\frac16\\)\n."
+    },
+    {
+      "number": 14,
+      "question": "A positive number is divisible by both 3 and 4. The tens digit is greater than the\nones digit. How many positive two-digit numbers have this property?",
+      "choices": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7",
+        "E": "8"
+      },
+      "answer": "A",
+      "explanation": "A positive number is divisible by both 3 and 4 if it is divisible\nby 12 (and a positive number that is divisible by 12 is divisible by\nboth 3 and 4).\nThe positive two-digit numbers that are divisible by 12 (and thus 3 and\n4) are\n\\(12, 24, 36, 48, 60, 72, 84\\)\n,\nand\n\\(96\\)\n.\nOf these,\n\\(60, 72, 84\\)\n, and\n\\(96\\)\nhave a tens digit that is greater than\nits ones digit.\nThus, there are 4 positive two-digit numbers that satisfy the given\nproperty."
+    },
+    {
+      "number": 15,
+      "question": "Arectangularpoolmeasures20mby8m. Thereisa1m\nwide walkway around the outside of the pool, as shown\nby the shaded region. The area of the walkway is",
+      "choices": {
+        "A": "56 m2",
+        "B": "60 m2",
+        "C": "29 m2 20 m\n8 m",
+        "D": "52 m2",
+        "E": "50 m2\n1 m\nGrade 8"
+      },
+      "answer": "B",
+      "explanation": "Solution 1\nThe area of the walkway is equal to the area of the pool subtracted\nfrom the combined area of the pool and walkway.\nThat is, if the area of the walkway is\n\\(A_w\\)\nand the area of the pool is\n\\(A_p\\)\n, then\n\\(A_w=(A_w+A_p)-A_p\\)\n.\nThe combined area of the pool and walkway is equal to the area of the\nrectangle with length 22 m and width 10 m.\nThe length, 22 m, is given by the 20 m pool length plus the 1 m wide\nwalkway on each end of the pool.\nSimilarly, the 10 m width is given by the 8 m pool width plus the 1 m\nwide walkway on each side of the pool.\nThus the area of the walkway is\n\\[A_w=(A_w+A_p)-A_p=(22 \\text{ m}\\times 10\\text{\nm})-(20 \\text{ m}\\times 8\\text{ m})=220 \\text{ m}^2-160\\text{\nm}^2=60\\text{ m}^2\\]\nSolution 2\nWe begin by extending each side of the pool 1 m in each\ndirection.\nThis divides the area of the walkway into four 1 m by 1 m squares (in\nthe corners), and two 20 m by 1 m rectangles (along the 20 m sides of\nthe pool), and two 8 m by 1 m rectangles (along the 8 m sides of the\npool), as shown.\nThus the area of the walkway is\n\\[4\\times(1\\text{ m } \\times1\\text{\nm})+2\\times(20\\text{ m }\\times1\\text{ m})+2\\times(8\\text{ m\n}\\times1\\text{ m})=4\\text{ m}^2+40\\text{ m}^2+16\\text{ m}^2=60\\text{\nm}^2\\]"
+    },
+    {
+      "number": 16,
+      "question": "The results of asking 50 students if they participate in\nmusic or sports are shown in the Venn diagram. What\npercentage of the 50 students do not participate in music Music Sports\nand do not participate in sports? 15 5 20",
+      "choices": {
+        "A": "0%",
+        "B": "80%",
+        "C": "20%",
+        "D": "70%",
+        "E": "40%"
+      },
+      "answer": "C",
+      "explanation": "Reading from the Venn diagram, 5 students participate in both\nmusic and sports, 15 students participate in music (and not sports), and\n20 students participate in sports (and not music).\nThus, there are\n\\(5+15+20=40\\)\nstudents\nthat participate in music or sports or both, and so there are\n\\(50-40=10\\)\nstudents that do not participate\nin music and do not participate in sports.\nOf the 50 students,\n\\(\\frac{10}{50}\\times100\\%=20\\%\\)\ndo not\nparticipate in music and do not participate in sports."
+    },
+    {
+      "number": 17,
+      "question": "There are 2 as many golf balls in Bin F as in Bin G. If there are a total of\n3\n150 golf balls, how many fewer golf balls are in Bin F than in Bin G?",
+      "choices": {
+        "A": "15",
+        "B": "30",
+        "C": "50",
+        "D": "60",
+        "E": "90"
+      },
+      "answer": "B",
+      "explanation": "If the number of golf balls in Bin G is\n\\(x\\)\n, then the number of golf balls in Bin F\nis\n\\(\\tfrac23x\\)\n.\nIn this case, the total number of golf balls is\n\\(x+\\frac23x=\\frac33x+\\frac23x=\\frac53x\\)\n,\nand so\n\\(\\frac53x=150\\)\n.\nMultiplying both sides of this equation by 3, we get\n\\(5x=150\\times3=450\\)\n.\nDividing both sides by 5, we get\n\\(x=\\frac{450}{5}=90\\)\nand so there are 90\ngolf balls in Bin G.\nThe number of golf balls in Bin F is\n\\(150-90=60\\)\n, and so there are\n\\(90-60=30\\)\nfewer golf balls in Bin F than\nin Bin G.\n(Alternately, we may have begun by letting there be\n\\(3x\\)\ngolf balls in Bin G and\n\\(2x\\)\ngolf balls in Bin F.)"
+    },
+    {
+      "number": 18,
+      "question": "Inthesequenceshown,Figure1isformedusing7squares.\nEach figure after Figure 1 has 5 more squares than the\nprevious figure. What figure has 2022 squares?",
+      "choices": {
+        "A": "Figure 400",
+        "B": "Figure 402",
+        "C": "Figure 404",
+        "D": "Figure 406",
+        "E": "Figure 408\nFigure 1 Figure 2 Figure 3"
+      },
+      "answer": "C",
+      "explanation": "Figure 1 is formed with 7 squares.\nFigure 2 is formed with\n\\(5 + 7\\)\nsquares.\nFigure 3 is formed with\n\\(5 + 5 + 7 = 2\\times5\n+ 7\\)\nsquares.\nFigure 4 will be formed with\n\\(5+5 + 5 + 7 =\n3\\times5 + 7\\)\nsquares.\nFigure 5 will be formed with\n\\(5+5+5 + 5 + 7 =\n4\\times5 + 7\\)\nsquares.\nThus, the number of groups of 5 squares needed to help form each figure\nis increasing by 1.\nAlso, in each case the number of groups of 5 squares needed is one less\nthan the Figure number.\nFor example, Figure 6 will be formed with 5 groups of 5 squares plus 7\nadditional squares. In general, we can say that Figure\n\\(N\\)\nwill be formed with\n\\(N-1\\)\ngroups of 5 squares, plus 7\nadditional squares.\nSince\n\\(2022=403\\times5+7\\)\n, the figure\nwith 2022 squares has 403 groups of 5 squares, plus 7 additional\nsquares.\nThus,\n\\(N-1=403\\)\nand so\n\\(N=404\\)\n. The number of the figure that has\n2022 squares is 404."
+    },
+    {
+      "number": 19,
+      "question": "Mateo’s 300 km trip from Edmonton to Calgary passed through Red Deer. Mateo\nstarted in Edmonton at 7 a.m. and drove until stopping for a 40 minute break in\nRed Deer. Mateo arrived in Calgary at 11 a.m. Not including the break, what was\nhis average speed for the trip?",
+      "choices": {
+        "A": "83 km/h",
+        "B": "94 km/h",
+        "C": "90 km/h",
+        "D": "95 km/h",
+        "E": "64 km/h"
+      },
+      "answer": "C",
+      "explanation": "There are 60 minutes in an hour, and so the number of minutes\nbetween 7 a.m.Â and 11 a.m. is\n\\(4\\times60=240\\)\n.\nSince Mateo stopped for a 40 minute break, he drove for\n\\(240-40=200\\)\nminutes.\nThus, the average speed for Mateoâs 300 km trip was\n\\(\\dfrac{300 \\text{ km}}{200 \\text{ minutes}}=1.5\n\\text{ km/min}\\)\n.\nSince there are 60 minutes in an hour, if Mateo averaged 1.5 km per\nminute, then he averaged\n\\(1.5\\times60\\)\nkm per hour or 90 km/h."
+    },
+    {
+      "number": 20,
+      "question": "Equilateral triangle ABC has sides of length 4. The midpoint of BC is D, and the\nmidpoint of AD is E. The value of EC2 is",
+      "choices": {
+        "A": "7",
+        "B": "6",
+        "C": "6.25",
+        "D": "8",
+        "E": "10\nPart C: Each correct answer is worth 8."
+      },
+      "answer": "A",
+      "explanation": "Since\n\\(\\triangle ABC\\)\nis\nequilateral and has sides of length 4, then\n\\(AB=BC=AC=4\\)\n.\nThe midpoint of\n\\(BC\\)\nis\n\\(D\\)\nand so\n\\(BD=CD=2\\)\n.\nThe midpoint of\n\\(AD\\)\nis\n\\(E\\)\nand so\n\\(AE=ED\\)\n.\nSince\n\\(AB=AC\\)\nand\n\\(D\\)\nis the midpoint of\n\\(BC\\)\n, then\n\\(AD\\)\nis perpendicular to\n\\(BC\\)\n, as shown.\nTriangle\n\\(ADC\\)\nis a right-angled\ntriangle, and so by the Pythagorean Theorem, we get\n\\((AC)^2=(AD)^2+(DC)^2\\)\nor\n\\(4^2=(AD)^2+2^2\\)\n, and so\n\\((AD)^2=16-4=12\\)\n.\nSimilarly,\n\\(\\triangle EDC\\)\nis\nright-angled, and so by the Pythagorean Theorem, we get\n\\((EC)^2=(ED)^2+(DC)^2\\)\nor\n\\((EC)^2=(ED)^2+2^2\\)\n.\nSince\n\\(ED=\\frac12AD\\)\n, then\n\\((ED)^2=\\frac12AD\\times\\frac12AD\\)\nor\n\\((ED)^2=\\frac14(AD)^2\\)\n.\nSince\n\\(AD^2=12\\)\n, then\n\\((ED)^2=\\frac14\\times12=3\\)\n.\nSubstituting, we get\n\\((EC)^2=3+2^2\\)\n,\nand so\n\\((EC)^2=7\\)\n."
+    },
+    {
+      "number": 21,
+      "question": "Thepositivefactorsof6are1,2,3,and6. Therearetwoperfectsquareslessthan100\nthat have exactly five positive factors. What is the sum of these two perfect squares?",
+      "choices": {
+        "A": "177",
+        "B": "80",
+        "C": "145",
+        "D": "52",
+        "E": "97"
+      },
+      "answer": "E",
+      "explanation": "A perfect square is a number that can be expressed as the product\nof two equal integers.\nBy this definition, 0 is a perfect square since\n\\(0\\times0=0\\)\n.\nSince the product of 0 and every positive integer is 0, then every\npositive integer is a factor of 0, and so 0 has an infinite number of\npositive factors.\nThe next three smallest perfect squares are\n\\(1^2=1\\)\n,\n\\(2^2=4\\)\nand\n\\(3^2=9\\)\n.\nEach of these has at most three positive factors.\nThe next largest perfect square is\n\\(4^2=16\\)\n.\nThe positive factors of 16 are 1, 2, 4, 8, and 16, and so 16 is a\nperfect square that has exactly five positive factors.\nThe remaining perfect squares that are less than 100 are 25, 36, 49, 64,\nand 81.\nBoth 25 and 49 each have exactly three positive factors.\nThe positive factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, and 36.\nThe positive factors of 64 are 1, 2, 4, 8, 16, 32, and 64.\nThus, both 36 and 64 each have more than five positive factors.\nFinally, the positive factors of 81 are 1, 3, 9, 27, and 81.\nThe two perfect squares that are less than 100 and that have exactly\nfive positive factors are 16 and 81, and their sum is\n\\(16+81=97\\)\n."
+    },
+    {
+      "number": 22,
+      "question": "In the list p,q,r,s,t,u,v, each letter represents a positive integer. The sum of the\nvalues of each group of three consecutive letters in the list is 35.\nIf q+u = 15, then p+q+r+s+t+u+v is",
+      "choices": {
+        "A": "85",
+        "B": "70",
+        "C": "80",
+        "D": "90",
+        "E": "75\nGrade 8"
+      },
+      "answer": "D",
+      "explanation": "The sum of the values of each group of three consecutive letters\nis 35.\nThus,\n\\(r+s+t=35\\)\nand\n\\(s+t+u=35\\)\n.\nSince each of these equations is equal to 35, then the left sides of the\ntwo equations are equal to each other.\nThat is,\n\\(r+s+t=s+t+u\\)\nand since\n\\(s+t\\)\nis common to both sides of this\nequation, then\n\\(r=u\\)\n.\nSince\n\\(q+u=15\\)\nand\n\\(r=u\\)\n, then\n\\(q+r=15\\)\n.\nSince\n\\(p+q+r=35\\)\nand\n\\(q+r=15\\)\n, then\n\\(p=35-15=20\\)\n.\nFinally, we get\n\\[p+q+r+s+t+u+v=p+(q+r+s)+(t+u+v)=20+35+35=90\\]"
+    },
+    {
+      "number": 23,
+      "question": "The net shown is folded to form a cube. An ant walks\nfrom face to face on the cube, visiting each face exactly E\nonce. For example, ABCFED and ABCEFD are two\npossible orders of faces the ant visits. If the ant starts A\nat A, how many possible orders are there?\nD B C",
+      "choices": {
+        "A": "24",
+        "B": "48",
+        "C": "32\nF",
+        "D": "30",
+        "E": "40"
+      },
+      "answer": "E",
+      "explanation": "Consider folding the net into the cube and positioning the cube\nwith the face labelled\n\\(F\\)\ndown (on\nthe bottom), and so the face labelled\n\\(A\\)\nis on top and the four remaining\nvertical faces are as shown.\nBeginning at\n\\(A\\)\n, the ant has 4\nchoices for which face to visit next.\nThat is, the ant can walk from\n\\(A\\)\nto\nany of the vertical faces,\n\\(B\\)\n,\n\\(C\\)\n,\n\\(D\\)\n, or\n\\(E\\)\n.\nFrom each of these vertical faces, the ant can walk to\n\\(F\\)\n(the bottom face), or the ant can walk\nto an adjacent vertical face.\nWe call these two possibilities Case 1 and Case 2, and for each case we\nconsider the number of possible orders in which the ant can visit the\nfaces.\nCase 1\n: The antâs 2nd move is to\n\\(F\\)\n, the bottom face\nWe begin by recognizing that there is only 1 choice for the antâs 2nd\nmove in this case.\nFrom\n\\(F\\)\n, the antâs 3rd move must be\nback to a vertical face.\nThe ant cannot return to the vertical face that it has already\nvisited.\nAlso, the ant cannot move to the vertical face that is opposite the\nvertical face it has already visited. Why?\nConsider for example that the ant visits, in order,\n\\(A, B, F\\)\n.\nIf the ant walks to\n\\(E\\)\n(the face\nopposite\n\\(B\\)\n) on its 3rd move, then\nits 4th move must be to\n\\(C\\)\nor to\n\\(D\\)\n(since it has visited the other\nfour faces).\nHowever, once at\n\\(C\\)\nor\n\\(D\\)\n, the ant is âtrapped\" since it has\nalready visited all four adjacent faces, and thus cannot get to the\nsixth face.\nThus from\n\\(F\\)\n, the antâs 3rd move\nmust be to a vertical face that is not the face already visited, and is\nnot the face opposite the face already visited, and so there are 2\nchoices for the next move.\nFrom this vertical face, the ant must walk to another vertical face\n(since it has already visited\n\\(A\\)\nand\n\\(F\\)\n).\nOne such adjacent face has already been visited and the other has not,\nand so the antâs 1 choice is for its 4th move to be to the adjacent\nvertical face it has not visited.\nFor example, if the order is\n\\(A, B, F,\nC\\)\n, then the ant must move to\n\\(E\\)\nnext.\nFinally, the antâs final move must be to the adjacent vertical face that\nit has not visited.\nSummarizing Case 1, there are 4 choices for the first move from\n\\(A\\)\nto one of the vertical faces, 1 choice\nfor the 2nd move (to\n\\(F\\)\n), 2 choices\nfor the 3rd move, and 1 choice for each of the last two moves, and so\nthere are\n\\(4\\times1\\times2\\times1\\times1=8\\)\npossible\norders.Â\nCase 2\n: The antâs 2nd move is to an adjacent\nvertical face\nThere are two vertical faces adjacent to each vertical face, and so\nthe ant has 2 choices for its 2nd move.\nFor its 3rd move, the ant can walk to the bottom face\n\\(F\\)\n, or the ant can walk to the adjacent\nface that has not been visited.\nWe call the first of these Case 2a and the second Case 2b.\nCase 2a\n: The antâs 3rd move is to\n\\(F\\)\nWe begin by recognizing that there is only 1 choice for the antâs 3rd\nmove in this case.\nFrom\n\\(F\\)\n, the antâs 4th move must be\nback to a vertical face.\nThe ant cannot return to either of the two vertical faces that it has\nalready visited, and so there are 2 choices for the antâs 4th\nmove.\nFor example, if the order is\n\\(A, B, C,\nF\\)\n, the antâs 4th move can be to\n\\(D\\)\nor to\n\\(E\\)\n.\nThe antâs final move is to the final vertical face and thus there is\nonly 1 choice.\nSummarizing Case 2a, there are 4 choices for the first move from\n\\(A\\)\nto one of the vertical faces, 2 choices\nfor the 2nd move (to an adjacent vertical face), 1 choice for the 3rd\nmove (to\n\\(F\\)\n), 2 choices for the 4th\nmove, and 1 choice for the last move, and so there are\n\\(4\\times2\\times1\\times2\\times1=16\\)\npossible\norders.\nCase 2b\n: The antâs 3rd move is to the adjacent face that has\nnot been visited\nWe begin by recognizing that there is only 1 choice for the antâs 3rd\nmove in this case.\nAt this point the ant has visited three vertical faces.\nThe antâs 4th move can be to\n\\(F\\)\nor\nto the final vertical face.\nThat is, the ant has 2 choices for its 4th move.\nIf the antâs 4th move is to\n\\(F\\)\n, then\nits last move is to the remaining vertical face.\nIf the antâs 4th move is to the final vertical face, then its last move\nis to\n\\(F\\)\n.\nThat is, once the ant chooses its 4th move, it has only 1 choice for its\nfinal move.\nSummarizing Case 2b, there are 4 choices for the first move from\n\\(A\\)\nto one of the vertical faces, 2 choices\nfor the 2nd move (to an adjacent vertical face), 1 choice for the 3rd\nmove (to the adjacent vertical face), 2 choices for the 4th move (to\n\\(F\\)\nor to the final vertical face),\nand 1 choice for the last move, and so there are\n\\(4\\times2\\times1\\times2\\times1=16\\)\npossible\norders.\nThus, if the ant starts at\n\\(A\\)\nand\nvisits each face exactly once, there are\n\\(8+16+16=40\\)\npossible orders."
+    },
+    {
+      "number": 24,
+      "question": "The number 385 is an example of a three-digit number for which one of the digits is\nthe sum of the other two digits. How many numbers between 100 and 999 have this\nproperty?",
+      "choices": {
+        "A": "144",
+        "B": "126",
+        "C": "108",
+        "D": "234",
+        "E": "64"
+      },
+      "answer": "B",
+      "explanation": "Solution 1\nWe begin by recognizing that numbers with the given property cannot\nhave two digits that are zero. Can you see why?\nThus, numbers with this property have exactly one zero or they have no\nzeros.\nWe consider each of these two cases separately.\nCase 1\n: Suppose the number has exactly one digit\nthat is a zero.\nEach of the numbers greater than 100 and less than 999 is a\nthree-digit number and so in this case, the number also has two non-zero\ndigits.\nSince one of the digits is equal to the sum of the other two digits and\none of the digits is zero, then the two non-zero digits must be equal to\none another.\nThe two non-zero digits can equal any integer from 1 to 9, and thus\nthere are 9 possible values for the non-zero digits.\nFor each of these 9 possibilities, the zero digit can be the second\ndigit in the number or it can be the third digit (the first digit cannot\nbe zero).\nThat is, there are 9 possible values for the non-zero digits and 2 ways\nto arrange the three digits, and thus\n\\(9\\times2=18\\)\nnumbers of this form satisfy\nthe given property.\nFor example, numbers of this form are 101 and 110, 202 and 220, and so\non.\nCase 2\n: Suppose the number has no digits that are\nequal to zero.\nLet the three digits of the number be\n\\(a\\)\n,\n\\(b\\)\nand\n\\(c\\)\n, arranged in some\norder.\nAssume that\n\\(a\\)\nis the largest digit,\nand so\n\\(a=b+c\\)\n.\nIf\n\\(a=b\\)\n, then\n\\(c=0\\)\nwhich contradicts our assumption that\nno digit is equal to 0.\nSimilarly, if\n\\(a=c\\)\n, then\n\\(b=0\\)\nand the same contradiction\narises.\nThus\n\\(a>b\\)\nand\n\\(a>c\\)\n.\nIf\n\\(a=1\\)\n, then\n\\(b=c=0\\)\n(since\n\\(a>b\\)\nand\n\\(a>c\\)\n), but then\n\\(a\\neq b+c\\)\n.\nTherefore,\n\\(a\\)\nis at least 2.\nIf\n\\(a=2\\)\n, then\n\\(b=c=1\\)\nand these are the only possible\nvalues for\n\\(b\\)\nand\n\\(c\\)\nwhen\n\\(a=2\\)\n.\nIn this case, the 3 ways to arrange these digits give the numbers 112,\n121 and 211, each with the desired property.\nIf\n\\(a=3\\)\n, then\n\\(b\\)\nand\n\\(c\\)\nequal 1 and 2, in some order.\nIn this case, the 6 ways to arrange these digits give the numbers 123,\n132, 213, 231, 312, and 321, each with the desired property.\nFrom these cases, we recognize that if\n\\(b=c\\)\n, then there are 3 possible\narrangements of the digits.\nHowever, if the three digits are different from one another, then there\nare 3 choices for the first digit, 2 choices for second digit and 1\nchoice for the third digit, and thus\n\\(3\\times2\\times1=6\\)\nways to arrange the\ndigits.\nWe consider all possible values of\n\\(a, b,\nc\\)\nand count the arrangements of these digits in the table\nbelow.\nValues for\n\\(a\\)\nValues for\n\\(b\\)\nand\n\\(c\\)\nwith the number of arrangements in\nbrackets [ ]\nTotal number of arrangements\n2\n1,1 [3]\n3\n3\n\\(1,2\\)\n[6]\n6\n4\n\\(1,3\\)\n[6];\n\\(2,2\\)\n[3]\n9\n5\n\\(1,4\\)\n[6];\n\\(2,3\\)\n[6]\n12\n6\n\\(1,5\\)\n[6];\n\\(2,4\\)\n[6];\n\\(3,3\\)\n[3]\n15\n7\n\\(1,6\\)\n[6];\n\\(2,5\\)\n[6];\n\\(3,4\\)\n[6]\n18\n8\n\\(1,7\\)\n[6];\n\\(2,6\\)\n[6];\n\\(3,5\\)\n[6];\n\\(4,4\\)\n[3]\n21\n9\n\\(1,8\\)\n[6];\n\\(2,7\\)\n[6];\n\\(3,6\\)\n[6];\n\\(4,5\\)\n[6]\n24\nThus, there are\n\\(18+3+6+9+12+15+18+21+24=126\\)\nnumbers that\nsatisfy the given property.\nSolution 2\nWe begin by recognizing that numbers with the given property cannot\nhave three equal digits. Can you see why?\nThus, numbers with this property have exactly two digits that are equal\nor all three digits are different.\nWe consider each of these two cases separately.\nCase 1\n: Suppose the number has exactly two digits\nthat are equal.\nThe two equal digits cannot be 0 since then the third digit would\nalso be 0.\nIf for example the two equal digits are 1s, there are two possibilities\nfor the third digit.\nThe third digit can be 2 (since\n\\(1+1=2\\)\n) or the third digit can be 0 (since\n\\(1+0=1\\)\n).\nIn the cases for which the third digit is equal to the sum of the two\nequal digits, the equal digits can be\n\\(1,2,3\\)\n, or 4 and the third digit is\n\\(2,4,6,8\\)\n, respectively.\n(We note that the equal digits cannot be greater than 4 since their sum\nis greater than 9.)\nFor each of these 4 possibilities, there are 3 ways to arrange the\ndigits.\nFor example, when the equal digits are 1s and the third digit is 2, the\nnumbers 112, 121 and 211 have the desired property.\nThus, there are\n\\(4\\times3=12\\)\nsuch\nnumbers for which the third digit is equal to the sum of the two equal\ndigits.\nIn the cases for which two of the digits are equal and the third digit\nis 0, the equal digits can be any integer from 1 to 9 inclusive.\nFor each of these 9 possibilities, there are 2 ways to arrange the\ndigits.\nFor example, when the equal digits are 1s and the third digit is 0, the\nnumbers 101 and 110 have the desired property.\nThus, there are\n\\(9\\times2=18\\)\nnumbers\nwhich have two equal digits and the third digit is 0.\nIn total, there are\n\\(12+18=30\\)\nnumbers which have two equal digits and satisfy the given property.\nCase 2\n: Suppose all three digits are different from\none another.\nLet the three digits of the number be\n\\(a\\)\n,\n\\(b\\)\nand\n\\(c\\)\n, arranged in some order with\n\\(a>b>c\\)\n.\nSince\n\\(a\\)\nis the largest digit, then\n\\(a=b+c\\)\n.\nIf\n\\(a=1\\)\n, then\n\\(b=c=0\\)\n(since\n\\(a>b\\)\nand\n\\(a>c\\)\n), but this is not possible since\n\\(b>c\\)\n.\nSimilarly, if\n\\(a=2\\)\n, then\n\\(b=1\\)\nand\n\\(c=0\\)\n, however these digits do not satisfy\nthe given property.\nTherefore,\n\\(a\\)\nis at least 3.\nIf\n\\(a=3\\)\n, then\n\\(b=2\\)\nand\n\\(c=1\\)\n.\nIn this case, the 6 ways to arrange these digits give the numbers 123,\n132, 213, 231, 312, 321 and each has the desired property.\nWe consider all possible values of\n\\(a, b,\nc\\)\nin the table below.\nValues for\n\\(a\\)\nValues for\n\\(b,c\\)\n3\n\\(2,1\\)\n4\n\\(3,1\\)\n5\n\\(4,1\\)\n;\n\\(3,2\\)\n6\n\\(5,1\\)\n;\n\\(4,2\\)\n7\n\\(6,1\\)\n;\n\\(5,2\\)\n;\n\\(4,3\\)\n8\n\\(7,1\\)\n;\n\\(6,2\\)\n;\n\\(5,3\\)\n9\n\\(8,1\\)\n;\n\\(7,2\\)\n;\n\\(6,3\\)\n;\n\\(5,4\\)\nFor each of these 16 possibilities in the table above, there are 6\nways to arrange the three digits, and so there are\n\\(16\\times6=96\\)\nsuch numbers.\nThus, there are a total of\n\\(30+96=126\\)\nnumbers that satisfy the given\nproperty."
+    },
+    {
+      "number": 25,
+      "question": "Student A, Student B, and Student C have been hired to help scientists develop a\nnew flavour of juice. There are 4200 samples to test. Each sample either contains\nblueberryordoesnot. Eachstudentisaskedtotasteeachsampleandreportwhether\nornottheythinkitcontainsblueberry. StudentAreportscorrectlyonexactly90%of\nthe samples containing blueberry and reports correctly on exactly 88% ofthe samples\nthat do not contain blueberry. The results for all three students are shown below.\nStudent A Student B Student C\nPercentage correct on samples 90% 98% (2m)%\ncontaining blueberry\nPercentage correct on samples 88% 86% (4m)%\nnot containing blueberry\nStudent B reports 315 more samples as containing blueberry than Student A. For\nsome positive integers m, the total number of samples that the three students report\nas containing blueberry is equal to a multiple of 5 between 8000 and 9000. The sum\nof all such values of m is",
+      "choices": {
+        "A": "45",
+        "B": "36",
+        "C": "24",
+        "D": "27",
+        "E": "29"
+      },
+      "answer": "B",
+      "explanation": "Of the 4200 samples to test, let the number of samples that\ncontain blueberry be\n\\(x\\)\n.\nSince each sample either contains blueberry or it does not, then there\nare\n\\(4200-x\\)\nsamples that do not\ncontain blueberry.\nStudent A reports correctly on 90% of the\n\\(x\\)\nsamples that contain blueberry.\nThus, Student A reports\n\\(\\frac{90}{100}x\\)\nof these samples contain\nblueberry.\nStudent A reports correctly on 88% of the\n\\(4200-x\\)\nsamples not containing blueberry\nand thus\nincorrectly reports that\n\\(100\\%-88\\%=12\\%\\)\nof these samples contain\nblueberry.\n(That is, when a student is wrong when reporting âno blueberry\", it\nmeans that there is blueberry.)\nTherefore, Student A reports\n\\(\\frac{12}{100}(4200-x)\\)\nof these samples\ncontain blueberry.\nIn total, Student A reports that\n\\(\\frac{90}{100}x+\\frac{12}{100}(4200-x)\\)\nsamples contain blueberry.\nSimilarly, Student B reports that\n\\(\\frac{98}{100}x+\\frac{14}{100}(4200-x)\\)\nsamples contain blueberry, and StudentÂ C\nreports that\n\\(\\frac{2m}{100}x+\\left(\\frac{100-4m}{100}\\right)(4200-x)\\)\nsamples contain blueberry.\nStudent B reports 315 more samples as containing blueberry than\nStudent A, and so\n\\[\\left(\\tfrac{98}{100}x+\\tfrac{14}{100}(4200-x)\\right)-\\left(\\tfrac{90}{100}x+\\tfrac{12}{100}(4200-x)\\right)=315\\]\nClearing fractions by multiplying by 100, the equation becomes\n\\[98x+14(4200-x)-\\left(90x+12(4200-x)\\right)=31\\,500\\]\nSolving this equation, we get\n\\[\\begin{align*}\n98x+14(4200-x)-\\left(90x+12(4200-x)\\right)&=31\\,500\\\\\n98x+58\\,800-14x-(90x+50\\,400-12x)&=31\\,500\\\\\n98x+58\\,800-14x-90x-50\\,400+12x&=31\\,500\\\\\n6x+8400&=31\\,500\\\\\n6x&=23\\,100\\\\\nx&=3850\\end{align*}\\]\nThus, there are 3850 samples that\ncontain blueberry and\n\\(4200-3850=350\\)\nsamples that do not contain blueberry.\nTogether, the three students report\n\\[\\left(\\tfrac{98}{100}(3850)+\\tfrac{14}{100}(350)\\right)+\\left(\\tfrac{90}{100}(3850)+\\tfrac{12}{100}(350)\\right)+\\left(\\tfrac{2m}{100}(3850)+\\left(\\tfrac{100-4m}{100}\\right)(350)\\right)\\]\nsamples as containing blueberry.\nSimplifying this expression, we get\n\\[\\begin{align*}\n&\\quad\\left(\\tfrac{98}{100}(3850)+\\tfrac{14}{100}(350)\\right)+\\left(\\tfrac{90}{100}(3850)+\\tfrac{12}{100}(350)\\right)+\\left(\\tfrac{2m}{100}(3850)+\\left(\\tfrac{100-4m}{100}\\right)(350)\\right)\\\\\n&=3773+49+3465+42+77m+350-14m\\\\\n&=7679+63m\\end{align*}\\]\nFor some positive integers\n\\(m\\)\n, together the three students report\n\\(7679+63m\\)\nsamples as containing\nblueberry.\nIf\n\\(7679+63m\\)\nis greater than 8000,\nthen\n\\(63m\\)\nis greater than\n\\(8000-7679=321\\)\nand so\n\\(m\\)\nis greater than\n\\(\\frac{321}{63}\\approx 5.09\\)\n.\nSince\n\\(m\\)\nis a positive integer, then\n\\(m\\)\nis greater than or equal to\n6.\nSimilarly, if\n\\(7679+63m\\)\nis less than\n9000, then\n\\(63m\\)\nis less than\n\\(9000-7679=1321\\)\nand so\n\\(m\\)\nis less than\n\\(\\frac{1321}{63}\\approx 20.97\\)\n.\nSince\n\\(m\\)\nis a positive integer, then\n\\(m\\)\nis less than or equal to\n20.\nThus, we want all integers\n\\(m\\)\nfrom 6\nto 20 inclusive for which\n\\(7679+63m\\)\nis equal to a multiple of 5.\nAn integer is a multiple of 5 exactly when its units (ones) digit is 0\nor 5.\nThe units digit of the total number of samples,\n\\(7679+63m\\)\n, is determined by the sum of the\nunits digits of 7679, which is 9, and the units digit of the value of\n\\(63m\\)\n.\nThus,\n\\(7679+63m\\)\nis a multiple of 5\nexactly when the value of\n\\(63m\\)\nhas a\nunits digit of 1 or 6 (since\n\\(9+1\\)\nhas a units digit of 0 and\n\\(9+6\\)\nhas\na units digit of 5).\nThe value of\n\\(63m\\)\nhas a units digit\nof 1 exactly when\n\\(m\\)\nhas a units\ndigit of 7 (since\n\\(3\\times7\\)\nhas a\nunits digit of 1).\nThe value of\n\\(63m\\)\nhas a units digit\nof 6 exactly when\n\\(m\\)\nhas a units\ndigit of 2 (since\n\\(3\\times2\\)\nhas a\nunits digit of 6).\nThe values of\n\\(m\\)\nfrom 6 to 20\ninclusive having a units digit of 7 or 2 are\n\\(7,12\\)\nand 17.\nWe can confirm that when\n\\(m\\)\nis equal\nto\n\\(7,12\\)\nand 17, the values of\n\\(7679+63m\\)\nare 8120, 8435 and 8750\nrespectively, as required.\nThe sum of all values of\n\\(m\\)\nfor\nwhich the total number of samples that the three students report as\ncontaining blueberry is a multiple of 5 between 8000 and 9000 is\n\\(7+12+17=36\\)\n."
+    }
+  ]
+}
